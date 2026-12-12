@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="#f5d1a8">
+  <title>Frame &amp; Tether</title>
+  <path fill-rule="evenodd" d="M4 22C4 0 96 0 96 22V43C96 51 80 56 63 57V37H56V60H44V37H37V57C20 56 4 51 4 43ZM12 22C12 33 88 33 88 22C88 11 12 11 12 22Z"/>
+  <circle cx="50" cy="76" r="17" fill="none" stroke="#f5d1a8" stroke-width="8"/>
+</svg>

@@ -1,0 +1,13 @@
+.wrangler/
+.dev.vars*
+.env*
+node_modules/
+__pycache__/
+
+.DS_Store
+*.log
+*.pem
+*.key
+*.sqlite*
+coverage/
+dist/

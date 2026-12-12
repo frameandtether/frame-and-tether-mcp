@@ -1,0 +1,10 @@
+{
+  "name": "frame-and-tether-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Six read-only MCP tools for custom furniture planning from Frame & Tether.",
+  "homepage": "https://tools.frameandtether.com/",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node check.mjs" }
+}
