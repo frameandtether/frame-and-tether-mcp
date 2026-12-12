@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.frameandtether/furniture",
+  "title": "Frame & Tether Furniture Tools",
+  "description": "Find furniture, check space and access, calculate shipping volume, compare quotes and draft briefs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://tools.frameandtether.com/",
+  "repository": {
+    "url": "https://github.com/frameandtether/frame-and-tether-mcp",
+    "source": "github",
+    "id": "1494158680"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/frameandtether/frame-and-tether-mcp/main/mark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tools.frameandtether.com/mcp"
+    }
+  ]
+}

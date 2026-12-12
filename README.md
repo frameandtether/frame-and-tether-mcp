@@ -6,6 +6,8 @@ Plan a custom furniture commission from the first reference design to a written 
 
 [Try it in your browser](https://tools.frameandtether.com/) · [OpenAPI](https://tools.frameandtether.com/openapi.json) · [Example inputs](https://tools.frameandtether.com/examples.json) · [Frame &amp; Tether](https://frameandtether.com/)
 
+Find [`com.frameandtether/furniture` in the official MCP Registry](https://registry.modelcontextprotocol.io/?q=com.frameandtether%2Ffurniture) or inspect the [published manifest](server.json).
+
 ## Connect an AI assistant
 
 Add a **Streamable HTTP** server with the following URL and select **no authentication**.
