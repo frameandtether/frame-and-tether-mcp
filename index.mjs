@@ -1,3 +1,4 @@
+import {widget} from './widgets.mjs';
 import {plain,InputError} from './schema.mjs';
 import {execute} from './tools.mjs';
 import {handleRpc,rpcError,serverInfo} from './rpc.mjs';
@@ -32,7 +33,7 @@ async function route(request,env,path,isRpc) {
   const {method,headers}=request;
   const fail=(status,message,code=-32600)=>isRpc?rpcError(status,code,message):Response.json({error:message},{status});
   const isTool=Object.hasOwn(endpoints,path);
-  const read=['/','/openapi.json','/examples.json','/health'].includes(path);
+  const read=path.startsWith('/widgets/')||['/','/widgets','/privacy','/openapi.json','/examples.json','/health'].includes(path);
   if(!read && !isTool && !isRpc)return fail(404,'Unknown path. See '+base+'/');
   const allow=read?'GET, HEAD, OPTIONS':'POST, OPTIONS';
   if(method==='OPTIONS')return new Response(null,{status:204,headers:{
@@ -40,6 +41,8 @@ async function route(request,env,path,isRpc) {
     'Access-Control-Allow-Headers':'Accept, Content-Type, MCP-Protocol-Version, MCP-Session-Id, Mcp-Method, Mcp-Name, Last-Event-ID, Authorization'
   }});
   if(read && (method==='GET' || method==='HEAD')) {
+    if(path.startsWith('/widgets/'))return widget(path.slice(9));
+    if(path==='/privacy'||path==='/widgets')return landing(path);
     if(path==='/health')return Response.json({status:'ok',version:serverInfo.version,tools:index.mcp.tools.length});
     if(path==='/openapi.json')return Response.json(openapi);
     if(path==='/examples.json')return Response.json(examples);

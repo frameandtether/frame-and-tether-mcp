@@ -1,4 +1,4 @@
-// Frame & Tether public design directory.
+// Generated from approved public website fields.
 export default {
   "languages": {
     "en": "",
@@ -30,12 +30,12 @@ export default {
         "es": "Banco tapizado por secciones",
         "de": "Bank mit Polstersegmenten",
         "sv": "Bänk med delad stoppning",
-        "fi": "Penkki erillisillä pehmusteilla",
-        "nb": "Benk med delte puter",
-        "it": "Panca con cuscini separati",
-        "pt": "Banco com estofos separados",
-        "fr": "Banc à coussins séparés",
-        "nl": "Bank met losse zitkussens",
+        "fi": "Penkki osiin jaetulla istuimella",
+        "nb": "Benk med inndelt sete",
+        "it": "Panca imbottita a sezioni",
+        "pt": "Banco com assento por secções",
+        "fr": "Banc à assise segmentée",
+        "nl": "Bank met een opgedeelde zitting",
         "cs": "Lavice s děleným čalouněním"
       },
       "path": "/products/sectioned-upholstered-bench",

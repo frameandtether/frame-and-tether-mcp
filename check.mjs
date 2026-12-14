@@ -4,7 +4,7 @@ import {execute,tools} from './tools.mjs';
 import {examples,endpoints,base} from './api.mjs';
 import {InputError} from './schema.mjs';
 
-assert.equal(tools.length,6);
+assert.equal(tools.length,16);
 assert.deepEqual(Object.keys(examples),tools.map(t=>t.name));
 for(const {name} of tools) {
   assert.throws(()=>execute(name,{...examples[name],email:'extra'}),InputError);
@@ -72,6 +72,36 @@ for(const [language,prefix] of Object.entries(directory.languages)){
     }
   }
 }
+const opening=(width,height,allow_tipping=false)=>execute(access,{package:{length:185,width:80,height:95},unit:'cm',
+  openings:[{width,height}],allow_tipping}).checks[0];
+assert.equal(opening(80,210).status,'no_margin');
+assert.equal(opening(80,210).best.fits,false);
+assert.equal(opening(100,90).status,'tipping_requires_approval');
+assert.equal(opening(100,90,true).status,'side_pass');
+assert.equal(opening(92,210).status,'upright_pass');
+assert.equal(opening(71,75,true).status,'blocked');
+assert.equal(call(compare,{quotes:[{...q1,design_fee:50},q2]}).comparable,false);
+assert.equal(call(compare,{quotes:[q1,q2].map(q=>({...q,design_fee:0,material_upgrades:0,samples:0,local_handling:0}))}).comparable,true);
+assert.deepEqual(new Set(call('recommend_furniture',{}).recommendations.map(r=>r.id)),new Set(['burgundy-upholstered-chair','full-length-storage-mirror']));
+assert.throws(()=>execute('search_knowledge_base',{query:'x'.repeat(97)}),InputError);
+assert.throws(()=>execute('recommend_furniture',{}),InputError);
+for(const language of Object.keys(directory.languages)){
+  const all=execute('find_furniture',{language}).designs;
+  const details=all.map(d=>execute('get_product_details',{language,design_id:d.id}));
+  assert.equal(new Set(details.flatMap(d=>d.gallery.map(g=>g.image_url))).size,51);
+  const studies=execute('find_design_studies',{language}).studies;
+  assert.equal(studies.length,10);
+  assert.equal(new Set(studies.map(d=>d.project_type)).size,7);
+  assert.equal(execute('search_knowledge_base',{language}).articles.length,23);
+  assert.equal(execute('get_project_documents',{language}).documents.length,7);
+  assert.equal(execute('compare_materials',{language}).materials.length,12);
+  assert.equal(execute('get_privacy_options',{language}).stages.length,8);
+  const result=call(brief,{language,quantity:2,finish:'satin',upholstery:'fabric'});
+  assert(result.localized_draft.includes(result.design));
+  assert(!result.localized_draft.includes('undefined'));
+  assert.equal(result.review_fields.length,9);
+  assert.equal(result.submitted,false);
+}
 console.log('All tool checks passed.');
 // With no URL, run the Worker in process and exercise the rate-limit binding with a stub.
 const url=new URL(process.argv[2] ?? base);
@@ -90,7 +120,7 @@ const payload=async(r,status=200)=>{
 };
 const info=await payload(request('/'));
 assert.equal(info.mcp.url,base+'/mcp');
-assert.equal((await payload(request('/health'))).tools,6);
+assert.equal((await payload(request('/health'))).tools,16);
 assert.equal((await request('/',{headers:{Accept:'text/html'}})).headers.get('Content-Type').split(';')[0],'text/html');
 assert.equal((await request('/mcp')).status,405);
 assert.equal((await request('/mcp',{headers:{Origin:'https://untrusted.invalid'}})).status,403);
@@ -104,7 +134,7 @@ const version={'MCP-Protocol-Version':legacy};
 const init=await payload(rpc('initialize',{clientInfo:{name:'smoke-test',version:'1'},capabilities:{},protocolVersion:legacy}));
 assert.equal(init.result.protocolVersion,legacy);
 assert.equal((await post('/mcp',{jsonrpc:'2.0',method:'notifications/initialized'},version)).status,202);
-assert.equal((await payload(rpc('tools/list',{},version))).result.tools.length,6);
+assert.equal((await payload(rpc('tools/list',{},version))).result.tools.length,16);
 assert.equal((await payload(rpc('tools/call',{name:'missing'},version))).error.code,-32602);
 assert.equal((await payload(rpc('tools/call',{name:ship,arguments:{cartons:[]}},version))).result.isError,true);
 const latest='2026-07-28',_meta={
@@ -117,9 +147,25 @@ const discovery=await payload(rpc('server/discover',{_meta},headers('server/disc
 assert.ok(discovery.result.supportedVersions.includes(latest));
 assert.equal((await payload(rpc('tools/list',{_meta},headers('tools/list')))).result.resultType,'complete');
 assert.equal((await payload(rpc('tools/list',{_meta},headers('tools/call')),400)).error.code,-32020);
+assert.equal(init.result.serverInfo.version,'2.0.0');
+assert.ok(init.result.capabilities.resources);
+const listing=[];
+let cursor;
+do {
+  const response=(await payload(rpc('resources/list',{cursor},version))).result;
+  listing.push(...response.resources);cursor=response.nextCursor;
+}while(cursor);
+assert.equal(new Set(listing.map(row=>row.uri)).size,169);
+const uri='frameandtether://public/ja/studies';
+const read=(await payload(rpc('resources/read',{uri},version))).result;
+assert.equal(JSON.parse(read.contents[0].text).studies.length,10);
+assert.equal((await payload(rpc('resources/read',{uri:'frameandtether://unlisted'},version))).error.code,-32002);
 const spec=await payload(request('/openapi.json'));
 for(const [path,name] of Object.entries(endpoints)){
   assert.equal(spec.paths[path].post.operationId,name);
+  const schema=tools.find(t=>t.name===name).outputSchema;
+  assert(schema.required.length);
+  assert.deepEqual(spec.paths[path].post.responses[200].content['application/json'].schema,schema);
   const args=examples[name];
   const actual=await payload(rpc('tools/call',{name,arguments:args,_meta},{...headers('tools/call'),'Mcp-Name':name}));
   const expected=execute(name,args);

@@ -1,9 +1,13 @@
+import {checkOpening} from './route-fit.mjs';
+import {localizedBrief} from './brief.mjs';
+import {extension} from './studio.mjs';
+import {outputs} from './outputs.mjs';
 import directory from './directory.mjs';
 import {object, choice, number, count, list, check, validate} from './schema.mjs';
 
 const home = 'https://frameandtether.com';
 const {designs, languages} = directory;
-const lang = choice(Object.keys(languages),'Language of design labels and links. Defaults to en. Use nb for Norwegian Bokmål and pt for Portuguese.');
+const lang = choice(Object.keys(languages),'Language of site content, labels, brief preview and links. Defaults to en. Use nb for Norwegian Bokmål and pt for Portuguese.');
 const url = (language,path) => home + languages[language ?? 'en'] + path;
 const designId = choice(designs.map(d=>d.id),'Exact studio design identifier from find_furniture.');
 const kind = choice([...new Set(designs.map(d=>d.kind))],'Furniture type.');
@@ -24,7 +28,7 @@ const find = result('Find a furniture design',
   object({language:lang,kind,design_id:designId,feature:choice([...new Set(designs.flatMap(d=>d.features))],'One visible design feature.')}),
   ({language='en',kind,feature,design_id})=>{
     const matches=designs.filter(d=>(!kind || d.kind===kind) && (!feature || d.features.includes(feature)) && (!design_id || d.id===design_id))
-      .map(d=>({id:d.id,name:d.names[language],kind:d.kind,features:d.features,
+      .map(d=>({id:d.id,name:d.names[language],kind:d.kind,features:d.features,thumbnail_url:home+'/static/thumbs/'+d.id+'-1.webp',
         url:url(language,d.path),service_url:url(language,d.service)}));
     return {language,count:matches.length,designs:matches,gallery_url:url(language,'/products'),
       next:matches.length ? 'Confirm dimensions, materials, included parts and price with the studio.' :
@@ -54,7 +58,7 @@ const room = result('Check a furniture footprint',
     });
     return {unit,available,options,any_fit:options.some(o=>o.fits),height_checked:hasHeight,
       scope:'Negative values are shortfalls. Zero leaves no tolerance. Verify skirting, doors, moving parts and measurement error on site.',
-      guide_url:url(language,'/blog/choose-custom-furniture-dimensions')};
+      guide_url:url(language,'/blog/anthropometry'),planner_url:url(language,'/planning-tools#room')};
   });
 
 const access = result('Check delivery openings',
@@ -64,21 +68,13 @@ const access = result('Check delivery openings',
     clearance,allow_tipping:{type:'boolean',description:'Only set true if the carrier permits the package to be placed on its side. Defaults to false.'},language:lang},
   ['unit','package','openings']),
   ({unit,package:box,openings,clearance=0,allow_tipping=false,language})=>{
-    const orientations=[['width','height'],['length','height']];
-    if(allow_tipping) orientations.push(['width','length'],['height','width'],['length','width'],['height','length']);
-    const checks=openings.map(({width,height},index)=>{
-      const sides=orientations.map(([w,h])=>{
-        const x=measure(width-measure(box[w]+2*clearance)),y=measure(height-measure(box[h]+2*clearance));
-        return {horizontal:w,vertical:h,extra_width:x,extra_height:y,fits:x>=0 && y>=0,margin:Math.min(x,y)};
-      }).sort((a,b)=>b.margin-a.margin);
-      return {opening:index+1,best:sides[0],possible_orientations:sides.filter(s=>s.fits).map(s=>s.horizontal+' x '+s.vertical)};
-    });
+    const checks=openings.map((entry,i)=>({opening:i+1,...checkOpening(box,entry,clearance,allow_tipping)}));
     const common=checks[0].possible_orientations.filter(s=>checks.every(c=>c.possible_orientations.includes(s)));
     const blocked=checks.filter(c=>!c.best.fits).map(c=>c.opening);
     return {unit,clearance_per_side:clearance,allow_tipping,checks,common_orientations:common,blocked_openings:blocked,
       status:blocked.length ? 'no_checked_orientation_at_some_openings' : common.length ? 'openings_only_pass' : 'reorientation_required',
-      scope:'Independent opening checks only. Negative margins show the shortfall. Zero leaves no tolerance. Verify corners, landings, lift depth, approach space and handling with the carrier.',
-      guide_url:url(language,'/blog/measure-room-and-delivery-access')};
+      scope:'Independent opening checks only. Negative margins show the shortfall. Zero usable margin requires review and is never a pass. Side options require carrier approval. Verify corners, landings, lift depth, approach space and handling with the carrier.',
+      guide_url:url(language,'/blog/export-packing'),planner_url:url(language,'/planning-tools#access')};
   });
 
 const shipping = result('Calculate shipping volume and weight',
@@ -108,19 +104,21 @@ const shipping = result('Calculate shipping volume and weight',
       scope:'Measured cartons only. Missing weight keeps shipment weight unknown. Confirm final packaging, rounding and billing method with the carrier.'};
   });
 
+const breakdown=['design_fee','material_upgrades','samples','local_handling'];
 const costs=['packaging','shipping','installation','taxes','other'];
 const fee = number('Total extra charge for this line. Use 0 if included or inapplicable. Omit unknown amounts.',0,1e9);
 const quote = object({quantity:count('Total pieces covered by this quote.'),
   furniture:number('Quoted total for all pieces before individually listed extras.',0,1e9),
-  ...Object.fromEntries(costs.map(k=>[k,fee]))},['quantity','furniture']);
+  ...Object.fromEntries([...costs,...breakdown].map(k=>[k,fee]))},['quantity','furniture']);
 const compare = result('Compare furniture quotes',
-  'Compare two to five quotes in one currency for the same specification. Use totals for each cost, with 0 for included or inapplicable costs. Omit unknown charges. No currency conversion, tax estimates or live pricing.',
+  'Compare two to five quotes in one currency for the same specification. Use totals for each cost, with 0 for included or inapplicable costs. Omit unknown charges. If any quote separates design_fee, material_upgrades, samples or local_handling, check all four on every quote and exclude these from other totals. No currency conversion, tax estimates or live pricing.',
   object({currency:{type:'string',pattern:'^[A-Z]{3}$',description:'Shared three-letter uppercase currency code, e.g. EUR.'},
     quotes:list(quote,5,2),language:lang},['currency','quotes']),
   ({currency,quotes,language})=>{
+    const fields=quotes.some(q=>breakdown.some(key=>key in q))?[...costs,...breakdown]:costs;
     const lines=quotes.map((q,i)=>{
-      const missing=costs.filter(k=>q[k]===undefined);
-      const known=measure(costs.reduce((total,k)=>total+(q[k]??0),q.furniture));
+      const missing=fields.filter(k=>q[k]===undefined);
+      const known=measure(fields.reduce((total,k)=>total+(q[k]??0),q.furniture));
       return {quote:i+1,quantity:q.quantity,known_subtotal:known,known_per_piece:measure(known/q.quantity),
         missing_costs:missing,total:missing.length?null:known};
     });
@@ -132,12 +130,12 @@ const compare = result('Compare furniture quotes',
       lowest_quotes:comparable?lines.filter(q=>q.total===lowest).map(q=>q.quote):[],
       difference_high_to_low:comparable?measure(Math.max(...lines.map(q=>q.total))-lowest):null,
       scope:'Compare equivalent materials, finishes, delivery terms and aftercare. Only complete quotes for equal quantities are ranked.',
-      guide_url:url(language,'/blog/what-affects-a-custom-furniture-quote')};
+      guide_url:url(language,'/process-and-pricing#budget'),worksheet_url:url(language,'/planning-tools#budget'),sample_url:url(language,'/sample-quotation')};
   });
 
 const priorities=['custom_fit','discreet_appearance','removable_parts','compact_storage','easy_cleaning','modular_assembly','access_constraints'];
 const brief = result('Prepare a commission brief',
-  'Draft a short English inquiry for the studio, plus a checklist and localized site links. Does not submit anything. Use furniture dimensions only. Leave out contact information and personal or medical details.',
+  'Draft an English inquiry and a localized customer preview with a nine-part checklist. Review privately before sending. Does not submit anything. Use furniture dimensions only. Leave out contact information and personal or medical details.',
   object({language:lang,project:choice(['personal','professional'],'Who the furniture is for.'),
     design_id:designId,kind,quantity:count('Requested number of pieces. Omit if unknown.'),
     dimensions:object({unit,width,depth,height},['unit','width','depth']),
@@ -170,21 +168,23 @@ const brief = result('Prepare a commission brief',
     const query=new URLSearchParams({type:design || kind || project==='professional' ? 'defined':'idea'});
     if(design) query.set('service',design.names.en);
     const fit=flags.includes('custom_fit');
-    return {submitted:false,draft:lines.join('\n'),details_to_confirm:missing,
+    return {submitted:false,...localizedBrief(language,design,project,kind,quantity,dimensions,finish,upholstery,flags),
+      builder_url:url(language,'/commission-brief'),privacy_url:url(language,'/discreet-shipping'),draft:lines.join('\n'),details_to_confirm:missing,
       ...(design?{design:design.names[language],design_url:url(language,design.path)}:{}),
       ...(fit?{design_review:'A physician on the studio team advises the designers on posture, contact points and padding during design review.',
         fit_url:url(language,'/personal/custom-fit-furniture')}:{}),
-      guide_url:url(language,project==='professional'?'/organizations/project-consulting':'/blog/first-custom-furniture-brief'),
+      guide_url:url(language,project==='professional'?'/organizations/project-consulting':'/blog/kink-friendly-furniture-commission-brief'),
       contact_url:url(language,'/contact?'+query+'#inquiry'),
       next:'Review the draft, add any missing details and paste it into the studio inquiry form if you wish to send it.'};
   });
 
 const definitions = {
   find_furniture:find, check_room_fit:room, check_delivery_access:access,
-  calculate_shipping_cbm:shipping, compare_furniture_quotes:compare, prepare_commission_brief:brief
+  calculate_shipping_cbm:shipping, compare_furniture_quotes:compare, prepare_commission_brief:brief,
+  ...extension({designId,kind,lang,url,home,designs,result,priorities})
 };
 export const tools=Object.entries(definitions).map(([name,{title,description,inputSchema}])=>({
-  name,title,description,inputSchema,annotations:{title,readOnlyHint:true,destructiveHint:false,idempotentHint:true,openWorldHint:false}
+  name,title,description,inputSchema,outputSchema:outputs[name],annotations:{title,readOnlyHint:true,destructiveHint:false,idempotentHint:true,openWorldHint:false}
 }));
 export const hasTool=name=>typeof name==='string' && Object.hasOwn(definitions,name);
 export function execute(name,args) {

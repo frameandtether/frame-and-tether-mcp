@@ -35,6 +35,8 @@ export function validate(schema, value, path='arguments') {
       break;
     case 'string':
       check(typeof value === 'string',path+' must be a string.');
+      if (schema.minLength) check(value.trim().length>=schema.minLength,path+' cannot be empty.');
+      if (schema.maxLength) check([...value].length<=schema.maxLength,path+' is too long.');
       if (schema.enum) check(schema.enum.includes(value),path+' must be one of '+schema.enum.join(', ')+'.');
       if (schema.pattern) check(new RegExp(schema.pattern).test(value),path+' must match '+schema.pattern+'.');
       break;
