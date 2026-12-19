@@ -20,7 +20,8 @@ export const endpoints={
   '/v1/shipping':'get_shipping_information',
   '/v1/process':'get_commission_process',
   '/v1/journal':'search_knowledge_base',
-  '/v1/documents':'get_project_documents'
+  '/v1/documents':'get_project_documents',
+  '/v1/open-plans':'get_open_plans'
 };
 export const examples={
   find_furniture:{kind:'bench',feature:'arched',language:'en'},
@@ -40,11 +41,14 @@ export const examples={
   get_shipping_information:{language:'en'},
   get_commission_process:{stage:'drawing'},
   search_knowledge_base:{query:'privacy',limit:4},
-  get_project_documents:{document:'quotation'}
+  get_project_documents:{document:'quotation'},
+  get_open_plans:{plan_id:'foldable-4040-stealth-bench',include_bom:true,language:'en'}
 };
 export const index={
   catalog_updated:catalogDate,source_code:'https://github.com/frameandtether/frame-and-tether-mcp',
   privacy_policy:base+'/privacy',widgets:base+'/widgets',name:serverInfo.title,version:serverInfo.version,website:serverInfo.websiteUrl,
+  llms_txt:'https://frameandtether.com/llms.txt',llms_full_txt:'https://frameandtether.com/llms-full.txt',
+  open_plans:'https://frameandtether.com/open-plans',
   mcp:{url:endpoint,transport:'streamable-http',authentication:'none',supportedVersions:versions,tools:tools.map(t=>t.name)},
   endpoints:Object.fromEntries(Object.entries(endpoints).map(([path,name])=>[name,'POST '+base+path])),
   openapi:base+'/openapi.json',examples:base+'/examples.json'

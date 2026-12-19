@@ -55,7 +55,13 @@ The available floor area is 220 × 170 cm. The proposed footprint leaves 35 cm a
 | `get_commission_process` | `/v1/process` | Review five stages and cost components. |
 | `search_knowledge_base` | `/v1/journal` | Search 28 titles and summaries using public topic keywords. |
 | `get_project_documents` | `/v1/documents` | Get public PDF and spreadsheet links for a language. |
-| `get_open_plans` | `/v1/open-plans` | Return free CC BY-NC-SA 4.0 4040 & 8080 DIY engineering blueprints, BOMs, coordinates and PDF/XLSX/CSV links. |
+| `get_open_plans` | `/v1/open-plans` | Read three CC BY-NC-SA 4.0 open plans, parts lists and PDF/XLSX/CSV download links. |
+
+To retrieve the 47 parts-list rows and downloads for [Open Plan 03](https://frameandtether.com/open-plans/five-piece-aluminum-suite), send the following JSON to `POST /v1/open-plans` or pass it to `get_open_plans`.
+
+```json
+{"plan_id":"five-piece-aluminum-suite","language":"en","include_bom":true}
+```
 
 Use `mm`, `cm`, `m` or `in` for dimensions. Delivery checks cover straight openings only. Confirm turns, lift depth, handling and tolerances with the carrier. For quotes, use zero for included or inapplicable costs and omit unknown charges. Only complete quotes with equal quantities are ranked.
 

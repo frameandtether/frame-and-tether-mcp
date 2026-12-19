@@ -16,7 +16,7 @@ const matches={
   'full-length-storage-mirror':['bedroom','dressing_room','hotel','compact_storage','discreet_appearance'],
   'tabletop-brass-bell':['lounge','hotel','studio','access_constraints']
 };
-export const catalogDate='2026-12-14';
+export const catalogDate='2026-12-17';
 export function documents(language){
   const l=library[language];
   return files.map(id=>{
@@ -49,7 +49,7 @@ export function extension({designId,kind,lang,url,home,designs,result,priorities
     availability:'Reference only. Confirm availability, sample charges and shipping for each commission.'});
   return {
     get_product_details:def('Explore a furniture design',
-      'Read one BDSM furniture reference, its design rationale, customization, fit, specification prompts, care, FAQ and labeled rendering gallery. No inventory, fixed sizes or load ratings.',
+      'Read one BDSM furniture reference, its category subtitle, illustrative reference dimensions, custom dimension range, extruded-aluminum profile spec, production stages, design rationale, care, FAQ and labeled rendering gallery. No inventory, fixed stock sizes or unverified load ratings.',
       {design_id:designId},['design_id'],(l,link,{design_id:id},language)=>{
         const {views,faq,...guide}=l.products[id];
         return {design:product(id,language),guide,faq:faq.map(([question,answer])=>({question,answer})),
@@ -91,10 +91,11 @@ export function extension({designId,kind,lang,url,home,designs,result,priorities
           const [name,details,question]=l.materials[id];return {id,name,details,question}}),
         library_url:link('/materials-library'),comparison_url:link('/planning-tools#compare'),...sample(l,link)})),
     explore_customization:def('Explore custom options',
-      'Check the measurements, material choices, drawing decisions and design limits for a specific reference. Do not submit personal data.',
+      'Check the illustrative reference size, custom dimension range, aluminum profile series, production stages, material choices, drawing decisions and design limits for a specific reference. Do not submit personal data.',
       {design_id:designId},['design_id'],(l,link,a,language)=>{
         const g=l.products[a.design_id];
-        return {design:product(a.design_id,language),customization:g.custom,measurements:[g.a,g.b],fit:g.fit,
+        return {design:product(a.design_id,language),subtitle:g.subtitle,ref_size:g.ref_size,custom_range:g.custom_range,
+          profile_spec:g.profile_spec,workflow:g.workflow,customization:g.custom,measurements:[g.a,g.b],fit:g.fit,
           materials:g.materials,review:g.scope,drawing_terms:l.fee_terms[0],revisions:l.fee_terms[1],
           approval_url:link('/design-approval'),...sample(l,link)};
       }),
@@ -106,7 +107,7 @@ export function extension({designId,kind,lang,url,home,designs,result,priorities
       'Explain transport and customer responsibilities, packing, access, customs and carrier confirmations. No confirmed route, rate, duty or delivery date.',
       {},[],(l,link)=>({responsibilities:l.shipping,confirmation:l.shipping_intro,steps:l.shipping_steps.map(([title,details])=>({title,details})),
         delivery_options:l.privacy.delivery.details,packaging:l.privacy.packaging.details,
-        destinations_url:link('/international-shipping#destinations'),access_url:link('/planning-tools#access'),policy_url:link('/shipping-policy')})),
+        duty_calculator_url:link('/furniture-import-duty-calculator'),destinations_url:link('/international-shipping#destinations'),access_url:link('/planning-tools#access'),policy_url:link('/shipping-policy')})),
     get_commission_process:def('Plan a commission',
       'Show the five commission stages, design review, approvals, cost components and timing dependencies. No price or date is promised.',
       {stage:choose(library.en.process,'Optional stage.')},[],(l,link,a)=>({
@@ -114,9 +115,9 @@ export function extension({designId,kind,lang,url,home,designs,result,priorities
           id,title,overview,deliverable,approval,timing,url:link('/process-and-pricing#step-'+id)})),
         components:l.fees,terms:l.fee_terms,pricing_url:link('/process-and-pricing#budget'),brief_url:link('/commission-brief')})),
     search_knowledge_base:def('Search the Journal',
-      'Search 23 Journal titles and summaries in the requested language and English. Use short topic keywords only, never private project information. Omit filters to browse.',
+      `Search ${library.en.articles.length} Journal titles and summaries in the requested language and English. Use short topic keywords only, never private project information. Omit filters to browse.`,
       {query:{type:'string',minLength:1,maxLength:96,description:'Public topic keywords, for example privacy or leather.'},
-        group:choose(library.en.groups,'Journal section.'),limit:count('Maximum results. Defaults to 23.',23)},[],(l,link,a)=>{
+        group:choose(library.en.groups,'Journal section.'),limit:count(`Maximum results. Defaults to ${library.en.articles.length}.`,library.en.articles.length)},[],(l,link,a)=>{
         const terms=[...new Set(tokens(a.query||''))];
         check(!a.query || terms.length>0,'Use topic keywords.');
         const rows=l.articles.map((article,i)=>{
@@ -124,12 +125,31 @@ export function extension({designId,kind,lang,url,home,designs,result,priorities
           const score=2*relevance(terms,article.title+' '+en.title)+relevance(terms,article.summary+' '+en.summary+' '+article.slug);
           return {article,score};
         }).filter(({article,score})=>(!terms.length||score>0)&&(!a.group||article.group===a.group)).sort((a,b)=>b.score-a.score);
-        return {count:rows.length,articles:rows.slice(0,a.limit||23).map(({article:r})=>({id:r.slug,title:r.title,summary:r.summary,
+        return {count:rows.length,articles:rows.slice(0,a.limit||library.en.articles.length).map(({article:r})=>({id:r.slug,title:r.title,summary:r.summary,
           group:r.group,category:l.groups[r.group],url:link(r.path),image_url:home+r.cover})),journal_url:link('/blog')};
       }),
     get_project_documents:def('Get project documents',
       'List localized public reference documents and blank forms for approval, inspection, quotation, specifications, payment and schedules. No customer files.',
       {document:choice(files,'Omit to see all seven downloads.')},[],(l,link,a,language)=>({
-        documents:documents(language).filter(d=>!a.document||d.id===a.document),resources_url:link('/resources#downloads')}))
+        documents:documents(language).filter(d=>!a.document||d.id===a.document),resources_url:link('/resources#downloads')})),
+    get_open_plans:def('Get free open engineering plans',
+      'Browse free open extruded-aluminum DIY blueprints under CC BY-NC-SA 4.0 with direct PDF manual, Excel/CSV BOM download URLs, millimeter coordinates and assembly steps.',
+      {plan_id:choice(library.en.open_plans.map(p=>p.id),'Optional open plan identifier. Omit to list all open plans.'),
+       include_bom:{type:'boolean',description:'Include full cut list (BOM), millimeter coordinates and assembly steps (defaults to true).'}},[],(l,link,a)=>{
+        const full=a.include_bom!==false;
+        const rows=l.open_plans.filter(p=>!a.plan_id||p.id===a.plan_id).map(p=>({
+          id:p.id,title:p.title,summary:p.summary,license:p.license,
+          url:link(p.path),markdown_url:link(p.markdown_path),hero_image_url:home+p.hero_image,
+          dimensions:p.dimensions,
+          ...(p.backrest_angles?{backrest_angles:p.backrest_angles}:{}),
+          ...(p.clear_opening?{clear_opening:p.clear_opening}:{}),
+          ...(p.anchor_points?{anchor_points:p.anchor_points}:{}),
+          bom_count:p.bom_count,
+          downloads:p.downloads.map(d=>({format:d.format,label:d.label,url:home+d.path})),
+          ...(full?{bom:p.bom,coordinates:p.coordinates,steps:p.steps}:{})
+        }));
+        return {count:rows.length,intro:l.open_plans_intro,license:'CC BY-NC-SA 4.0',
+          index_url:link('/open-plans'),plans:rows};
+      })
   };
 }

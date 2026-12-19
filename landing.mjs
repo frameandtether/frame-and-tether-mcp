@@ -39,7 +39,7 @@ section p{max-width:70ch}.examples{display:flex;gap:10px;flex-wrap:wrap;margin-t
 @media(max-width:480px){header{flex-wrap:wrap}.brand{font-size:23px}iframe{height:615px}}
 </style></head><body>
 <header><a class="brand" href="https://frameandtether.com/">${mark}Frame &amp; Tether</a><nav><a href="/widgets">Widgets</a><a href="/privacy">Privacy</a><a href="/openapi.json">OpenAPI ↗</a></nav></header>
-<main>${section==='/'?`<section><div class="kicker">MCP 2.0 &nbsp; / &nbsp; 16 read-only tools</div>
+<main>${section==='/'?`<section><div class="kicker">MCP 2.0 &nbsp; / &nbsp; 17 read-only tools</div>
 <h1>Furniture planning tools</h1>
 <p class="intro">Explore design studies, check delivery access and draft a brief in 13 languages. Add the URL below as a remote MCP server in your AI client. No API key is required.</p>
 <div class="row"><code id="endpoint">${endpoint}</code><button id="copy" aria-live="polite">Copy URL</button></div>

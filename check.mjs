@@ -4,7 +4,7 @@ import {execute,tools} from './tools.mjs';
 import {examples,endpoints,base} from './api.mjs';
 import {InputError} from './schema.mjs';
 
-assert.equal(tools.length,16);
+assert.equal(tools.length,17);
 assert.deepEqual(Object.keys(examples),tools.map(t=>t.name));
 for(const {name} of tools) {
   assert.throws(()=>execute(name,{...examples[name],email:'extra'}),InputError);
@@ -87,13 +87,47 @@ assert.throws(()=>execute('search_knowledge_base',{query:'x'.repeat(97)}),InputE
 assert.throws(()=>execute('recommend_furniture',{}),InputError);
 for(const language of Object.keys(directory.languages)){
   const all=execute('find_furniture',{language}).designs;
+  for(const item of all){
+    assert.ok(item.subtitle && item.subtitle.length>5);
+    assert.ok(item.ref_size && item.ref_size.includes('mm'));
+    assert.ok(item.profile_spec && item.profile_spec.includes('6063'));
+  }
   const details=all.map(d=>execute('get_product_details',{language,design_id:d.id}));
+  for(const detail of details){
+    assert.ok(detail.guide.subtitle.length>5);
+    assert.ok(detail.guide.ref_size.includes('mm'));
+    assert.ok(detail.guide.custom_range.includes('mm'));
+    assert.ok(detail.guide.profile_spec.includes('6063'));
+    assert.ok(detail.guide.workflow.includes('→'));
+  }
+  const custom=execute('explore_customization',{language,design_id:'arched-upholstered-bench'});
+  assert.ok(custom.ref_size.includes('1320'));
+  assert.ok(custom.profile_spec.includes('4040'));
   assert.equal(new Set(details.flatMap(d=>d.gallery.map(g=>g.image_url))).size,51);
   const studies=execute('find_design_studies',{language}).studies;
   assert.equal(studies.length,10);
   assert.equal(new Set(studies.map(d=>d.project_type)).size,7);
-  assert.equal(execute('search_knowledge_base',{language}).articles.length,23);
+  assert.equal(execute('search_knowledge_base',{language}).articles.length,28);
   assert.equal(execute('get_project_documents',{language}).documents.length,7);
+  const openPlans=execute('get_open_plans',{language});
+  assert.equal(openPlans.count,3);
+  const suite = execute('get_open_plans',{language,plan_id:'five-piece-aluminum-suite'});
+  assert.equal(suite.count,1);
+  assert.deepEqual(suite.plans[0],openPlans.plans[2]);
+  assert.equal(suite.plans[0].bom.length,47);
+  assert.equal(new Set(suite.plans[0].bom.map(p=>p.code)).size,47);
+  assert.equal(suite.plans[0].coordinates.length,5);
+  assert.equal(suite.plans[0].steps.length,4);
+  assert.deepEqual(suite.plans[0].downloads.map(f=>f.format),['pdf','xlsx','csv']);
+  assert.equal(execute('get_open_plans',{language,include_bom:false}).plans[2].bom,undefined);
+  assert.equal(openPlans.plans[0].bom.length,26);
+  assert.equal(openPlans.plans[0].downloads.length,3);
+  assert.equal(openPlans.plans[1].id,'8080-9-ring-portal-gantry');
+  assert.equal(openPlans.plans[1].bom.length,16);
+  assert.equal(openPlans.plans[1].downloads.length,3);
+  assert.equal(execute('get_open_plans',{language,plan_id:'8080-9-ring-portal-gantry'}).count,1);
+  assert.equal(execute('get_open_plans',{language,include_bom:false}).plans[0].bom,undefined);
+  assert.equal(execute('get_open_plans',{language,include_bom:false}).plans[1].bom,undefined);
   assert.equal(execute('compare_materials',{language}).materials.length,12);
   assert.equal(execute('get_privacy_options',{language}).stages.length,8);
   const result=call(brief,{language,quantity:2,finish:'satin',upholstery:'fabric'});
@@ -120,7 +154,7 @@ const payload=async(r,status=200)=>{
 };
 const info=await payload(request('/'));
 assert.equal(info.mcp.url,base+'/mcp');
-assert.equal((await payload(request('/health'))).tools,16);
+assert.equal((await payload(request('/health'))).tools,17);
 assert.equal((await request('/',{headers:{Accept:'text/html'}})).headers.get('Content-Type').split(';')[0],'text/html');
 assert.equal((await request('/mcp')).status,405);
 assert.equal((await request('/mcp',{headers:{Origin:'https://untrusted.invalid'}})).status,403);
@@ -134,7 +168,7 @@ const version={'MCP-Protocol-Version':legacy};
 const init=await payload(rpc('initialize',{clientInfo:{name:'smoke-test',version:'1'},capabilities:{},protocolVersion:legacy}));
 assert.equal(init.result.protocolVersion,legacy);
 assert.equal((await post('/mcp',{jsonrpc:'2.0',method:'notifications/initialized'},version)).status,202);
-assert.equal((await payload(rpc('tools/list',{},version))).result.tools.length,16);
+assert.equal((await payload(rpc('tools/list',{},version))).result.tools.length,17);
 assert.equal((await payload(rpc('tools/call',{name:'missing'},version))).error.code,-32602);
 assert.equal((await payload(rpc('tools/call',{name:ship,arguments:{cartons:[]}},version))).result.isError,true);
 const latest='2026-07-28',_meta={
@@ -155,7 +189,7 @@ do {
   const response=(await payload(rpc('resources/list',{cursor},version))).result;
   listing.push(...response.resources);cursor=response.nextCursor;
 }while(cursor);
-assert.equal(new Set(listing.map(row=>row.uri)).size,169);
+assert.equal(new Set(listing.map(row=>row.uri)).size,182);
 const uri='frameandtether://public/ja/studies';
 const read=(await payload(rpc('resources/read',{uri},version))).result;
 assert.equal(JSON.parse(read.contents[0].text).studies.length,10);

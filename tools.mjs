@@ -24,11 +24,13 @@ const measure = (n) => Number(n.toPrecision(12));
 const result = (title,description,inputSchema,run) => ({title,description,inputSchema,run});
 
 const find = result('Find a furniture design',
-  'Browse the Frame & Tether design directory or filter by kind, feature or exact ID. Omit filters to see all. Returns localized names and links. Check price and availability with the studio.',
+  'Browse the Frame & Tether design directory or filter by kind, feature or exact ID. Omit filters to see all. Returns localized names, buyer category subtitles, illustrative reference sizes, extruded-aluminum profile series and links. Check final drawing dimensions and price with the studio.',
   object({language:lang,kind,design_id:designId,feature:choice([...new Set(designs.flatMap(d=>d.features))],'One visible design feature.')}),
   ({language='en',kind,feature,design_id})=>{
     const matches=designs.filter(d=>(!kind || d.kind===kind) && (!feature || d.features.includes(feature)) && (!design_id || d.id===design_id))
-      .map(d=>({id:d.id,name:d.names[language],kind:d.kind,features:d.features,thumbnail_url:home+'/static/thumbs/'+d.id+'-1.webp',
+      .map(d=>({id:d.id,name:d.names[language],subtitle:d.subtitles[language],kind:d.kind,features:d.features,
+        ref_size:d.ref_sizes[language],profile_spec:d.profiles[language],
+        thumbnail_url:home+'/static/thumbs/'+d.id+'-1.webp',
         url:url(language,d.path),service_url:url(language,d.service)}));
     return {language,count:matches.length,designs:matches,gallery_url:url(language,'/products'),
       next:matches.length ? 'Confirm dimensions, materials, included parts and price with the studio.' :

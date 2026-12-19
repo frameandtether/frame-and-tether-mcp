@@ -13,9 +13,9 @@ const design={id:s,name:s,url,thumbnail_url:url};
 const studies=array(record({id:s,title:s,project_type:s,category:s,classification:s,design_id:s,other_design_ids:strings,
   brief:s,options:s,review:s,url,image_url:url,image_credit:s}));
 const samples={sample_terms:s,sample_url:url,availability:s};
-const guide=record({lead:s,overview:s,story:s,custom:s,fit:s,materials:s,a:s,b:s,scope:s,production:s,care:s});
+const guide=record({subtitle:s,ref_size:s,custom_range:s,profile_spec:s,workflow:s,lead:s,overview:s,story:s,custom:s,fit:s,materials:s,a:s,b:s,scope:s,production:s,care:s});
 export const outputs={
-  find_furniture:localized({count:i,designs:array(record({...design,kind:s,features:strings,service_url:url})),gallery_url:url,next:s}),
+  find_furniture:localized({count:i,designs:array(record({...design,subtitle:s,kind:s,features:strings,ref_size:s,profile_spec:s,service_url:url})),gallery_url:url,next:s}),
   check_room_fit:record({unit:s,available:dims,options:array(record({rotation_degrees:i,remaining:dims,fits:b,exact_fit:b})),
     any_fit:b,height_checked:b,scope:s,guide_url:url,planner_url:url}),
   check_delivery_access:record({unit:s,clearance_per_side:n,allow_tipping:b,
@@ -35,13 +35,20 @@ export const outputs={
   recommend_furniture:localized({recommendations:array(record({...design,matched:strings,unmatched:strings,review:s})),planner_url:url,privacy_url:url,scope:s}),
   find_design_studies:localized({studies,count:i,index_url:url}),
   compare_materials:localized({materials:array(record({id:s,name:s,details:s,question:s})),library_url:url,comparison_url:url,...samples}),
-  explore_customization:localized({design:record(design),customization:s,measurements:strings,fit:s,materials:s,review:s,drawing_terms:s,
+  explore_customization:localized({design:record(design),subtitle:s,ref_size:s,custom_range:s,profile_spec:s,workflow:s,customization:s,measurements:strings,fit:s,materials:s,review:s,drawing_terms:s,
     revisions:s,approval_url:url,...samples}),
   get_privacy_options:localized({intro:s,stages:array(record({id:s,title:s,details:strings,url})),customs:strings,policy_url:url}),
   get_shipping_information:localized({responsibilities:s,confirmation:s,steps:array(record({title:s,details:s})),delivery_options:strings,
-    packaging:strings,destinations_url:url,access_url:url,policy_url:url}),
+    packaging:strings,duty_calculator_url:url,destinations_url:url,access_url:url,policy_url:url}),
   get_commission_process:localized({stages:array(record({id:s,title:s,overview:s,deliverable:s,approval:s,timing:s,url})),components:strings,
     terms:strings,pricing_url:url,brief_url:url}),
   search_knowledge_base:localized({count:i,articles:array(record({id:s,title:s,summary:s,group:s,category:s,url,image_url:url})),journal_url:url}),
-  get_project_documents:localized({documents:array(record({id:s,format:s,title:s,url})),resources_url:url})
+  get_project_documents:localized({documents:array(record({id:s,format:s,title:s,url})),resources_url:url}),
+  get_open_plans:localized({count:i,intro:s,license:s,index_url:url,
+    plans:array(record({id:s,title:s,summary:s,license:s,url,markdown_url:url,hero_image_url:url,
+      dimensions:s,backrest_angles:s,clear_opening:s,anchor_points:s,bom_count:i,
+      downloads:array(record({format:s,label:s,url})),
+      bom:array(record({code:s,name:s,spec:s,size:s,qty:s,note:s})),
+      coordinates:array(record({component:s,coords:s,detail:s})),
+      steps:array(record({step:i,title:s,details:s}))},['backrest_angles','clear_opening','anchor_points','bom','coordinates','steps']))})
 };

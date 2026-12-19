@@ -3,6 +3,11 @@ export default {
   "en": {
     "products": {
       "sectioned-upholstered-bench": {
+        "subtitle": "Custom Extruded-Aluminum Bondage Bench & Modular BDSM Restraint Bench",
+        "ref_size": "1680 × 480 × 500 mm (illustrative studio reference; final dimensions set on the approved drawing)",
+        "custom_range": "Length (A) 1350–2000 mm · Pad width 420–580 mm · Main pad height (B) 440–560 mm",
+        "profile_spec": "EU 4040 / 4080 heavy 6063-T5/T6 extruded aluminum (wall ≥ 2.2 mm), matte black anodized or powder-coated",
+        "workflow": "2D/3D multi-pad layout drawing approval → upholstery, strap & hardware swatch sign-off → Foshan frame machining & multi-pad upholstery → fit & finish QC → neutral flat-pack or crated dispatch",
         "lead": "Look down from above and the layout of a bondage bench comes into focus. Black straps cross each pad, from the broad center to the narrow outer pair.",
         "overview": "Should the buckles catch the light or blend into the straps? Ask for the straps and hardware to be itemized separately in your quote.",
         "story": "Consider the room from two positions. From the doorway, a row of short pads gives the bench a rhythm that can follow the divisions of wall panels or cabinetry. From close up, you see the frame between the pads and the narrow border around each one. Changing the number of sections changes both impressions. A longer central pad gives the eye a place to rest. Several shorter divisions bring more of the edging into view. The arched bench offers a quieter alternative if the room already has a strong pattern.",
@@ -34,6 +39,11 @@ export default {
         ]
       },
       "arched-upholstered-bench": {
+        "subtitle": "Discreet Custom Aluminum Spanking Bench & Bedroom Bondage Bench",
+        "ref_size": "1320 × 440 × 520 mm (illustrative studio reference; final dimensions set on the approved drawing)",
+        "custom_range": "Length (A) 1100–1600 mm · Width 380–520 mm · Arch height (B) 440–580 mm",
+        "profile_spec": "EU 4040 heavy 6063-T5/T6 extruded aluminum (wall ≥ 2.0 mm), clear satin anodized or powder-coated",
+        "workflow": "2D/3D curve drawing approval → finish & curved ribbed upholstery swatch sign-off → Foshan CNC profile cutting & upholstery → dimensional QC → neutral export dispatch",
         "lead": "The curve of a spanking bench meets the proportions of a bedroom bench. A line of red stitching picks up the color of the bondage rope in the room view.",
         "overview": "For a discreet bedroom, ask for black stitching. For a dedicated playroom, bring the red of your rope or cuffs into the piping.",
         "story": "A bed already gives a room a long horizontal edge. A second straight edge at its foot can make the two pieces look like a single block. Here, the upholstery rolls away from the crown of the bench and ends just above a slim, bright base. The small shadow between them gives each material its own outline. A fine line of piping follows the curve at either end. It is a small place to introduce the color of a headboard or a curtain without repeating it across the whole bench.",
@@ -65,6 +75,11 @@ export default {
         ]
       },
       "burgundy-upholstered-chair": {
+        "subtitle": "Discreet D/s Throne Chair & BDSM Armchair with Concealed Cuff Drawer",
+        "ref_size": "720 × 680 × 860 mm · Clear seat width (A) 540 mm · Seat height (B) 450 mm (illustrative reference)",
+        "custom_range": "Clear seat width (A) 480–620 mm · Depth 620–760 mm · Seat height (B) 410–490 mm · Custom drawer clearance",
+        "profile_spec": "EU 4040 precision 6063-T5/T6 extruded aluminum (wall ≥ 2.0 mm), brushed silver anodized or custom dark finish",
+        "workflow": "2D/3D seat-and-drawer clearance drawing approval → covering & frame swatch sign-off → Foshan aluminum joinery, runner fitting & upholstery → travel & seam QC → neutral crated dispatch",
         "lead": "A burgundy throne for a consensual D/s ritual. Close the shallow drawer and the pair of padded cuffs disappears beneath the seat.",
         "overview": "Tell us the size of your cuffs or collar, including the buckle. We can plan the drawer lining and clearance without a photo of your collection.",
         "story": "The chair began with a familiar problem. A small object that belongs near a chair often ends up on a nearby table. A drawer under the seat keeps it within the footprint of the chair. From the front, a slim aluminum rail follows the lower edge of the cushion. Opening the drawer reveals a lining close in color to the seat. Keeping that strip of metal narrow leaves more room for upholstery, but also limits the height of what can be stored. That tradeoff is worth reviewing early.",
@@ -96,6 +111,11 @@ export default {
         ]
       },
       "inset-cushion-stool": {
+        "subtitle": "Discreet Custom Aluminum Queening Stool & Removable-Insert Dressing Stool",
+        "ref_size": "460 × 460 × 470 mm · Center insert Ø 240 mm (illustrative studio reference)",
+        "custom_range": "Square top width (A) 400–540 mm · Fitted height (B) 410–510 mm · Opening Ø 190–280 mm",
+        "profile_spec": "EU 3030 / 4040 6063-T5/T6 extruded aluminum (wall ≥ 2.0 mm), satin silver anodized or custom powder-coated",
+        "workflow": "2D/3D top & aperture drawing approval → folded-edge seam & foam swatch sign-off → Foshan frame assembly & precision insert upholstery → plug-fit tolerance QC → neutral carton dispatch",
         "lead": "With the insert in place, it looks like a dressing stool. Lift the round cushion and the distinctive padded opening of a queening stool comes into view.",
         "overview": "Matching upholstery makes the insert less conspicuous. A contrast pull tab can echo the color of a favorite collar.",
         "story": "The contrast between a circle and a square is most apparent when the stool is seen from above. From across the room, it is the thickness of the upholstered top and the amount of exposed aluminum that you notice. That makes this a useful piece to design in two views. A matching insert lets the square outline dominate. A different color draws attention to the center. The same trim can follow both shapes, carrying a detail from a dressing chair into a much smaller piece.",
@@ -125,6 +145,11 @@ export default {
         ]
       },
       "canopy-bed": {
+        "subtitle": "Custom Aluminum Bondage Canopy Bed & Four-Poster BDSM Restraint Bed",
+        "ref_size": "2160 × 1720 × 2120 mm · Sized around a 1600 × 2000 mm mattress reference (illustrative rendering)",
+        "custom_range": "Outside width (A) 1520–2160 mm · Length 2020–2320 mm · Canopy height (B) 1950–2350 mm (knockdown rails for lift access)",
+        "profile_spec": "EU 4080 / 8080 heavy 6063-T5/T6 extruded aluminum (wall ≥ 2.5–3.0 mm), matte black anodized (no suspension load rating implied)",
+        "workflow": "Mattress & room-clearance 3D drawing approval → anodized finish & hardware review → Foshan long-rail CNC machining & trial dry-fit → joint & labeling QC → neutral knockdown crated dispatch",
         "lead": "The black rings are easy to miss from the doorway. Seen from the pillow, they give this four-poster the character of a bondage bed.",
         "overview": "Ask for a drawing that shows which rings are visible from the door. The rendering establishes no load rating or approval for suspension.",
         "story": "A canopy bed changes the apparent height of a room even when the upper frame is completely open. A rail that follows the top of a window can make the bed feel connected to the architecture. A lower line can give the sleeping area its own scale in a high room. The design shown keeps the mattress close to the lower rails and leaves the sides open. Before choosing an overall height, compare a view from the door with the view from the pillow. The same crossbar can look very different from those two positions.",
@@ -153,6 +178,11 @@ export default {
         ]
       },
       "freestanding-frame": {
+        "subtitle": "Freestanding Aluminum Bondage Frame & Modular BDSM Sling Rig",
+        "ref_size": "2080 × 900 × 2140 mm (illustrative studio reference; site and load review required separately)",
+        "custom_range": "Base width (A) 1650–2300 mm · Foot depth 800–1100 mm · Frame height (B) 1950–2350 mm",
+        "profile_spec": "EU 8080 heavy 6063-T5/T6 double-slot extruded aluminum (wall ≥ 3.0 mm) with gusseted feet (qualified load assessment required before use)",
+        "workflow": "Room layout & professional technical review → finish, sling & hardware specification sign-off → Foshan heavy-profile machining & full dry-fit assembly → dimensional & fastener QC → neutral knockdown export crate",
         "lead": "A dark sling hangs between two buckled loops. Set against the open frame, it gives a private BDSM playroom a clear focal point.",
         "overview": "The sling, loops and frame need separate specifications. Any proposed use and load limits require written review by a qualified professional.",
         "story": "An open frame can look small against an empty wall and much larger when placed beside a door or sofa. The element most easily missed in a front view is the base. Its projecting ends affect how people move past the piece. We start with a plan of the actual room and a view facing the frame. Looking at them together helps separate the space the furniture occupies from the space that needs to remain clear around it. The position of the seat also affects the view across the room.",
@@ -182,6 +212,11 @@ export default {
         ]
       },
       "suspended-daybed": {
+        "subtitle": "Custom Aluminum Suspended BDSM Daybed & Architectural Bondage Lounge Frame",
+        "ref_size": "2140 × 1060 × 2180 mm (illustrative indoor reference; not rated for human suspension)",
+        "custom_range": "Frame length (A) 1850–2300 mm · Width 900–1300 mm · Peak height (B) 1950–2350 mm",
+        "profile_spec": "EU 6060 / 8080 heavy 6063-T5/T6 extruded aluminum (wall ≥ 2.5–3.0 mm), dark anodized or architectural powder coat",
+        "workflow": "Interior clearance & site-condition drawing approval → indoor/UV upholstery & chain hardware sign-off → Foshan mitered gable machining, dry-fit & dual-pad upholstery → pre-dispatch QC → neutral knockdown crate",
         "lead": "A red panel hangs on fine chains above the lower cushion. The contrast between taut metal and soft upholstery brings a suspension motif into a BDSM suite.",
         "overview": "Choose whether to emphasize the chains or let them blend into the frame. The image does not establish suitability for suspending a person.",
         "story": "The pitched outline gives the daybed a clear center even when it stands away from a wall. The open sides preserve views across the room. Below the peak, the upper upholstered element casts a shadow over the lower one, so changing the color of either surface changes how the pair reads. A quieter fabric on one level can make the other stand out. We look at the room from its main entrance and from nearby seating before deciding how prominent the upper outline should be.",
@@ -212,6 +247,11 @@ export default {
         ]
       },
       "red-top-low-table": {
+        "subtitle": "Discreet Bondage Coffee Table in Custom Extruded Aluminum",
+        "ref_size": "1200 × 640 × 380 mm (illustrative studio reference; rings are non-load-rated design details)",
+        "custom_range": "Tabletop length (A) 900–1500 mm · Depth 500–800 mm · Height (B) 330–450 mm",
+        "profile_spec": "EU 4040 heavy 6063-T5/T6 matte black anodized aluminum chassis with recessed under-rail ring mounts",
+        "workflow": "Sofa-reach & walkway 2D/3D drawing approval → top surface, edge profile & frame finish swatch sign-off → Foshan frame fabrication & top bonding → levelness & finish QC → neutral flat-pack or assembled crate dispatch",
         "lead": "A coffee cup sits on the red top. Just below its edge, black loops hang from metal rings, a discreet reference to bondage in an everyday living room.",
         "overview": "Ask how the fittings would look from the sofa. The rings and loops are design references with no stated load rating.",
         "story": "A low table is often seen from above. That makes its surface a much larger field of color than a narrow shelf or an armrest. In this design the red top takes up most of the view from the sofa, while the open base allows the rug to remain visible from across the room. A thin dark border helps the two colors meet. To judge the effect at home, lay a piece of paper or fabric in the approximate color and size on the floor beside the sofa.",
@@ -241,6 +281,11 @@ export default {
         ]
       },
       "full-length-storage-mirror": {
+        "subtitle": "Discreet Hidden BDSM Storage Mirror & Concealed Restraint Harness Cabinet",
+        "ref_size": "620 × 460 × 1780 mm (illustrative studio reference; final rear rail map set on drawing)",
+        "custom_range": "Width 500–780 mm · Foot depth (A) 400–540 mm · Overall height (B) 1650–1920 mm · Custom rear rail spacing",
+        "profile_spec": "EU 4040 6063-T5/T6 dark anodized aluminum perimeter & anti-tip foot base with safety-backed mirror glass",
+        "workflow": "Sightline & rear-rail reach drawing approval → frame finish & safety-glass backing confirmation → Foshan frame assembly, rail fitting & stability check → mirror surface & crate-protection QC → neutral timber crate dispatch",
         "lead": "From the front, a dressing mirror. On the reverse, a place for a bondage harness and matching cuffs, out of sight from the doorway when the mirror faces the entrance.",
         "overview": "Tell us the hanging length of your harness and how much space your cuffs need. We can map the rails from those dimensions alone.",
         "story": "A mirror can conceal a rail from someone standing directly in front of it while leaving the same rail visible from the doorway. The position of the piece matters as much as the design of the back. Imagine arriving at the room, walking past the mirror and turning toward a wardrobe. Each position gives a different view of the storage. An offset from the wall may make the rails easier to reach. Turning the mirror slightly can then change what a visitor sees in the reflection.",
@@ -272,6 +317,11 @@ export default {
         ]
       },
       "tabletop-brass-bell": {
+        "subtitle": "Custom D/s Ritual Brass Bell & BDSM Service Bell on Aluminum Stand",
+        "ref_size": "220 × 120 × 260 mm (illustrative studio reference; standalone or bundled with room orders)",
+        "custom_range": "Stand width (A) 180–280 mm · Depth 100–150 mm · Overall height (B) 220–320 mm · Custom pull strap",
+        "profile_spec": "Compact EU 2020 / 3030 6063-T5 dark anodized extruded aluminum stand with machined/cast brass bell",
+        "workflow": "Proportion & finish confirmation → brass surface & pull-strap swatch check → stand machining, brass finishing & chime inspection → protective foam-lined neutral parcel or consolidated crate dispatch",
         "lead": "For partners who share a D/s service ritual, a single chime can mark an agreed beginning. The brass bell echoes the ring on the collar beside it.",
         "overview": "A matching pull can carry the color of a collar or blindfold into the bell design. Let us know which detail has meaning for you.",
         "story": "The stand leaves an open space on either side of the bell. Seen against a pale wall, the dark uprights give the brass a clear outline. On a dark cabinet, the bell itself becomes the strongest detail. Matching one finish to a drawer pull or a table frame can tie the piece to the room without repeating every color.",
@@ -687,6 +737,46 @@ export default {
         "summary": "Use a guest-arrival rehearsal and a practical maker brief to plan a discreet custom bench that works when someone arrives early or stays longer.",
         "path": "/blog/discreet-custom-bench-guest-room",
         "cover": "/static/journal/discreet-custom-bench-guest-room.webp"
+      },
+      {
+        "slug": "aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "title": "Extruded Aluminum vs. Welded Steel vs. Solid Wood for Custom BDSM Furniture",
+        "group": "materials",
+        "summary": "Compare extruded aluminum profiles, welded structural steel and solid hardwood across weight, corrosion resistance, modularity, flat-pack shipping and repairability before commissioning custom BDSM furniture.",
+        "path": "/blog/aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "cover": "/static/journal/aluminum-vs-steel-vs-wood-bdsm-furniture.webp"
+      },
+      {
+        "slug": "discreet-hidden-bdsm-furniture-apartments",
+        "title": "Discreet and Hidden-in-Plain-Sight Custom BDSM Furniture for Apartments",
+        "group": "personal",
+        "summary": "How to plan discreet, dual-use BDSM benches, chairs, queening stools, mirrors and canopy beds that pass the doorway sightline test in modern apartments and shared homes.",
+        "path": "/blog/discreet-hidden-bdsm-furniture-apartments",
+        "cover": "/static/journal/discreet-hidden-bdsm-furniture-apartments.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-shipping-cbm-access-guide",
+        "title": "Custom BDSM Furniture Shipping, Crating, CBM and Delivery Access Guide",
+        "group": "professional",
+        "summary": "Learn how to calculate shipping volume (CBM), compare air and sea freight, check doorway and elevator clearance, and prepare for discreet international delivery of custom aluminum furniture.",
+        "path": "/blog/custom-bdsm-furniture-shipping-cbm-access-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-shipping-cbm-access-guide.webp"
+      },
+      {
+        "slug": "commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "title": "Commercial Playroom, Studio and Boutique Hotel BDSM Furniture Specification Guide",
+        "group": "professional",
+        "summary": "A technical procurement specification guide for interior designers, boutique hotels, photography studios and commercial venues commissioning durable, cleanable custom aluminum BDSM furniture.",
+        "path": "/blog/commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "cover": "/static/journal/commercial-dungeon-studio-hotel-furniture-spec-guide.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "title": "Custom BDSM Furniture Cost Breakdown: Materials, Engineering, Crating and Quote Comparison Guide",
+        "group": "professional",
+        "summary": "Understand what actually drives the price of custom extruded-aluminum BDSM furniture—from 4040 vs 8080 profiles, anodizing, upholstery and sampling to ISPM-15 export crating, freight CBM and apples-to-apples quote comparison.",
+        "path": "/blog/custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-cost-breakdown-quote-guide.webp"
       }
     ],
     "groups": {
@@ -736,7 +826,7 @@ export default {
         "title": "International Shipping",
         "details": [
           "International shipments are accompanied by accurate customs documentation in accordance with applicable import and export requirements.",
-          "We declare the actual goods. You handle clearance, duties and taxes."
+          "We declare the actual goods. The written quote specifies who handles import clearance, duties and taxes."
         ]
       },
       "support": {
@@ -791,9 +881,13 @@ export default {
         "Transit and local clearance follow dispatch. Report any issue promptly with the order reference."
       ]
     },
-    "shipping": "We arrange transport only. You handle customs clearance, pay duties and taxes, and arrange for the furniture to be carried inside and installed.",
+    "shipping": "With standard delivery, you handle import clearance and pay duties and taxes. On eligible routes we offer DDP (Delivered Duty Paid) and handle import clearance, duties and import taxes for you. Unloading, carry-in and installation are separate unless agreed in writing.",
     "shipping_intro": "Send your city, country, postal code and quantity. We check carrier availability, packed dimensions, freight and the handover point before the order is finalized.",
     "shipping_steps": [
+      [
+        "Can you deliver with duties and taxes included?",
+        "The written DDP quote specifies the delivery point, who will act as importer and which charges are included. Do not add import duties or taxes again."
+      ],
       [
         "Plan the packing list",
         "Allow for protective corners, padding and crates. Ask for each package number, outside dimensions, gross weight and count. Use estimates for planning and confirmed packed figures for booking."
@@ -873,11 +967,1032 @@ export default {
     },
     "blank": "Blank PDF",
     "schedule": "Download spreadsheet",
-    "fit_advice": "A physician on our team advises our designers during the design stage."
+    "fit_advice": "A physician on our team advises our designers during the design stage.",
+    "open_plans": [
+      {
+        "id": "foldable-4040-stealth-bench",
+        "title": "Foldable 4040 stealth bench",
+        "summary": "Open Plan #01: build specification, 26-item 4040 aluminum BOM, millimeter hole coordinates, and printable PDF assembly manual for a foldable stealth bench (1200 x 560 x 480 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/foldable-4040-stealth-bench",
+        "markdown_path": "/open-plans/foldable-4040-stealth-bench.md",
+        "hero_image": "/static/open-plans/foldable-4040-stealth-bench/01-incline.webp",
+        "dimensions": "1200 x 560 x 480 mm (folded 175 mm)",
+        "backrest_angles": "0 / 15 / 30 / 45 deg",
+        "anchor_points": "8 x DIN 580 M8",
+        "bom_count": 26,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Download PDF engineering manual",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Download Excel BOM (.xlsx)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Download CSV cut list (.csv)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A1",
+            "name": "Main longitudinal side rails",
+            "spec": "4040 heavy-duty 6063-T5/T6 anodized black, wall >= 2.2 mm",
+            "size": "1200",
+            "qty": "2",
+            "note": "Pre-load 18 M8 T-nuts per rail before capping"
+          },
+          {
+            "code": "A2",
+            "name": "Main frame transverse crossbars",
+            "spec": "4040 heavy-duty anodized black",
+            "size": "260",
+            "qty": "3",
+            "note": "Mount at X = 60, 430, 1140 mm"
+          },
+          {
+            "code": "A3",
+            "name": "Recessed central rack carrier",
+            "spec": "2020 anodized black aluminum",
+            "size": "670",
+            "qty": "1",
+            "note": "Flush with A1 bottom between X = 430 and 1140 mm"
+          },
+          {
+            "code": "B1",
+            "name": "Wide anti-tip foot base bars",
+            "spec": "4040 heavy-duty anodized black",
+            "size": "560",
+            "qty": "2",
+            "note": "Front and rear floor base for lateral stability"
+          },
+          {
+            "code": "B2",
+            "name": "Vertical leg columns",
+            "spec": "4040 heavy-duty anodized black",
+            "size": "300",
+            "qty": "4",
+            "note": "Center-to-center 300 mm; top bears under A1"
+          },
+          {
+            "code": "B3",
+            "name": "Leg portal upper tie bars",
+            "spec": "4040 heavy-duty anodized black",
+            "size": "260",
+            "qty": "2",
+            "note": "Mount 40 mm below top of B2 columns"
+          },
+          {
+            "code": "C1-BAR",
+            "name": "Front ankle-roller bar",
+            "spec": "Dia 25 x 2.0 mm stainless or black steel tube",
+            "size": "420",
+            "qty": "1",
+            "note": "Removable front roller mounted at H = 180 mm"
+          },
+          {
+            "code": "C1-FOAM",
+            "name": "NBR ankle roller pads",
+            "spec": "Black closed-cell NBR foam, ID 24 x OD 80 mm",
+            "size": "160",
+            "qty": "2",
+            "note": "Slide onto outer ends of C1-BAR"
+          },
+          {
+            "code": "C2-RACK",
+            "name": "Recessed 3-notch steel ladder rack",
+            "spec": "6 mm powder-coated steel, 3 valleys and 4 crests",
+            "size": "340 x 36 x 6",
+            "qty": "1",
+            "note": "Crest tops stay at least 20 mm below A1 top"
+          },
+          {
+            "code": "C2-ARM",
+            "name": "Twin-strap backrest strut arm",
+            "spec": "Two 20 x 4 mm flat steel straps with Dia 12 mm stainless pin",
+            "size": "260",
+            "qty": "1",
+            "note": "Folded height 16 mm with pull-ring lock pin"
+          },
+          {
+            "code": "C2-BRKT",
+            "name": "Backrest clevis pivot bracket",
+            "spec": "4 mm powder-coated steel U-bracket",
+            "size": "90 x 50 x 32",
+            "qty": "1",
+            "note": "Bolts to P1 at u = 360 mm, v = +/-18 mm"
+          },
+          {
+            "code": "D1",
+            "name": "Folding diagonal leg-lock braces",
+            "spec": "5 mm powder-coated steel flat bar, 240.0 mm centers",
+            "size": "270 x 25 x 5",
+            "qty": "4",
+            "note": "Lower pivot on B2; upper star knob on A1"
+          },
+          {
+            "code": "T1",
+            "name": "Concealed under-seat storage tray",
+            "spec": "1.5 mm powder-coated steel or aluminum pan",
+            "size": "310 x 250 x 35",
+            "qty": "1",
+            "note": "Hangs in rear bay underneath magnetic seat P2"
+          },
+          {
+            "code": "P1",
+            "name": "Tiltable backrest cushion",
+            "spec": "18 mm birch plywood, 50 mm 45D foam, black leather",
+            "size": "720 x 340 x 68",
+            "qty": "1",
+            "note": "Install M6 pronged T-nuts before upholstering"
+          },
+          {
+            "code": "P2",
+            "name": "Removable magnetic seat cushion",
+            "spec": "18 mm birch plywood, 50 mm 45D foam, black leather",
+            "size": "400 x 340 x 68",
+            "qty": "1",
+            "note": "Mounts at X = 20 to 420 mm with four magnets"
+          },
+          {
+            "code": "HW-CORN40",
+            "name": "4040 heavy-duty corner gussets",
+            "spec": "Black anodized cast aluminum with M8 bolts",
+            "size": "40 x 40",
+            "qty": "24",
+            "note": "12 for main frame and 12 for leg portals"
+          },
+          {
+            "code": "HW-CORN20",
+            "name": "2020 corner gussets for A3",
+            "spec": "Black anodized 2020 brackets with bolts",
+            "size": "20 x 20",
+            "qty": "4",
+            "note": "Secures A3 carrier to A2 crossbars"
+          },
+          {
+            "code": "HW-HINGE",
+            "name": "4040 heavy-duty folding hinges",
+            "spec": "Black zinc-alloy or steel 4040 butt hinges",
+            "size": "40 x 40",
+            "qty": "4",
+            "note": "Inner faces at X = 120 and X = 1080 mm"
+          },
+          {
+            "code": "HW-BACKH",
+            "name": "3-inch stainless backrest hinges",
+            "spec": "304 stainless steel, 3.0 mm leaf, matte black",
+            "size": "75 x 50 x 3",
+            "qty": "2",
+            "note": "Connects P1 rear edge to A2 at X = 440 mm"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "Elongated M8 T-slot nuts",
+            "spec": "20 mm carbon steel sliding nuts for Slot 8",
+            "size": "M8 x 20",
+            "qty": "52",
+            "note": "36 pre-loaded into A1 rails plus 16 for legs"
+          },
+          {
+            "code": "HW-KNOB",
+            "name": "M8 star-grip locking knobs",
+            "spec": "Black nylon knob with M8 x 25 stainless stud",
+            "size": "M8 x 25",
+            "qty": "4",
+            "note": "Loosen two turns for tool-free leg folding"
+          },
+          {
+            "code": "HW-BOLT",
+            "name": "Grade 8.8 hex socket bolt kit",
+            "spec": "Black oxide ISO 4762 M8 and M6 bolts with washers",
+            "size": "M8 / M6",
+            "qty": "1",
+            "note": "Includes four M8 locknuts and pivot sleeves"
+          },
+          {
+            "code": "HW-EYE",
+            "name": "Forged M8 lifting eye bolts",
+            "spec": "304 stainless DIN 580 with nylon washers",
+            "size": "M8",
+            "qty": "8",
+            "note": "Four on A1 rails and four on B1 foot ends"
+          },
+          {
+            "code": "HW-MAG",
+            "name": "Countersunk neodymium magnets",
+            "spec": "N52 Dia 20 x 4 mm magnets with strike washers",
+            "size": "20 x 4",
+            "qty": "4",
+            "note": "Retains P2 seat cushion without visible latches"
+          },
+          {
+            "code": "HW-FOOT",
+            "name": "Articulating rubber leveling feet",
+            "spec": "M8 threaded stem with Dia 40 mm rubber pad",
+            "size": "M8 x 40",
+            "qty": "4",
+            "note": "Mount beneath B1 ends at L = 40 and 520 mm"
+          },
+          {
+            "code": "HW-TRIM",
+            "name": "Slot covers and 4040 end caps",
+            "spec": "6 m black 8 mm PVC slot strip and 10 end caps",
+            "size": "40 x 40",
+            "qty": "1",
+            "note": "Cover all skin-contact slots and open ends"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 60, 430, 1140 mm",
+            "detail": "Inner slot: A2 crossbars and corner gussets"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 150, 350 mm",
+            "detail": "Inner slot: T1 concealed storage tray flanges"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 120, 1080 mm",
+            "detail": "Bottom slot: 4040 inward-folding leg hinges"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 269.5, 930.5 mm",
+            "detail": "Outer slot: D1 star-knob locks for 240.0 mm braces"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 300, 860 mm",
+            "detail": "Outer slot: upper DIN 580 M8 eye bolts"
+          },
+          {
+            "component": "A3 + C2",
+            "coords": "X = 640, 740, 840 mm",
+            "detail": "Notch valleys for 45, 30, and 15 degrees; recessed 20 mm"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 130, 430 mm",
+            "detail": "Top slot: B2 leg columns at 300 mm center spacing"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 35, 525 / 40, 520 mm",
+            "detail": "Top slot: low M8 eye bolts; bottom slot: rubber leveling feet"
+          },
+          {
+            "component": "B2 (x4)",
+            "coords": "H = 150 / 260 mm",
+            "detail": "Outer slot: D1 lower pivot; inner slot: B3 tie bar"
+          },
+          {
+            "component": "P1 Board",
+            "coords": "u = 360, v = +/-18 mm",
+            "detail": "Four M6 pronged T-nuts for C2 clevis bracket"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Pre-load 18 M8 T-nuts into each A1 rail",
+            "details": "Before fitting crossbars or end caps, slide all 18 elongated 20 mm M8 T-nuts into each A1 rail (8 inner, 4 outer, 4 bottom, 2 top) and hold rough positions with painter's tape."
+          },
+          {
+            "step": 2,
+            "title": "Assemble main perimeter frame and A3 recessed rack",
+            "details": "Bolt A1 rails to the three A2 crossbars at X = 60, 430, and 1140 mm and check diagonals within 1.5 mm. Fit the 2020 A3 carrier flush with the bottom of A1 and mount the 6 mm steel ladder rack."
+          },
+          {
+            "step": 3,
+            "title": "Build both 560 mm portal leg frames",
+            "details": "Mount two 300 mm B2 columns onto each 560 mm B1 foot bar at 300 mm center-to-center spacing, add B3 tie bars 40 mm below the top, and install leveling feet and low eye bolts."
+          },
+          {
+            "step": 4,
+            "title": "Fit folding hinges and 45-degree D1 locking braces",
+            "details": "Attach four 4040 folding hinges at X = 120 and X = 1080 mm, apply 1 mm silicone pads on B2 tops, seat the columns flush under A1, and lock the four 240.0 mm D1 braces with star knobs."
+          },
+          {
+            "step": 5,
+            "title": "Install backrest T-nuts, hinges, and twin-strap strut",
+            "details": "Press M6 pronged T-nuts into the P1 plywood back before upholstering. Mount the two 3-inch hinges to A2 at X = 440 mm, bolt the C2 clevis and twin-strap arm, drop in tray T1, and set magnetic seat P2."
+          },
+          {
+            "step": 6,
+            "title": "Finish ankle roller, anchor bolts, and safety trim",
+            "details": "Attach the removable C1 foam roller at H = 180 mm, tighten all eight M8 eye bolts at least 10 mm deep with nylon washers, press 8 mm PVC covers into exposed slots, and snap on all 10 end caps."
+          }
+        ]
+      },
+      {
+        "id": "8080-9-ring-portal-gantry",
+        "title": "8080 9-ring portal gantry",
+        "summary": "Open Plan #02: build specification, 16-item EU 8080 aluminum BOM, 2 x 6000 mm stock nesting plan, millimeter miter and slot coordinates, and printable PDF assembly manual for a 9-ring portal gantry (2080 x 833.1 x 2140 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/8080-9-ring-portal-gantry",
+        "markdown_path": "/open-plans/8080-9-ring-portal-gantry.md",
+        "hero_image": "/static/open-plans/8080-9-ring-portal-gantry/01-living-room.webp",
+        "dimensions": "2080 x 833.1 x 2140 mm (2144 mm w/ 4 mm caps)",
+        "clear_opening": "1920 x 2060 mm",
+        "anchor_points": "9 x DIN 580 M8 (Slot 10 may use M10)",
+        "bom_count": 16,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Download PDF engineering manual",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Download Excel BOM (.xlsx)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Download CSV cut list (.csv)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A",
+            "name": "Top beam",
+            "spec": "EU 8080 heavy 6063-T5/T6 black anodized, wall >= 3.0 mm, Slot 8",
+            "size": "1920.0",
+            "qty": "1",
+            "note": "90-degree square cuts (+/-0.5 mm); pre-load 17 T-nuts"
+          },
+          {
+            "code": "B",
+            "name": "Vertical posts",
+            "spec": "EU 8080 heavy 6063-T5/T6 black anodized, Slot 8",
+            "size": "2060.0",
+            "qty": "2",
+            "note": "90-degree square cuts (+/-0.5 mm); pre-load 20 T-nuts per post"
+          },
+          {
+            "code": "C",
+            "name": "Foot base bars",
+            "spec": "EU 8080 heavy 6063-T5/T6 black anodized, Slot 8",
+            "size": "833.1",
+            "qty": "2",
+            "note": "90-degree square cuts; flush with E tips; 12 T-nuts per foot"
+          },
+          {
+            "code": "D",
+            "name": "Top diagonal braces",
+            "spec": "EU 8080 heavy 6063-T5/T6 black anodized, Slot 8",
+            "size": "652.1 L / 492.1 S",
+            "qty": "2",
+            "note": "Mirrored 45-degree (+/-0.2 deg); leg 348.0 mm; 4 T-nuts each"
+          },
+          {
+            "code": "E",
+            "name": "Bottom diagonal braces",
+            "spec": "EU 8080 heavy 6063-T5/T6 black anodized, Slot 8",
+            "size": "532.5 L / 372.5 S",
+            "qty": "4",
+            "note": "Mirrored 45-degree (+/-0.2 deg); leg 263.4 mm; 4 T-nuts each"
+          },
+          {
+            "code": "F",
+            "name": "90-degree double-slot gussets",
+            "spec": "Die-cast black aluminum 8-hole gusset, 40 mm pitch, Slot 8 tabs",
+            "size": "80 x 80 x 78",
+            "qty": "6",
+            "note": "2 top + 4 base; 8 bolts each (48 total); 9 to 11 mm flange"
+          },
+          {
+            "code": "G",
+            "name": "45-degree acute gussets",
+            "spec": "8080 45-degree 4-hole gusset (or 24 x 4040 45-degree 2-hole twin-mounted)",
+            "size": "85 x 85 x 78",
+            "qty": "12",
+            "note": "12 acute corners; 4 bolts per corner (48 total); bolt >= 55 mm from tip"
+          },
+          {
+            "code": "H1",
+            "name": "90-degree bracket bolts",
+            "spec": "Grade 10.9/8.8 black ISO 4762 socket head cap screw",
+            "size": "M8 x 20",
+            "qty": "48",
+            "note": "For 9 to 11 mm cast F flanges; protrusion <= 11.0 mm"
+          },
+          {
+            "code": "H2",
+            "name": "45-degree bracket bolts",
+            "spec": "Grade 10.9/8.8 black ISO 4762 socket head cap screw",
+            "size": "M8 x 16",
+            "qty": "48",
+            "note": "For 6 to 8 mm extruded G flanges; prevents slot-floor bottoming"
+          },
+          {
+            "code": "H3",
+            "name": "Bracket washer sets",
+            "spec": "Black carbon steel DIN 125 flat + DIN 127 spring lock washer",
+            "size": "M8 (OD16 x 1.6)",
+            "qty": "96",
+            "note": "One flat washer plus one spring lock washer per bracket bolt"
+          },
+          {
+            "code": "N1",
+            "name": "Heavy slide-in T-nuts",
+            "spec": "Elongated carbon steel slide-in T-nut, 20 to 22 mm, Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "105",
+            "note": "96 bracket + 9 eye-bolt = 105 exact (order 115 for spares)"
+          },
+          {
+            "code": "J1",
+            "name": "Forged eye bolts",
+            "spec": "304 stainless steel forged DIN 580 closed eye bolt (Slot 10 may use M10)",
+            "size": "M8 x 16-18",
+            "qty": "9",
+            "note": "5 top + 4 post; >= 10 mm engagement; no bent-wire rings"
+          },
+          {
+            "code": "J2",
+            "name": "Oversized fender washers",
+            "spec": "304 stainless steel DIN 9021 heavy fender washer",
+            "size": "M8 (OD24 x 2.0)",
+            "qty": "9",
+            "note": "Bridges 8.2 mm slot lips to spread load and protect finish"
+          },
+          {
+            "code": "J3",
+            "name": "Clocking shim pack",
+            "spec": "304 stainless steel precision shims (18 x 0.5 mm + 18 x 1.0 mm)",
+            "size": "M8 (OD18)",
+            "qty": "1 set",
+            "note": "Clocks all 9 eye bolts strictly vertical at full torque"
+          },
+          {
+            "code": "K",
+            "name": "8080 square end caps",
+            "spec": "Black PA66 nylon push-in cap with 4.0 mm flange, Slot 8",
+            "size": "80 x 80 x 4",
+            "qty": "6",
+            "note": "2 post tops + 4 foot ends; install last after all T-nuts"
+          },
+          {
+            "code": "P",
+            "name": "Anti-slip base pads",
+            "spec": "70A EPDM/NBR rubber strip with 3M adhesive backing",
+            "size": "825 x 76 x 3",
+            "qty": "2",
+            "note": "Underside of both C feet; protects flooring and increases grip"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "D · Top brace (x2)",
+            "coords": "Short 492.1 / Long 652.1 mm",
+            "detail": "Mirrored 45-degree cuts; inner leg mark 348.0 mm; leaves 997.8 mm clear span on A"
+          },
+          {
+            "component": "E · Base brace (x4)",
+            "coords": "Short 372.5 / Long 532.5 mm",
+            "detail": "Mirrored 45-degree cuts; inner leg mark 263.4 mm; outer tips flush with C ends"
+          },
+          {
+            "component": "Top rings #1-#5",
+            "coords": "X = 192, 576, 960, 1344, 1728 mm",
+            "detail": "Beam A upper front slot (Z = 2120 mm); uniform 384 mm pitch centered at 960.0 mm"
+          },
+          {
+            "component": "Post rings (x4)",
+            "coords": "Z = 520, 1695 mm from floor",
+            "detail": "Posts B front inner slot (440 / 1615 mm above C top); 63.5 mm clear above E tip"
+          },
+          {
+            "component": "A · T-nut preload (17)",
+            "coords": "Bottom 6+6 / Front upper 5",
+            "detail": "Bottom slots: L-Fx2, L-Gx1, R-Gx1, R-Fx2; front upper slot: 5 eye-bolt nuts"
+          },
+          {
+            "component": "B · T-nut preload (40)",
+            "coords": "20 per post (6+6+3+5)",
+            "detail": "Front inner slot bottom-to-top MUST be Fx2 -> Gx1 -> Low Ring -> High Ring"
+          },
+          {
+            "component": "C · T-nut preload (24)",
+            "coords": "12 per foot (6 per top slot)",
+            "detail": "Top slots front-to-back: Front Gx1, Front Fx2, Back Fx2, Back Gx1"
+          },
+          {
+            "component": "D & E · T-nut preload (24)",
+            "coords": "4 per brace (2 per short-face slot)",
+            "detail": "One T-nut at each 45-degree end for acute gusset G; bolt >= 55 mm from vertex"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Trial-cut offcut and verify bolt depth",
+            "details": "Cut one 90-degree block and one 45-degree sample from Bar #2's ~938 mm spare tail. Test-tighten F with M8 x 20 and G with M8 x 16 to confirm zero rocking, zero slot-floor marks, and clear 6 mm hex-key access before batch-cutting D and E."
+          },
+          {
+            "step": 2,
+            "title": "Pre-load all 105 slide-in T-nuts",
+            "details": "Slide all 105 heavy 20 to 22 mm T-nuts into their mapped slots and hold with painter's tape. Double-check both B posts' front inner slot reads Fx2 -> Gx1 -> Low Ring -> High Ring from bottom to top."
+          },
+          {
+            "step": 3,
+            "title": "Flat-assemble upper portal and top braces D",
+            "details": "Support both B posts face-up on four level blocks at 1920 mm inner width (2080 mm outer), insert beam A flush, and fit 2 x F. Square diagonals within 1.5 mm, mark 348.0 mm inner legs, seat 2 x D with 4 x G, torque all 32 upper bolts alternately (18 to 22 N.m), and witness-mark."
+          },
+          {
+            "step": 4,
+            "title": "Set foot bases C and two-person controlled lift",
+            "details": "Apply 3 mm EPDM pads under both C feet, scribe 80 mm post-landing marks at midpoint (416.55 +/- 40 mm), and align C parallel at 2000.0 mm centers. With two people, lift the ~39 kg upper portal onto C, add temporary anti-tip props, and snug 4 x F."
+          },
+          {
+            "step": 5,
+            "title": "Install 4 x base braces E and final-torque base",
+            "details": "Mark 263.4 mm up post front and back faces and along C top faces. Seat all 4 x E braces (lower long-edge tips flush with C ends) with 8 x G. Verify plumbness within 1.5 mm/m and zero foot rock, torque all 64 base bolts alternately, witness-mark, then remove props."
+          },
+          {
+            "step": 6,
+            "title": "Clock 9 eye bolts and press-fit 6 end caps",
+            "details": "Center Top Ring #3 at X = 960.0 mm, space #1/#2/#4/#5 at 384 mm pitch, and set post rings at Z = 520 and 1695 mm. Use OD24 x 2.0 mm fender washers plus 0.5 and 1.0 mm clocking shims so every ring locks vertical at full torque (>= 10 mm engaged). Tap on all 6 end caps last."
+          }
+        ]
+      },
+      {
+        "id": "five-piece-aluminum-suite",
+        "title": "Five-piece aluminum suite",
+        "summary": "A split kneeling bench and a low frame face a wall-mounted X, a lit cabinet and a leather armchair. The five pieces share black aluminum profiles and a 47-line parts list. The views are illustrative. Have the wall fixings, stability and loads reviewed before fabrication. No load rating is provided.",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/five-piece-aluminum-suite",
+        "markdown_path": "/open-plans/five-piece-aluminum-suite.md",
+        "hero_image": "/static/open-plans/five-piece-aluminum-suite/01-main-hall.webp",
+        "dimensions": "F01 1240 × 560 × 540 mm / F12 1100 × 840 × 920 mm / F07 1440 × 1760 × 85 mm / F06 900 × 420 × 2100 mm / F08 830 × 820 × 1020 mm",
+        "bom_count": 47,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Download PDF engineering manual",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Download Excel BOM (.xlsx)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Download CSV cut list (.csv)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "F01-A",
+            "name": "Base rails",
+            "spec": "EU 4040 heavy black, wall ≥2.2 mm, Slot 8",
+            "size": "1160.0 mm",
+            "qty": "2",
+            "note": "F01 Continuous from front 40 mm cube to rear (40+1160 = 1200 mm)"
+          },
+          {
+            "code": "F01-B",
+            "name": "Pad rails",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "640.0 mm",
+            "qty": "4",
+            "note": "F01 Two outer and two inner rails, 140 mm apart, under the 200 mm pads."
+          },
+          {
+            "code": "F01-C",
+            "name": "Legs",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "392.0 mm",
+            "qty": "4",
+            "note": "F01 40 + 392 + 40 = 472 mm. Add 68 mm upholstery for an overall height of 540 mm."
+          },
+          {
+            "code": "F01-D",
+            "name": "Front posts",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "140.0 mm",
+            "qty": "2",
+            "note": "F01 Between front bottom & top 3-way cubes (40+140+40 = 220 mm)"
+          },
+          {
+            "code": "F01-E",
+            "name": "Side rails",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "440.0 mm",
+            "qty": "4",
+            "note": "F01 2 upper saddle side rails + 2 mid-height side tie rails"
+          },
+          {
+            "code": "F01-F",
+            "name": "Crossbars",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "480.0 mm",
+            "qty": "7",
+            "note": "F01 4 floor + 1 front-top + 2 top saddle (40+480+40 = 560.0 mm wide)"
+          },
+          {
+            "code": "F01-K",
+            "name": "Angled supports",
+            "spec": "EU 4040 black, 45° mitered lower end",
+            "size": "240.0 mm",
+            "qty": "2",
+            "note": "F01 45° risers from mid cross-frame up to angled knee bolsters"
+          },
+          {
+            "code": "CONN-3WAY",
+            "name": "Corner cubes",
+            "spec": "Die-cast black aluminum 40×40×40 mm + cover cap",
+            "size": "40×40×40 mm",
+            "qty": "8",
+            "note": "F01 4 front corners + 4 top saddle corners (M8 end-tap core bores)"
+          },
+          {
+            "code": "CONN-XPLT",
+            "name": "Cross plates",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Outer mid-height 4-way junctions (F01-B × F01-C × F01-E)"
+          },
+          {
+            "code": "CONN-TPLT",
+            "name": "T-plates",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×80×6 mm",
+            "qty": "4",
+            "note": "F01 2× rear-mid T-joints + 2× lower-mid leg-to-base T-joints"
+          },
+          {
+            "code": "CONN-LPLT",
+            "name": "L-plates",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Rear-bottom corners locking rear F01-C onto continuous F01-A"
+          },
+          {
+            "code": "CONN-GUS90",
+            "name": "Gussets",
+            "spec": "Die-cast black aluminum w/ Slot-8 tabs",
+            "size": "40×40×38 mm",
+            "qty": "28",
+            "note": "F01 20 for crossbars/frame + 8 for the 2 inner shin rails F01-B"
+          },
+          {
+            "code": "CONN-GUS45",
+            "name": "Angle brackets",
+            "spec": "Extruded black 4040 45° bracket",
+            "size": "45° · 4040",
+            "qty": "4",
+            "note": "F01 Base of both F01-K knee-bolster struts (2 per strut)"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "T-nuts",
+            "spec": "20 mm carbon steel slide-in T-nut, EU Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "104 (115)",
+            "note": "F01 10 X-plt + 20 T-plt + 10 L-plt + 56 gussets + 8 45° = 104 exact Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-16",
+            "name": "Socket screws",
+            "spec": "ISO 4762 Grade 10.9 black oxide + DIN 125 washers",
+            "size": "M8 × 16",
+            "qty": "104 (115)",
+            "note": "F01 Confirm bolt engagement with the actual plate and slot stack before ordering. Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-CSK",
+            "name": "Countersunk screws",
+            "spec": "ISO 10642 black countersunk M8×25",
+            "size": "M8 × 25 CSK",
+            "qty": "24",
+            "note": "F01 3 bolts per 3-way cube (tap profile center bores M8×25 deep)"
+          },
+          {
+            "code": "F01-P1",
+            "name": "Saddle cushion",
+            "spec": "18 mm ply + 50 mm 50D foam + black leather + red piping",
+            "size": "560×540×68 mm",
+            "qty": "1",
+            "note": "F01 Bolts to top saddle rails via 6× M6×25 + M6 pronged T-nuts"
+          },
+          {
+            "code": "F01-P2",
+            "name": "Shin pads",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather + red piping",
+            "size": "640×200×68 mm",
+            "qty": "2",
+            "note": "F01 Dual-rail support (160 mm center gap). 8× M6×25 + pronged nuts"
+          },
+          {
+            "code": "F01-P3",
+            "name": "Knee pads",
+            "spec": "18 mm ply + 45 mm 45D foam + black leather + red piping",
+            "size": "240×180×63 mm",
+            "qty": "2",
+            "note": "F01 Bolts to F01-K top ends via 40×80 L-plates + M6 pronged nuts"
+          },
+          {
+            "code": "F12-A",
+            "name": "Base rails",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1100 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-B",
+            "name": "Crossbars",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "760 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-C",
+            "name": "Uprights",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "880 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-D",
+            "name": "Pad rails",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1020 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PLT",
+            "name": "L-plates",
+            "spec": "Black steel/alu, bolts centered on T-slot",
+            "size": "120×120×6 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-GUS",
+            "name": "Gussets",
+            "spec": "Die-cast black aluminum, Slot 8",
+            "size": "40×40×38 mm",
+            "qty": "16",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PAD",
+            "name": "Bench pad",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather",
+            "size": "920×320×68 mm",
+            "qty": "1",
+            "note": "F12"
+          },
+          {
+            "code": "F12-CUFF",
+            "name": "Leather cuffs",
+            "spec": "2× Ø110 mm + 2× Ø65 mm + OD24 washers",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F12"
+          },
+          {
+            "code": "F12-HW",
+            "name": "Hardware kit",
+            "spec": "62 exact (order 70) M8 T-nuts, 52 exact (order 60) M8×16, 6× M6×25+pronged nuts, 6× caps, 6× feet",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F12 Confirm the hardware count against the final joint layout before purchase."
+          },
+          {
+            "code": "F07-A",
+            "name": "Diagonal beam",
+            "spec": "EU 4080 heavy black, Slot 8",
+            "size": "2150.0 mm",
+            "qty": "1",
+            "note": "F07"
+          },
+          {
+            "code": "F07-B",
+            "name": "Split arms",
+            "spec": "EU 4080 heavy black, Slot 8 (tucked under hub plates)",
+            "size": "1020.0 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HUB",
+            "name": "Hub plates",
+            "spec": "6 mm black steel (front + back pair)",
+            "size": "220×220×6 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-PLT",
+            "name": "Wall plates",
+            "spec": "8 mm black steel, 4× Ø11 mm holes",
+            "size": "180×180×8 mm",
+            "qty": "4",
+            "note": "F07"
+          },
+          {
+            "code": "F07-CUFF",
+            "name": "Leather cuffs",
+            "spec": "4× leather cuffs w/ buckles & D-rings",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HW",
+            "name": "Hardware kit",
+            "spec": "16× M10×80 anchors, 8× M8×65 Gr 10.9 + nyloc nuts, 16× M8×20, 16× M8 T-nuts, 4× 4080 caps",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F07 Reference only. Have the wall, fixings and hub reviewed for the intended loads."
+          },
+          {
+            "code": "F06-A",
+            "name": "Uprights",
+            "spec": "EU 3030 black, Slot 8",
+            "size": "2040.0 mm",
+            "qty": "4",
+            "note": "F06"
+          },
+          {
+            "code": "F06-B",
+            "name": "Crossbars",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "840.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-C",
+            "name": "Side rails",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "360.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-CONN",
+            "name": "Connector kit",
+            "spec": "8× 3030 3-way cubes + 24× M6×20 CSK + 32× 3030 cast 90° gussets + 72× M6 T-nuts & M6×12",
+            "size": "3030 Slot-8",
+            "qty": "1 kit",
+            "note": "F06 Confirm anti-tip fittings separately. The manual also specifies two upper wall brackets."
+          },
+          {
+            "code": "F06-WOOD",
+            "name": "Shelves and drawers",
+            "spec": "5× 18 mm shelves (838×358), 1× 18 mm divider, 2× drawers (385×340×180) + 350 mm slides, 6 mm back",
+            "size": "Walnut",
+            "qty": "1 set",
+            "note": "F06"
+          },
+          {
+            "code": "F06-LED",
+            "name": "Lighting and rail",
+            "spec": "5× 820 mm black diffuser channels + 24V COB + 60W PSU + Ø16 rod + 8× hooks",
+            "size": "24V 2700K",
+            "qty": "1 kit",
+            "note": "F06"
+          },
+          {
+            "code": "F08-A",
+            "name": "Front posts",
+            "spec": "EU 4040 heavy black, Slot 8 (540+40 cube = 580 arm H)",
+            "size": "540.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-B",
+            "name": "Rear posts",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "940.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-C",
+            "name": "Side rails",
+            "spec": "EU 4040 heavy black, Slot 8 (40+660+40 = 740 frame D)",
+            "size": "660.0 mm",
+            "qty": "4",
+            "note": "F08"
+          },
+          {
+            "code": "F08-D",
+            "name": "Crossbars",
+            "spec": "EU 4040 heavy black (40+680+40 = 760 frame W. 830 w/ pads)",
+            "size": "680.0 mm",
+            "qty": "5",
+            "note": "F08"
+          },
+          {
+            "code": "F08-X",
+            "name": "Diagonal braces",
+            "spec": "2× 760 mm + 4× 340 mm (37.1°/52.9° miters) + 2× 4 mm X-plates",
+            "size": "EU 4040",
+            "qty": "1 set",
+            "note": "F08 Confirm diagonal lengths and end treatment on a full-size template before cutting."
+          },
+          {
+            "code": "F08-CONN",
+            "name": "Connector kit",
+            "spec": "4× 3-way cubes + 12× M8×25 CSK, 24× 90° gussets, 8× adjustable angle brackets, 80× M8 T-nuts, 72× M8×16",
+            "size": "4040 Slot-8",
+            "qty": "1 kit",
+            "note": "F08"
+          },
+          {
+            "code": "F08-CUSH",
+            "name": "Upholstery and straps",
+            "spec": "Seat, backrest, 2× arm pads (black leather + 45D foam) + 4× D-ring plates + harness",
+            "size": "Complete set",
+            "qty": "1 set",
+            "note": "F08"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "F01",
+            "coords": "1240 × 560 × 540 mm",
+            "detail": "Split kneeling bench"
+          },
+          {
+            "component": "F12",
+            "coords": "1100 × 840 × 920 mm",
+            "detail": "Low twin-beam frame"
+          },
+          {
+            "component": "F07",
+            "coords": "1440 × 1760 × 85 mm",
+            "detail": "Wall-mounted X-frame"
+          },
+          {
+            "component": "F06",
+            "coords": "900 × 420 × 2100 mm",
+            "detail": "Illuminated display cabinet"
+          },
+          {
+            "component": "F08",
+            "coords": "830 × 820 × 1020 mm",
+            "detail": "Leather armchair"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "F01 · Corner cubes",
+            "details": "Check the M8 end threads for the eight corner cubes."
+          },
+          {
+            "step": 2,
+            "title": "F01 · Side frames",
+            "details": "Slide in the 104 T-nuts before closing the side frames."
+          },
+          {
+            "step": 3,
+            "title": "F01 · Crossbars",
+            "details": "Fit the seven crossbars and two inner rails. Compare the diagonals."
+          },
+          {
+            "step": 4,
+            "title": "F01 · Cushions",
+            "details": "Fit the two angled supports and five pads. Check the 160 mm center gap."
+          }
+        ]
+      }
+    ],
+    "open_plans_intro": "Free open engineering plans, 4040 aluminum cut lists, hole coordinates, and printable assembly manuals from Frame & Tether under CC BY-NC-SA 4.0."
   },
   "ja": {
     "products": {
       "sectioned-upholstered-bench": {
+        "subtitle": "特注押出アルミ製ボンデージベンチ・モジュラー式BDSM拘束ベンチ",
+        "ref_size": "1680 × 480 × 500 mm（スタジオ参考仕様。最終寸法は承認図面にて確定）",
+        "custom_range": "全長 (A) 1350–2000 mm · パッド幅 420–580 mm · メインパッド高さ (B) 440–560 mm",
+        "profile_spec": "EU 4040 / 4080 高強度 6063-T5/T6 アルミ押出材（肉厚 ≥ 2.2 mm）、マットブラックアルマイトまたは粉体塗装仕上げ",
+        "workflow": "2D/3D マルチパッド配置図面の承認 → 張り地・ストラップ・金具サンプルの確認 → 仏山（Foshan）工場でのフレーム加工・マルチパッド張り加工 → 嵌合・仕上げ QC（品質検査） → 無記名フラットパックまたは木枠梱包発送",
         "lead": "上から見ると、ボンデージベンチ特有の配置がよくわかります。幅広の中央パッドから左右の細いパッドまで、黒いストラップが横切ります。",
         "overview": "バックルに光沢を持たせるか、ベルトと同色にするか。ストラップと金具は、見積書に別々に記載するようご依頼ください。",
         "story": "この部屋を、二つの視点から見てみてください。ドアから見ると、パッドの並びがベンチにリズムを与え、壁のパネルやキャビネットの区切りをなぞるように見えます。近くで見ると、パッドとパッドの間のフレーム、そしてそれぞれのパッドの周りの細い縁が見えます。パッドの数を変えることで、両方の印象が変わります。長い中央のパッドは、視線を落ち着かせる場所を与えます。複数の短い区切りは、より縁を視覚的に強調します。アーchedなベンチは、部屋がすでに強いパターンを持っている場合に、より落ち着いた選択肢となります。",
@@ -909,6 +2024,11 @@ export default {
         ]
       },
       "arched-upholstered-bench": {
+        "subtitle": "目立たない特注アルミ製スパンキングベンチ・寝室用ボンデージベンチ",
+        "ref_size": "1320 × 440 × 520 mm（スタジオ参考仕様。最終寸法は承認図面にて確定）",
+        "custom_range": "全長 (A) 1100–1600 mm · 幅 380–520 mm · アーチ高さ (B) 440–580 mm",
+        "profile_spec": "EU 4040 高強度 6063-T5/T6 アルミ押出材（肉厚 ≥ 2.0 mm）、クリアサテンアルマイトまたは粉体塗装仕上げ",
+        "workflow": "2D/3D 曲線図面の承認 → 表面仕上げ・曲面リブ張り地サンプルの確認 → 仏山（Foshan）工場での CNC 形材加工・張り加工 → 寸法 QC（品質検査） → 無記名梱包での輸出発送",
         "lead": "スパンキングベンチの曲線を、ベッドの足元に収まるサイズ感で表現しました。赤いステッチが、寝室のイメージ図に描かれた緊縛用の縄と響き合います。",
         "overview": "さりげなく寝室になじませるなら黒いステッチを。専用のプレイルームなら、縄や手枷の赤をパイピングに取り入れるのも一案です。",
         "story": "ベッドは、すでに部屋に長い水平のラインを与えます。ベッドの脚に、もう一つの水平線を追加することで、両方の要素は一つのブロックのように見えます。この例では、座席のクッションは座面の頂点から離れており、細くて明るいベースのすぐ上まで広がっています。それらの間にできる小さな影が、それぞれの素材に独自の輪郭を与えます。座席の両端に沿って、細い配線が沿っています。これは、ヘッドボードやカーテンの色を、ベンチ全体で繰り返さずに、導入するのに適した場所です。",
@@ -940,6 +2060,11 @@ export default {
         ]
       },
       "burgundy-upholstered-chair": {
+        "subtitle": "隠しカフス引き出し付きD/sスローンチェア・目立たないBDSMアームチェア",
+        "ref_size": "720 × 680 × 860 mm · 座面有効幅 (A) 540 mm · 座面高 (B) 450 mm（参考仕様）",
+        "custom_range": "座面有効幅 (A) 480–620 mm · 奥行 620–760 mm · 座面高 (B) 410–490 mm · 引き出しクリアランス特注対応",
+        "profile_spec": "EU 4040 精密 6063-T5/T6 アルミ押出材（肉厚 ≥ 2.0 mm）、ヘアラインシルバーアルマイトまたは特注ダーク仕上げ",
+        "workflow": "2D/3D 座面・引き出しクリアランス図面の承認 → 張材・フレームサンプルの確認 → 仏山（Foshan）工場でのアルミ接合加工・レール組付け・張り加工 → 可動・縫製 QC（品質検査） → 無記名木枠梱包発送",
         "lead": "互いの合意に基づくD/sの儀式のための、深いワイン色の玉座。浅い引き出しを閉めれば、内側にクッションの入った一対の手枷が座面の下に隠れます。",
         "overview": "手枷や首輪のバックルを含む寸法をお知らせください。コレクションの写真がなくても、引き出しの内張りや必要なゆとりを検討できます。",
         "story": "この椅子は、よくある問題から始まりました。椅子に近い場所に置かれる小さなものが、近くのテーブルに転がってしまうのです。座面の下の引き出しに収納することで、椅子の範囲内に留めることができます。正面から見ると、座面の縁を沿う細いアルミ製のレールが見えます。引き出しを開くと、座面の色に近い色の内張りが見えます。この金属の縁を細くすることで、pholstery（pholstery）のためのスペースを確保できますが、収納できる高さには制限が生まれます。このトレードオフは、早い段階で検討する価値があります。",
@@ -971,6 +2096,11 @@ export default {
         ]
       },
       "inset-cushion-stool": {
+        "subtitle": "目立たない特注アルミ製クイーニングスツール・着脱クッション式ドレッシングスツール",
+        "ref_size": "460 × 460 × 470 mm · 中央インサート Ø 240 mm（スタジオ参考仕様）",
+        "custom_range": "正方形天板幅 (A) 400–540 mm · 仕上げ高さ (B) 410–510 mm · 開口部 Ø 190–280 mm",
+        "profile_spec": "EU 3030 / 4040 6063-T5/T6 アルミ押出材（肉厚 ≥ 2.0 mm）、サテンシルバーアルマイトまたは特注粉体塗装",
+        "workflow": "2D/3D 天板・開口部図面の承認 → 折り込み縫製・フォーム材サンプルの確認 → 仏山（Foshan）工場でのフレーム組立・精密インサート張り加工 → 嵌合公差 QC（品質検査） → 無記名カートン梱包発送",
         "lead": "丸いクッションをはめると、ドレッサー用のスツールのように見えます。取り外すと、クイーニングチェア特有の、縁にクッションを施した開口部が現れます。",
         "overview": "座面と同じ張り地なら、境目が目立ちません。引き手だけをお気に入りの首輪と同じ色にすることもご相談いただけます。",
         "story": "スツールを上から見ると円と正方形の対比が際立ち、離れたところからは座面の厚みやアルミフレームの見える面積が目に入ります。そこで二方向からデザインを検討します。丸いクッションを周囲と同じ色にすると四角い輪郭が際立ち、別の色にすると中央に視線が集まります。縁取りをドレッサーの椅子とそろえ、小さな家具にも共通の意匠を取り入れられます。",
@@ -1000,6 +2130,11 @@ export default {
         ]
       },
       "canopy-bed": {
+        "subtitle": "特注アルミ製ボンデージ天蓋ベッド・四柱式BDSM拘束ベッド",
+        "ref_size": "2160 × 1720 × 2120 mm · 1600 × 2000 mm マットレス基準サイズ（参考レンダリング）",
+        "custom_range": "外寸幅 (A) 1520–2160 mm · 長さ 2020–2320 mm · 天蓋高さ (B) 1950–2350 mm（エレベーター搬入対応の分割式レール構造）",
+        "profile_spec": "EU 4080 / 8080 高強度 6063-T5/T6 アルミ押出材（肉厚 ≥ 2.5–3.0 mm）、マットブラックアルマイト（サスペンション耐荷重を保証するものではありません）",
+        "workflow": "マットレス・設置空間クリアランス 3D 図面の承認 → アルマイト仕上げ・金具仕様の確認 → 仏山（Foshan）工場での長尺レール CNC 加工・仮組みテスト → 接合部・部材ナンバリング QC（品質検査） → 無記名ノックダウン木枠梱包発送",
         "lead": "入り口からは目立たない黒いリング。枕元から見上げると、天蓋のフレームに並ぶリングがボンデージベッドらしい表情を見せます。",
         "overview": "入り口からどのリングが見えるか、図面でご確認ください。イメージ図は耐荷重を示すものではなく、人体を吊るす用途が認められているわけではありません。",
         "story": "天井を覆うベッドは、フレームが完全に開放されている場合でも、部屋の視覚的な高さを変えます。窓の上部を沿う手すりは、ベッドを建築に結び付けるような感覚を与えます。高い部屋において、睡眠スペースに独自のスケールを与えるためには、下部の手すりにマットレスを近づけ、側面を開けたデザインが有効です。全体の高さを決める前に、ドアからの眺めと、ベッドからの眺めを比較することが重要です。同じ横木でも、これらの位置から見ると大きく異なるように見えることがあります。",
@@ -1028,6 +2163,11 @@ export default {
         ]
       },
       "freestanding-frame": {
+        "subtitle": "自立式アルミ製ボンデージフレーム・モジュラー式BDSMスリングリグ",
+        "ref_size": "2080 × 900 × 2140 mm（スタジオ参考仕様。設置環境および耐荷重評価が別途必要）",
+        "custom_range": "ベース幅 (A) 1650–2300 mm · 脚部奥行 800–1100 mm · フレーム高さ (B) 1950–2350 mm",
+        "profile_spec": "EU 8080 高強度 6063-T5/T6 ダブルスロット・アルミ押出材（肉厚 ≥ 3.0 mm）、ガセット補強脚付き（使用前に有資格者による耐荷重評価が必要）",
+        "workflow": "設置レイアウトおよび専門技術レビュー → 仕上げ・スリング・金具仕様の確定 → 仏山（Foshan）工場での重形材加工・全体仮組み検証 → 寸法・締結部品 QC（品質検査） → 無記名ノックダウン輸出用木枠梱包",
         "lead": "バックル付きのループの間に、黒いスリングが下がります。開放的なフレームがその輪郭を際立たせ、プライベートなBDSMルームの中心に視線を集めます。",
         "overview": "スリング、ループ、フレームの仕様はそれぞれ確認が必要です。想定する用途と荷重の上限は、有資格の専門家による書面での確認が必要です。",
         "story": "オープンフレームは、壁に置かれた場合、小さく見えることもあれば、ドアやソファの隣に置かれた場合、大きく見えることもあります。正面から見た場合、最も見落としやすい要素は、ベースです。その突出した部分は、人が家具の周りを移動する際の動きに影響を与えます。まず、実際の部屋の図面と、フレームを正面から見た図を作成することで、家具が占める空間と、それを取り囲むように空けるべき空間を区別することができます。座席の位置も、部屋全体の視線を左右します。",
@@ -1057,6 +2197,11 @@ export default {
         ]
       },
       "suspended-daybed": {
+        "subtitle": "特注アルミ製サスペンションBDSMデイベッド・建築的ボンデージラウンジフレーム",
+        "ref_size": "2140 × 1060 × 2180 mm（屋内参考仕様。人体サスペンション用途の耐荷重規格には非対応）",
+        "custom_range": "フレーム全長 (A) 1850–2300 mm · 幅 900–1300 mm · 棟高 (B) 1950–2350 mm",
+        "profile_spec": "EU 6060 / 8080 高強度 6063-T5/T6 アルミ押出材（肉厚 ≥ 2.5–3.0 mm）、ダークアルマイトまたは建築用粉体塗装仕上げ",
+        "workflow": "室内クリアランス・設置条件図面の承認 → 屋内用／耐UV張り地・チェーン金具の確定 → 仏山（Foshan）工場での留め切り切妻加工・仮組み・デュアルパッド張り加工 → 出荷前 QC（品質検査） → 無記名ノックダウン木枠梱包",
         "lead": "下段のクッションの上に、細いチェーンで吊られた赤いパネル。張りのある金属と柔らかな張り地の対比が、BDSMスイートに吊りのモチーフを取り入れます。",
         "overview": "チェーンを際立たせるか、フレームの色になじませるかをご相談ください。イメージ図は人体の吊り下げに適していることを示すものではありません。",
         "story": "傾斜した形状により、ベッドのようなこの家具は、壁から離れていても、明確な中心部を持っています。開放的な側面は、部屋全体を見渡せるようにします。頂上部分の下にある、座席を覆う上部のクッション部分は、下のクッション部分に影を落とします。そのため、どちらかの表面の色を変えることで、全体の印象が変化します。一方の表面に、より落ち着いた素材を使用することで、もう一方の素材が際立ちます。この家具は、玄関から、そして近くの座り場所から見たときに、上部の形状の強調度を決定する際の参考にされます。",
@@ -1087,6 +2232,11 @@ export default {
         ]
       },
       "red-top-low-table": {
+        "subtitle": "目立たないボンデージローテーブル（特注押出アルミフレーム製コーヒーテーブル）",
+        "ref_size": "1200 × 640 × 380 mm（スタジオ参考仕様。リング部は非耐荷重のデザインディテールです）",
+        "custom_range": "天板長さ (A) 900–1500 mm · 奥行 500–800 mm · 高さ (B) 330–450 mm",
+        "profile_spec": "EU 4040 高強度 6063-T5/T6 マットブラックアルマイト仕上げアルミシャーシ、アンダーレール埋め込み型リングマウント構造",
+        "workflow": "ソファからの距離・動線 2D/3D 図面の承認 → 天板表面・エッジ形状・フレーム仕上げサンプルの確認 → 仏山（Foshan）工場でのフレーム製作・天板接着加工 → 水平度・仕上げ QC（品質検査） → 無記名フラットパックまたは完成品木枠梱包発送",
         "lead": "赤い天板にはコーヒーカップ。その縁のすぐ下には、金属リングから下がる黒いループ。リビングにボンデージの意匠をさりげなく取り入れました。",
         "overview": "ソファから金具がどう見えるか、ぜひご相談ください。リングとループはデザインの参考例で、耐荷重は設定されていません。",
         "story": "ローテーブルは上から見ることが多く、細い棚や肘掛けよりも色の面積が大きく感じられます。ソファからは赤い天板が広く見え、部屋の反対側からは開放的な脚部を通してラグが見えます。細いダークカラーの縁が2色をつなぎます。ソファの横に、希望する色とサイズに近い紙や布を敷くと、ご自宅での見え方を試せます。",
@@ -1116,6 +2266,11 @@ export default {
         ]
       },
       "full-length-storage-mirror": {
+        "subtitle": "隠しBDSM収納ミラー・目立たない拘束具＆ハーネス隠し収納姿見キャビネット",
+        "ref_size": "620 × 460 × 1780 mm（スタジオ参考仕様。背面レール配置は最終図面にて確定）",
+        "custom_range": "幅 500–780 mm · 脚部奥行 (A) 400–540 mm · 全高 (B) 1650–1920 mm · 背面レール間隔カスタム対応",
+        "profile_spec": "EU 4040 6063-T5/T6 ダークアルマイト仕上げアルミ外枠・転倒防止脚部ベース、飛散防止加工ミラーガラス仕様",
+        "workflow": "視線角度・背面レール操作域図面の承認 → フレーム仕上げ・飛散防止ガラス裏打ち仕様の確認 → 仏山（Foshan）工場でのフレーム組立・レール取付け・安定性試験 → 鏡面・保護梱包 QC（品質検査） → 無記名木箱梱包発送",
         "lead": "正面は姿見。背面にはボンデージハーネスとおそろいの手枷を掛けるスペースがあります。鏡面を入り口に向ければ、戸口からの視線を遮れます。",
         "overview": "ハーネスを掛けたときの長さと、手枷に必要なスペースをお知らせください。寸法だけでレールの配置を検討できます。",
         "story": "鏡は、正面から向かって鏡を見ている人が、同じレールを鏡から見えないように、鏡の背のデザインと同じように、視点を変えることができます。 鏡の配置は、背のデザインと同じくらい重要です。 部屋に入り、鏡を通り過ぎて、クローゼットに向くという状況を想像してみてください。 鏡の配置によって、クローゼットの様子が異なるように見えます。 壁から少し離した場所に鏡を置くと、レールがより簡単に届くようになるかもしれません。 鏡を少し傾けると、訪問者が鏡に映る景色が変わります。",
@@ -1147,6 +2302,11 @@ export default {
         ]
       },
       "tabletop-brass-bell": {
+        "subtitle": "特注D/sリチュアル真鍮ベル・アルミスタンド付きBDSMサービスベル",
+        "ref_size": "220 × 120 × 260 mm（スタジオ参考仕様。単体注文および空間一括注文への同梱に対応）",
+        "custom_range": "スタンド幅 (A) 180–280 mm · 奥行 100–150 mm · 全高 (B) 220–320 mm · プルストラップ特注対応",
+        "profile_spec": "コンパクト EU 2020 / 3030 6063-T5 ダークアルマイト仕上げアルミ押出材スタンド＋切削／鋳造真鍮ベル",
+        "workflow": "プロポーション・仕上げ確認 → 真鍮表面・プルストラップサンプル確認 → スタンド加工・真鍮仕上げ・音色検査 → 緩衝フォーム入り無記名小包または混載木枠梱包発送",
         "lead": "D/sの奉仕の儀式を共有する二人にとって、ベルの一音が合意した始まりの合図になります。真鍮の色が、隣に置かれた首輪のリングと響き合います。",
         "overview": "ベルの引き手に首輪やアイマスクの色を取り入れることもできます。お二人が大切にしたいディテールをお聞かせください。",
         "story": "ベルの周りに、空間が残ります。薄い壁の背景に、暗いフレームがベルの輪郭をはっきりと際立たせます。暗いキャビネットの上にベルを置くと、ベル自体が最も目立つようになります。キャビネットやテーブルのフレームとの色を合わせることで、家具を部屋に調和させ、すべての色を繰り返すことなく、統一感を出すことができます。",
@@ -1328,12 +2488,12 @@ export default {
         "同じ光の下で、顔の丸い部分、カットされた端、そして角を比較できますか？"
       ],
       "anodized_aluminum": [
-        "アルミニウムの表面がなめらかに加工されたもの",
+        "アルマイト処理アルミニウム",
         "金属部分は、表面の仕上げの下に隠れて見えます。表面の研磨や、隣接するパーツ間の許容される変化の方向を比較してください。",
         "隣接する部分を、一つの署名された参照に基づいて、まとめて確認できますか？"
       ],
       "powder_coated_aluminum": [
-        "粉体塗装されたアルミニウム",
+        "粉体塗装アルミニウム",
         "コーティングを使用することで、より均一な色合いを実現できます。特に、継ぎ目や凹みなどの箇所において、光沢と表面の質感を個別に指定してください。",
         "このサンプルは、エッジと平らな面での最終的な質感を示していますか？"
       ],
@@ -1562,6 +2722,46 @@ export default {
         "summary": "早めの到着や滞在の延長を想定し、来客時にも部屋になじむベンチの依頼内容をまとめます。",
         "path": "/blog/discreet-custom-bench-guest-room",
         "cover": "/static/journal/discreet-custom-bench-guest-room.webp"
+      },
+      {
+        "slug": "aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "title": "オーダーメイドBDSM家具における押出アルミ形材・溶接スチール・無垢材の比較",
+        "group": "materials",
+        "summary": "オーダーメイドのBDSM家具を発注する前に、押出アルミ形材、溶接構造用鋼、無垢広葉樹を重量、耐食性、モジュール性、フラットパック輸送、修理性の観点から比較します。",
+        "path": "/blog/aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "cover": "/static/journal/aluminum-vs-steel-vs-wood-bdsm-furniture.webp"
+      },
+      {
+        "slug": "discreet-hidden-bdsm-furniture-apartments",
+        "title": "マンション向け・日常に溶け込む目立たないオーダーメイドBDSM家具",
+        "group": "personal",
+        "summary": "現代のマンションやシェアハウスでも玄関からの視線テストをクリアする、控えめで二役をこなすBDSMベンチ、チェア、クイーニングスツール、ミラー、天蓋ベッドの設計方法。",
+        "path": "/blog/discreet-hidden-bdsm-furniture-apartments",
+        "cover": "/static/journal/discreet-hidden-bdsm-furniture-apartments.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-shipping-cbm-access-guide",
+        "title": "オーダーメイドBDSM家具の輸送・木枠梱包・CBM・搬入経路チェックガイド",
+        "group": "professional",
+        "summary": "輸送容積（CBM）の計算方法、航空便と海上便の比較、ドアやエレベーターの通過寸法チェック、オーダーメイドアルミ家具の目立たない国際配送への準備方法を解説します。",
+        "path": "/blog/custom-bdsm-furniture-shipping-cbm-access-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-shipping-cbm-access-guide.webp"
+      },
+      {
+        "slug": "commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "title": "商業プレイルーム・スタジオ・ブティックホテル向けBDSM家具仕様ガイド",
+        "group": "professional",
+        "summary": "耐久性・清掃性に優れたオーダーメイドアルミ製BDSM家具を発注するインテリアデザイナー、ブティックホテル、撮影スタジオ、商業施設向けの技術調達仕様ガイド。",
+        "path": "/blog/commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "cover": "/static/journal/commercial-dungeon-studio-hotel-furniture-spec-guide.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "title": "カスタムBDSM家具の費用内訳：素材・設計・梱包輸送および見積比較ガイド",
+        "group": "professional",
+        "summary": "4040と8080プロファイルの違い、アルマイト処理、張地、試作からISPM-15輸出木箱梱包、輸送CBM、同一条件での見積比較まで、アルミ押出形材製カスタムBDSM家具の価格を左右する本当の要因を解説します。",
+        "path": "/blog/custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-cost-breakdown-quote-guide.webp"
       }
     ],
     "groups": {
@@ -1611,7 +2811,7 @@ export default {
         "title": "海外配送",
         "details": [
           "海外配送には、適用される輸出入要件に沿った正確な通関書類を添付します。",
-          "実際の商品を正しく申告します。通関、関税、税金はお客様のご負担です。"
+          "品物は正確に申告し、輸入通関と関税・諸税の負担者を見積書に明記します。"
         ]
       },
       "support": {
@@ -1666,9 +2866,13 @@ export default {
         "輸送および地域での確認は、指示に従って行います。問題が発生した場合は、注文番号を添えて、すぐに報告してください。"
       ]
     },
-    "shipping": "当社の手配は輸送のみです。通関手続き、関税・税金のお支払い、屋内への搬入と設置の手配はお客様にお願いしています。",
+    "shipping": "通常配送では輸入通関、関税、輸入諸税はお客様のご負担です。対応地域では当社が輸入通関を行い、関税と輸入諸税を負担するDDP配送も可能です。荷下ろし、搬入、設置は書面での合意がない限り別途手配となります。",
     "shipping_intro": "以下の情報をお知らせください。都市、国、郵便番号、および数量。ご注文確定前に、配送業者、梱包サイズ、運賃、および引き渡し場所を確認いたします。",
     "shipping_steps": [
+      [
+        "関税・諸税込みで配送できますか？",
+        "DDP見積書には引渡し場所、輸入者の取り決め、含まれる費用を明記します。関税と輸入諸税は再加算しないでください。"
+      ],
       [
         "荷物のリストを作成しましょう。",
         "保護のための角、緩衝材、段ボールを使用してください。各パッケージの番号、外寸、総重量、および個数を教えてください。計画の目的として概算値を使用し、実際の梱包数を予約の際に使用してください。"
@@ -1748,11 +2952,1032 @@ export default {
     },
     "blank": "空欄のPDF",
     "schedule": "一覧表をダウンロード",
-    "fit_advice": "設計段階で、チームの医師がデザイナーに助言します。"
+    "fit_advice": "設計段階で、チームの医師がデザイナーに助言します。",
+    "open_plans": [
+      {
+        "id": "foldable-4040-stealth-bench",
+        "title": "折りたたみ式4040ステルスベンチ",
+        "summary": "Open Plan #01：折りたたみ式ステルスベンチ（1200 x 560 x 480 mm）の製作仕様、26品目の4040アルミBOM、ミリメートル単位の穴位置座標、印刷可能なPDF組立マニュアル。",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/foldable-4040-stealth-bench",
+        "markdown_path": "/open-plans/foldable-4040-stealth-bench.md",
+        "hero_image": "/static/open-plans/foldable-4040-stealth-bench/01-incline.webp",
+        "dimensions": "1200 x 560 x 480 mm (folded 175 mm)",
+        "backrest_angles": "0 / 15 / 30 / 45 deg",
+        "anchor_points": "8 x DIN 580 M8",
+        "bom_count": 26,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "PDFエンジニアリングマニュアルをダウンロード",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Excel BOM（.xlsx）をダウンロード",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "CSV切断リスト（.csv）をダウンロード",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A1",
+            "name": "メイン縦方向サイドレール",
+            "spec": "4040高強度 6063-T5/T6 ブラックアルマイト、肉厚 >= 2.2 mm",
+            "size": "1200",
+            "qty": "2",
+            "note": "キャップ装着前に各レールへM8 Tナットを18個ずつ事前装填"
+          },
+          {
+            "code": "A2",
+            "name": "メインフレーム横方向クロスバー",
+            "spec": "4040高強度 ブラックアルマイト",
+            "size": "260",
+            "qty": "3",
+            "note": "X = 60, 430, 1140 mmの位置に取り付け"
+          },
+          {
+            "code": "A3",
+            "name": "凹型中央ラックキャリア",
+            "spec": "2020 ブラックアルマイトアルミ",
+            "size": "670",
+            "qty": "1",
+            "note": "X = 430〜1140 mm間でA1底面と面一に配置"
+          },
+          {
+            "code": "B1",
+            "name": "広幅転倒防止フットベースバー",
+            "spec": "4040高強度 ブラックアルマイト",
+            "size": "560",
+            "qty": "2",
+            "note": "横方向安定性のための前後床ベース"
+          },
+          {
+            "code": "B2",
+            "name": "垂直脚柱",
+            "spec": "4040高強度 ブラックアルマイト",
+            "size": "300",
+            "qty": "4",
+            "note": "中心間距離 300 mm；上端はA1下面で直接荷重支持"
+          },
+          {
+            "code": "B3",
+            "name": "ポータル脚上部タイバー",
+            "spec": "4040高強度 ブラックアルマイト",
+            "size": "260",
+            "qty": "2",
+            "note": "B2柱の上端から40 mm下に配置"
+          },
+          {
+            "code": "C1-BAR",
+            "name": "フロントアンクルローラーバー",
+            "spec": "外径 Dia 25 x 2.0 mm ステンレスまたは黒塗装鋼管",
+            "size": "420",
+            "qty": "1",
+            "note": "H = 180 mm位置に着脱式フロントローラーを装着"
+          },
+          {
+            "code": "C1-FOAM",
+            "name": "NBRアンクルローラーパッド",
+            "spec": "黒色独立気泡NBRフォーム、内径 ID 24 x 外径 OD 80 mm",
+            "size": "160",
+            "qty": "2",
+            "note": "C1-BARの両外端に差し込み"
+          },
+          {
+            "code": "C2-RACK",
+            "name": "凹型3段ノッチスチールラダーラック",
+            "spec": "6 mm粉体塗装鋼板、3谷・4山形状",
+            "size": "340 x 36 x 6",
+            "qty": "1",
+            "note": "山部の頂点はA1上面より20 mm以上低く維持"
+          },
+          {
+            "code": "C2-ARM",
+            "name": "ツインストラップ背もたれ支柱アーム",
+            "spec": "20 x 4 mm平鋼ストラップ2本＋Dia 12 mmステンレスピン",
+            "size": "260",
+            "qty": "1",
+            "note": "折りたたみ高さ 16 mm（プルリングロックピン付）"
+          },
+          {
+            "code": "C2-BRKT",
+            "name": "背もたれクレビスピボットブラケット",
+            "spec": "4 mm粉体塗装スチール製U字ブラケット",
+            "size": "90 x 50 x 32",
+            "qty": "1",
+            "note": "P1に u = 360 mm、v = +/-18 mmでボルト固定"
+          },
+          {
+            "code": "D1",
+            "name": "折りたたみ式対角脚ロックブレース",
+            "spec": "5 mm粉体塗装平鋼バー、穴中心間 240.0 mm",
+            "size": "270 x 25 x 5",
+            "qty": "4",
+            "note": "下端ピボットはB2、上端スターノブはA1に取り付け"
+          },
+          {
+            "code": "T1",
+            "name": "隠蔽式座面下収納トレイ",
+            "spec": "1.5 mm粉体塗装スチールまたはアルミパン",
+            "size": "310 x 250 x 35",
+            "qty": "1",
+            "note": "マグネット式座面P2の下の後部ベイに吊り下げ配置"
+          },
+          {
+            "code": "P1",
+            "name": "傾斜調整式バックレストクッション",
+            "spec": "18 mmバーチ合板、50 mm 45Dフォーム、ブラックレザー",
+            "size": "720 x 340 x 68",
+            "qty": "1",
+            "note": "張地加工前にM6爪付きTナットを打ち込み"
+          },
+          {
+            "code": "P2",
+            "name": "着脱式マグネットシートクッション",
+            "spec": "18 mmバーチ合板、50 mm 45Dフォーム、ブラックレザー",
+            "size": "400 x 340 x 68",
+            "qty": "1",
+            "note": "4個の磁石によりX = 20〜420 mmの位置に装着"
+          },
+          {
+            "code": "HW-CORN40",
+            "name": "4040高強度コーナーガセット",
+            "spec": "ブラックアルマイト鋳造アルミ（M8ボルト付属）",
+            "size": "40 x 40",
+            "qty": "24",
+            "note": "メインフレーム用12個、ポータル脚用12個"
+          },
+          {
+            "code": "HW-CORN20",
+            "name": "A3用2020コーナーガセット",
+            "spec": "ブラックアルマイト2020ブラケット（ボルト付属）",
+            "size": "20 x 20",
+            "qty": "4",
+            "note": "A3キャリアをA2クロスバーに固定"
+          },
+          {
+            "code": "HW-HINGE",
+            "name": "4040高強度折りたたみヒンジ",
+            "spec": "黒色亜鉛合金またはスチール製4040平蝶番",
+            "size": "40 x 40",
+            "qty": "4",
+            "note": "内側面がX = 120およびX = 1080 mmの位置"
+          },
+          {
+            "code": "HW-BACKH",
+            "name": "3インチステンレス製バックレストヒンジ",
+            "spec": "304ステンレス鋼、板厚 3.0 mm、マットブラック",
+            "size": "75 x 50 x 3",
+            "qty": "2",
+            "note": "P1後端をX = 440 mmのA2に連結"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "ロングM8 Tスロットナット",
+            "spec": "Slot 8対応 20 mm炭素鋼スライドナット",
+            "size": "M8 x 20",
+            "qty": "52",
+            "note": "A1レールに36個事前装填、脚部用に16個"
+          },
+          {
+            "code": "HW-KNOB",
+            "name": "M8スターグリップロックノブ",
+            "spec": "黒色ナイロンノブ（M8 x 25 ステンレスねじ軸）",
+            "size": "M8 x 25",
+            "qty": "4",
+            "note": "2回転緩めるだけで工具不要の脚折りたたみが可能"
+          },
+          {
+            "code": "HW-BOLT",
+            "name": "強度区分8.8 六角穴付きボルトキット",
+            "spec": "黒染めISO 4762 M8およびM6ボルト＋ワッシャー",
+            "size": "M8 / M6",
+            "qty": "1",
+            "note": "M8ロックナット4個およびピボットスリーブを含む"
+          },
+          {
+            "code": "HW-EYE",
+            "name": "鍛造M8リフティングアイボルト",
+            "spec": "304ステンレス製 DIN 580（ナイロンワッシャー付）",
+            "size": "M8",
+            "qty": "8",
+            "note": "A1レールに4個、B1フット両端に4個"
+          },
+          {
+            "code": "HW-MAG",
+            "name": "皿穴付きネオジム磁石",
+            "spec": "N52 Dia 20 x 4 mm磁石＋吸着プレートワッシャー",
+            "size": "20 x 4",
+            "qty": "4",
+            "note": "外から見えるラッチなしでP2座面クッションを保持"
+          },
+          {
+            "code": "HW-FOOT",
+            "name": "首振りゴム製レベリングフット",
+            "spec": "M8ねじ軸＋Dia 40 mmゴムパッド",
+            "size": "M8 x 40",
+            "qty": "4",
+            "note": "B1下面の両端 L = 40および520 mmに取り付け"
+          },
+          {
+            "code": "HW-TRIM",
+            "name": "スロットカバーおよび4040エンドキャップ",
+            "spec": "黒色8 mm PVCスロットカバー 6 mおよびエンドキャップ 10個",
+            "size": "40 x 40",
+            "qty": "1",
+            "note": "皮膚が触れるすべてのスロットと開口端部をカバー"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 60, 430, 1140 mm",
+            "detail": "内側スロット：A2クロスバーおよびコーナーガセット"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 150, 350 mm",
+            "detail": "内側スロット：T1隠蔽収納トレイのフランジ"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 120, 1080 mm",
+            "detail": "底面スロット：4040内折り脚ヒンジ"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 269.5, 930.5 mm",
+            "detail": "外側スロット：240.0 mmブレース用D1スターノブ固定部"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 300, 860 mm",
+            "detail": "外側スロット：上部DIN 580 M8アイボルト"
+          },
+          {
+            "component": "A3 + C2",
+            "coords": "X = 640, 740, 840 mm",
+            "detail": "45°・30°・15°用ノッチ谷部（20 mm凹型配置）"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 130, 430 mm",
+            "detail": "上面スロット：中心間距離300 mmのB2脚柱"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 35, 525 / 40, 520 mm",
+            "detail": "上面スロット：下部M8アイボルト；底面スロット：ゴム製レベリングフット"
+          },
+          {
+            "component": "B2 (x4)",
+            "coords": "H = 150 / 260 mm",
+            "detail": "外側スロット：D1下部ピボット；内側スロット：B3タイバー"
+          },
+          {
+            "component": "P1ボード",
+            "coords": "u = 360, v = +/-18 mm",
+            "detail": "C2クレビスブラケット用M6爪付きTナット4個"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "各A1レールに18個のM8 Tナットを事前装填する",
+            "details": "クロスバーやエンドキャップを取り付ける前に、20 mmロングM8 Tナット18個すべてを各A1レールにスライド挿入し（内側8、外側4、底面4、上面2）、養生テープで仮位置を固定します。"
+          },
+          {
+            "step": 2,
+            "title": "メイン外周フレームとA3凹型ラックを組み立てる",
+            "details": "X = 60, 430, 1140 mmの位置でA1レールを3本のA2クロスバーにボルト締結し、対角線寸法差が1.5 mm以内であることを確認します。2020 A3キャリアをA1底面と面一に取り付け、6 mmスチールラダーラックを装着します。"
+          },
+          {
+            "step": 3,
+            "title": "両方の560 mmポータル脚フレームを組み立てる",
+            "details": "各560 mm B1フットバーに2本の300 mm B2柱を中心間距離300 mmで取り付け、上端から40 mm下にB3タイバーを追加し、レベリングフットと下部アイボルトを取り付けます。"
+          },
+          {
+            "step": 4,
+            "title": "折りたたみヒンジと45度D1ロックブレースを取り付ける",
+            "details": "X = 120およびX = 1080 mmの位置に4個の4040折りたたみヒンジを取り付け、B2上端に1 mmシリコンパッドを貼り、脚柱をA1下面に隙間なく密着させた状態で、4本の240.0 mm D1ブレースをスターノブでロックします。"
+          },
+          {
+            "step": 5,
+            "title": "背もたれTナット、ヒンジ、ツインストラップ支柱を取り付ける",
+            "details": "張地加工前にM6爪付きTナットをP1合板背面へ圧入します。X = 440 mmのA2に2個の3インチヒンジを取り付け、C2クレビスとツインストラップアームをボルト固定し、トレイT1を落とし込んでマグネットシートP2をセットします。"
+          },
+          {
+            "step": 6,
+            "title": "アンクルローラー、アンカーボルト、安全トリムを仕上げる",
+            "details": "H = 180 mmに着脱式C1フォームローラーを取り付け、ナイロンワッシャーを挟んで8本すべてのM8アイボルトを10 mm以上深く締め込み、露出したスロットに8 mm PVCカバーを押し込み、10個すべてのエンドキャップをはめ込みます。"
+          }
+        ]
+      },
+      {
+        "id": "8080-9-ring-portal-gantry",
+        "title": "8080 9リング・ポータルガントリー",
+        "summary": "オープンプラン #02：9リング・ポータルガントリー（2080 × 833.1 × 2140 mm）の製作仕様、16 項目 EU 8080 アルミ部品表（BOM）、6000 mm 定尺 2 本の取り合わせ計画、ミリメートル単位の留め切り・スロット座標、および印刷用 PDF 組立マニュアル。",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/8080-9-ring-portal-gantry",
+        "markdown_path": "/open-plans/8080-9-ring-portal-gantry.md",
+        "hero_image": "/static/open-plans/8080-9-ring-portal-gantry/01-living-room.webp",
+        "dimensions": "2080 x 833.1 x 2140 mm (2144 mm w/ 4 mm caps)",
+        "clear_opening": "1920 x 2060 mm",
+        "anchor_points": "9 x DIN 580 M8 (Slot 10 may use M10)",
+        "bom_count": 16,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "PDFエンジニアリングマニュアルをダウンロード",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Excel BOM（.xlsx）をダウンロード",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "CSV切断リスト（.csv）をダウンロード",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A",
+            "name": "上部梁（トップビーム）",
+            "spec": "EU 8080 ヘビーデューティー 6063-T5/T6 黒アルマイト、肉厚 >= 3.0 mm、Slot 8",
+            "size": "1920.0",
+            "qty": "1",
+            "note": "90度直角切断（±0.5 mm）；Tナット 17 個を事前装填"
+          },
+          {
+            "code": "B",
+            "name": "垂直支柱（バーティカルポスト）",
+            "spec": "EU 8080 ヘビーデューティー 6063-T5/T6 黒アルマイト、Slot 8",
+            "size": "2060.0",
+            "qty": "2",
+            "note": "90度直角切断（±0.5 mm）；各支柱に Tナット 20 個を事前装填"
+          },
+          {
+            "code": "C",
+            "name": "ベース脚材（フットベース）",
+            "spec": "EU 8080 ヘビーデューティー 6063-T5/T6 黒アルマイト、Slot 8",
+            "size": "833.1",
+            "qty": "2",
+            "note": "90度直角切断；E 先端と面一（フラッシュ）；各脚に Tナット 12 個"
+          },
+          {
+            "code": "D",
+            "name": "上部斜めブレース",
+            "spec": "EU 8080 ヘビーデューティー 6063-T5/T6 黒アルマイト、Slot 8",
+            "size": "652.1 L / 492.1 S",
+            "qty": "2",
+            "note": "対称 45度切断（±0.2°）；内辺長 348.0 mm；各 4 個の Tナット"
+          },
+          {
+            "code": "E",
+            "name": "下部斜めブレース",
+            "spec": "EU 8080 ヘビーデューティー 6063-T5/T6 黒アルマイト、Slot 8",
+            "size": "532.5 L / 372.5 S",
+            "qty": "4",
+            "note": "対称 45度切断（±0.2°）；内辺長 263.4 mm；各 4 個の Tナット"
+          },
+          {
+            "code": "F",
+            "name": "90度ダブルスロット・ガセット",
+            "spec": "黒色アルミダイカスト製 8 穴ガセット、ピッチ 40 mm、Slot 8 タブ付き",
+            "size": "80 x 80 x 78",
+            "qty": "6",
+            "note": "上部 2 個 + ベース 4 個；各 8 本締め（計 48 本）；フランジ厚 9〜11 mm"
+          },
+          {
+            "code": "G",
+            "name": "45度鋭角ガセット",
+            "spec": "8080 用 45度 4 穴ガセット（または 4040 用 45度 2 穴ブラケット 24 個の並列取付）",
+            "size": "85 x 85 x 78",
+            "qty": "12",
+            "note": "鋭角部 12 箇所；1 箇所あたりボルト 4 本（計 48 本）；ボルト位置は先端から >= 55 mm"
+          },
+          {
+            "code": "H1",
+            "name": "90度ブラケット用ボルト",
+            "spec": "強度区分 10.9/8.8 黒染め ISO 4762 六角穴付きボルト",
+            "size": "M8 x 20",
+            "qty": "48",
+            "note": "9〜11 mm 鋳造 F フランジ用；突き出し長 <= 11.0 mm"
+          },
+          {
+            "code": "H2",
+            "name": "45度ブラケット用ボルト",
+            "spec": "強度区分 10.9/8.8 黒染め ISO 4762 六角穴付きボルト",
+            "size": "M8 x 16",
+            "qty": "48",
+            "note": "6〜8 mm 押出 G フランジ用；スロット底面への底付きを防止"
+          },
+          {
+            "code": "H3",
+            "name": "ブラケット用ワッシャーセット",
+            "spec": "黒染め炭素鋼 DIN 125 平座金 + DIN 127 ばね座金",
+            "size": "M8 (OD16 x 1.6)",
+            "qty": "96",
+            "note": "ブラケットボルト 1 本につき平座金 1 枚＋ばね座金 1 枚"
+          },
+          {
+            "code": "N1",
+            "name": "ヘビーデューティー・スライド Tナット",
+            "spec": "長尺炭素鋼スライドイン Tナット、全長 20〜22 mm、Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "105",
+            "note": "ブラケット用 96 個 + アイボルト用 9 個 = 計 105 個（予備含め 115 個発注推奨）"
+          },
+          {
+            "code": "J1",
+            "name": "鍛造アイボルト",
+            "spec": "SUS304 ステンレス鍛造 DIN 580 クローズドアイボルト（Slot 10 は M10 使用可）",
+            "size": "M8 x 16-18",
+            "qty": "9",
+            "note": "上部 5 本 + 支柱 4 本；ねじ込み深さ >= 10 mm；曲げ線材リング不可"
+          },
+          {
+            "code": "J2",
+            "name": "大径平座金（フェンダーワッシャー）",
+            "spec": "SUS304 ステンレス製 DIN 9021 肉厚大径平座金",
+            "size": "M8 (OD24 x 2.0)",
+            "qty": "9",
+            "note": "8.2 mm スロットリップを跨いで荷重を分散し、アルマイト仕上げを保護"
+          },
+          {
+            "code": "J3",
+            "name": "位相調整シムパック",
+            "spec": "SUS304 ステンレス精密シム（0.5 mm × 18 枚 + 1.0 mm × 18 枚）",
+            "size": "M8 (OD18)",
+            "qty": "1 set",
+            "note": "規定トルク締結時に 9 本すべてのアイボルトを厳密に垂直位相へ調整"
+          },
+          {
+            "code": "K",
+            "name": "8080 角型エンドキャップ",
+            "spec": "黒色 PA66 ナイロン製 4.0 mm フランジ付き押し込みキャップ、Slot 8",
+            "size": "80 x 80 x 4",
+            "qty": "6",
+            "note": "支柱上端 2 箇所 + 脚端 4 箇所；すべての Tナット装填後に最後に装着"
+          },
+          {
+            "code": "P",
+            "name": "滑り止めベースパッド",
+            "spec": "3M 粘着裏打ち付き硬度 70A EPDM/NBR ゴムストリップ",
+            "size": "825 x 76 x 3",
+            "qty": "2",
+            "note": "両側 C 脚部の底面に貼付；床面保護およびグリップ向上"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "D · 上部ブレース（×2）",
+            "coords": "短辺 492.1 / 長辺 652.1 mm",
+            "detail": "対称 45度切断；内辺墨出し 348.0 mm；A 上に 997.8 mm の有効スパンを確保"
+          },
+          {
+            "component": "E · ベースブレース（×4）",
+            "coords": "短辺 372.5 / 長辺 532.5 mm",
+            "detail": "対称 45度切断；内辺墨出し 263.4 mm；外先端は C 端面と面一（フラッシュ）"
+          },
+          {
+            "component": "上部リング #1〜#5",
+            "coords": "X = 192, 576, 960, 1344, 1728 mm",
+            "detail": "梁 A 前面上部スロット（Z = 2120 mm）；960.0 mm を中心とする 384 mm 等ピッチ"
+          },
+          {
+            "component": "支柱リング（×4）",
+            "coords": "Z = 床面より 520, 1695 mm",
+            "detail": "支柱 B 前面内側スロット（C 上面より 440 / 1615 mm）；E 先端より上方 63.5 mm の余裕"
+          },
+          {
+            "component": "A · Tナット事前装填（17 個）",
+            "coords": "下面 6+6 / 前面上部 5",
+            "detail": "下面スロット：L-Fx2, L-Gx1, R-Gx1, R-Fx2；前面上部スロット：アイボルト用ナット 5 個"
+          },
+          {
+            "component": "B · Tナット事前装填（40 個）",
+            "coords": "各支柱 20 個（6+6+3+5）",
+            "detail": "前面内側スロットは下から上へ必ず Fx2 -> Gx1 -> 下段リング -> 上段リング の順"
+          },
+          {
+            "component": "C · Tナット事前装填（24 個）",
+            "coords": "各脚 12 個（上面スロット各 6 個）",
+            "detail": "上面スロット前後順：手前 Gx1, 手前 Fx2, 奥 Fx2, 奥 Gx1"
+          },
+          {
+            "component": "D & E · Tナット事前装填（24 個）",
+            "coords": "各ブレース 4 個（短辺面スロット各 2 個）",
+            "detail": "鋭角ガセット G 用に各 45度端へ Tナット 1 個；ボルト位置は頂点から >= 55 mm"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "端材での試し切りとボルト深さ検証",
+            "details": "材 #2 の約 938 mm 余剰端材から 90度ブロック 1 個と 45度サンプル 1 個を切り出します。D および E の量産切断前に、F を M8 × 20 で、G を M8 × 16 で仮締めし、ガタつきゼロ、スロット底面傷ゼロ、6 mm 六角レンチの作業空間確保を確認します。"
+          },
+          {
+            "step": 2,
+            "title": "105 個すべてのスライド Tナットを事前装填",
+            "details": "全長 20〜22 mm のヘビーデューティー Tナット 105 個すべてを指定スロットへ差し込み、養生テープで仮止めします。両側 B 支柱の前面内側スロットが下から上へ Fx2 -> Gx1 -> 下段リング -> 上段リング になっていることを再確認してください。"
+          },
+          {
+            "step": 3,
+            "title": "上部ポータルと上部ブレース D の平置き組立",
+            "details": "両側 B 支柱を正面を上にして 4 個の水平ブロック上に内寸 1920 mm（外寸 2080 mm）で支持し、梁 A を面一で差し込んで 2 × F を仮組みします。対角線差を 1.5 mm 以内に直角出しし、内辺 348.0 mm を墨出し、4 × G で 2 × D を座着させ、上部ボルト計 32 本を交互に規定トルク（18〜22 N·m）で締め付け、合マークを記入します。"
+          },
+          {
+            "step": 4,
+            "title": "ベース脚 C の設置と 2 名での慎重な持ち上げ搭載",
+            "details": "両側 C 脚底面に 3 mm EPDM パッドを貼り、中央（416.55 ± 40 mm）に 80 mm 支柱着座位置をけがき、C 同士を中心間 2000.0 mm で平行に配置します。2 名で約 39 kg の上部ポータルを持ち上げて C に載せ、仮設の転倒防止サポートを当てて 4 × F を軽く締めます。"
+          },
+          {
+            "step": 5,
+            "title": "ベースブレース E（×4）の取付と脚部本締め",
+            "details": "支柱の前面・背面および C 上面に 263.4 mm の位置を墨出しします。8 × G を用いて 4 × E ブレースすべてを配置します（下側長辺先端を C 端面と面一）。垂直度を 1.5 mm/m 以内かつ脚部のガタつきゼロを確認し、ベースボルト計 64 本を交互に本締めして合マークを記入後、仮設サポートを外します。"
+          },
+          {
+            "step": 6,
+            "title": "アイボルト 9 本の位相合わせとエンドキャップ 6 個の圧入",
+            "details": "上部リング #3 を X = 960.0 mm に心出しし、#1/#2/#4/#5 を 384 mm ピッチで配置、支柱リングを Z = 520 および 1695 mm に設定します。OD24 × 2.0 mm 大径平座金と 0.5 mm・1.0 mm 位相調整シムを組み合わせ、すべてのリングが規定トルク時（ねじ込み >= 10 mm）に垂直で止まるよう調整します。最後に 6 個のエンドキャップを打ち込みます。"
+          }
+        ]
+      },
+      {
+        "id": "five-piece-aluminum-suite",
+        "title": "アルミフレームの家具5点セット",
+        "summary": "分割式の膝立ちベンチとローフレームの奥に、壁掛けX型フレーム、照明付きキャビネット、革張りの肘掛け椅子を配置。黒いアルミ形材を使った5点の部品表は全47項目です。 画像はイメージです。製作前に壁への固定方法、安定性、荷重の確認を専門家に依頼してください。耐荷重は未設定です。",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/five-piece-aluminum-suite",
+        "markdown_path": "/open-plans/five-piece-aluminum-suite.md",
+        "hero_image": "/static/open-plans/five-piece-aluminum-suite/01-main-hall.webp",
+        "dimensions": "F01 1240 × 560 × 540 mm / F12 1100 × 840 × 920 mm / F07 1440 × 1760 × 85 mm / F06 900 × 420 × 2100 mm / F08 830 × 820 × 1020 mm",
+        "bom_count": 47,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "PDFエンジニアリングマニュアルをダウンロード",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Excel BOM（.xlsx）をダウンロード",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "CSV切断リスト（.csv）をダウンロード",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "F01-A",
+            "name": "ベースレール",
+            "spec": "EU 4040 heavy black, wall ≥2.2 mm, Slot 8",
+            "size": "1160.0 mm",
+            "qty": "2",
+            "note": "F01 Continuous from front 40 mm cube to rear (40+1160 = 1200 mm)"
+          },
+          {
+            "code": "F01-B",
+            "name": "パッド支持レール",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "640.0 mm",
+            "qty": "4",
+            "note": "F01 Two outer and two inner rails, 140 mm apart, under the 200 mm pads."
+          },
+          {
+            "code": "F01-C",
+            "name": "脚",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "392.0 mm",
+            "qty": "4",
+            "note": "F01 40 + 392 + 40 = 472 mm. Add 68 mm upholstery for an overall height of 540 mm."
+          },
+          {
+            "code": "F01-D",
+            "name": "前支柱",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "140.0 mm",
+            "qty": "2",
+            "note": "F01 Between front bottom & top 3-way cubes (40+140+40 = 220 mm)"
+          },
+          {
+            "code": "F01-E",
+            "name": "側面レール",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "440.0 mm",
+            "qty": "4",
+            "note": "F01 2 upper saddle side rails + 2 mid-height side tie rails"
+          },
+          {
+            "code": "F01-F",
+            "name": "横桟",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "480.0 mm",
+            "qty": "7",
+            "note": "F01 4 floor + 1 front-top + 2 top saddle (40+480+40 = 560.0 mm wide)"
+          },
+          {
+            "code": "F01-K",
+            "name": "斜め支持材",
+            "spec": "EU 4040 black, 45° mitered lower end",
+            "size": "240.0 mm",
+            "qty": "2",
+            "note": "F01 45° risers from mid cross-frame up to angled knee bolsters"
+          },
+          {
+            "code": "CONN-3WAY",
+            "name": "コーナーキューブ",
+            "spec": "Die-cast black aluminum 40×40×40 mm + cover cap",
+            "size": "40×40×40 mm",
+            "qty": "8",
+            "note": "F01 4 front corners + 4 top saddle corners (M8 end-tap core bores)"
+          },
+          {
+            "code": "CONN-XPLT",
+            "name": "十字プレート",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Outer mid-height 4-way junctions (F01-B × F01-C × F01-E)"
+          },
+          {
+            "code": "CONN-TPLT",
+            "name": "T字プレート",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×80×6 mm",
+            "qty": "4",
+            "note": "F01 2× rear-mid T-joints + 2× lower-mid leg-to-base T-joints"
+          },
+          {
+            "code": "CONN-LPLT",
+            "name": "L字プレート",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Rear-bottom corners locking rear F01-C onto continuous F01-A"
+          },
+          {
+            "code": "CONN-GUS90",
+            "name": "補強金具",
+            "spec": "Die-cast black aluminum w/ Slot-8 tabs",
+            "size": "40×40×38 mm",
+            "qty": "28",
+            "note": "F01 20 for crossbars/frame + 8 for the 2 inner shin rails F01-B"
+          },
+          {
+            "code": "CONN-GUS45",
+            "name": "アングル金具",
+            "spec": "Extruded black 4040 45° bracket",
+            "size": "45° · 4040",
+            "qty": "4",
+            "note": "F01 Base of both F01-K knee-bolster struts (2 per strut)"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "Tナット",
+            "spec": "20 mm carbon steel slide-in T-nut, EU Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "104 (115)",
+            "note": "F01 10 X-plt + 20 T-plt + 10 L-plt + 56 gussets + 8 45° = 104 exact Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-16",
+            "name": "六角穴付きボルト",
+            "spec": "ISO 4762 Grade 10.9 black oxide + DIN 125 washers",
+            "size": "M8 × 16",
+            "qty": "104 (115)",
+            "note": "F01 Confirm bolt engagement with the actual plate and slot stack before ordering. Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-CSK",
+            "name": "皿ボルト",
+            "spec": "ISO 10642 black countersunk M8×25",
+            "size": "M8 × 25 CSK",
+            "qty": "24",
+            "note": "F01 3 bolts per 3-way cube (tap profile center bores M8×25 deep)"
+          },
+          {
+            "code": "F01-P1",
+            "name": "サドルクッション",
+            "spec": "18 mm ply + 50 mm 50D foam + black leather + red piping",
+            "size": "560×540×68 mm",
+            "qty": "1",
+            "note": "F01 Bolts to top saddle rails via 6× M6×25 + M6 pronged T-nuts"
+          },
+          {
+            "code": "F01-P2",
+            "name": "すねパッド",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather + red piping",
+            "size": "640×200×68 mm",
+            "qty": "2",
+            "note": "F01 Dual-rail support (160 mm center gap). 8× M6×25 + pronged nuts"
+          },
+          {
+            "code": "F01-P3",
+            "name": "膝パッド",
+            "spec": "18 mm ply + 45 mm 45D foam + black leather + red piping",
+            "size": "240×180×63 mm",
+            "qty": "2",
+            "note": "F01 Bolts to F01-K top ends via 40×80 L-plates + M6 pronged nuts"
+          },
+          {
+            "code": "F12-A",
+            "name": "ベースレール",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1100 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-B",
+            "name": "横桟",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "760 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-C",
+            "name": "支柱",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "880 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-D",
+            "name": "パッド支持レール",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1020 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PLT",
+            "name": "L字プレート",
+            "spec": "Black steel/alu, bolts centered on T-slot",
+            "size": "120×120×6 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-GUS",
+            "name": "補強金具",
+            "spec": "Die-cast black aluminum, Slot 8",
+            "size": "40×40×38 mm",
+            "qty": "16",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PAD",
+            "name": "ベンチパッド",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather",
+            "size": "920×320×68 mm",
+            "qty": "1",
+            "note": "F12"
+          },
+          {
+            "code": "F12-CUFF",
+            "name": "革製カフ",
+            "spec": "2× Ø110 mm + 2× Ø65 mm + OD24 washers",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F12"
+          },
+          {
+            "code": "F12-HW",
+            "name": "金具セット",
+            "spec": "62 exact (order 70) M8 T-nuts, 52 exact (order 60) M8×16, 6× M6×25+pronged nuts, 6× caps, 6× feet",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F12 Confirm the hardware count against the final joint layout before purchase."
+          },
+          {
+            "code": "F07-A",
+            "name": "対角ビーム",
+            "spec": "EU 4080 heavy black, Slot 8",
+            "size": "2150.0 mm",
+            "qty": "1",
+            "note": "F07"
+          },
+          {
+            "code": "F07-B",
+            "name": "分割アーム",
+            "spec": "EU 4080 heavy black, Slot 8 (tucked under hub plates)",
+            "size": "1020.0 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HUB",
+            "name": "中央接合板",
+            "spec": "6 mm black steel (front + back pair)",
+            "size": "220×220×6 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-PLT",
+            "name": "壁面プレート",
+            "spec": "8 mm black steel, 4× Ø11 mm holes",
+            "size": "180×180×8 mm",
+            "qty": "4",
+            "note": "F07"
+          },
+          {
+            "code": "F07-CUFF",
+            "name": "革製カフ",
+            "spec": "4× leather cuffs w/ buckles & D-rings",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HW",
+            "name": "金具セット",
+            "spec": "16× M10×80 anchors, 8× M8×65 Gr 10.9 + nyloc nuts, 16× M8×20, 16× M8 T-nuts, 4× 4080 caps",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F07 Reference only. Have the wall, fixings and hub reviewed for the intended loads."
+          },
+          {
+            "code": "F06-A",
+            "name": "支柱",
+            "spec": "EU 3030 black, Slot 8",
+            "size": "2040.0 mm",
+            "qty": "4",
+            "note": "F06"
+          },
+          {
+            "code": "F06-B",
+            "name": "横桟",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "840.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-C",
+            "name": "側面レール",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "360.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-CONN",
+            "name": "接続金具セット",
+            "spec": "8× 3030 3-way cubes + 24× M6×20 CSK + 32× 3030 cast 90° gussets + 72× M6 T-nuts & M6×12",
+            "size": "3030 Slot-8",
+            "qty": "1 kit",
+            "note": "F06 Confirm anti-tip fittings separately. The manual also specifies two upper wall brackets."
+          },
+          {
+            "code": "F06-WOOD",
+            "name": "棚板と引き出し",
+            "spec": "5× 18 mm shelves (838×358), 1× 18 mm divider, 2× drawers (385×340×180) + 350 mm slides, 6 mm back",
+            "size": "Walnut",
+            "qty": "1 set",
+            "note": "F06"
+          },
+          {
+            "code": "F06-LED",
+            "name": "照明とハンガーパイプ",
+            "spec": "5× 820 mm black diffuser channels + 24V COB + 60W PSU + Ø16 rod + 8× hooks",
+            "size": "24V 2700K",
+            "qty": "1 kit",
+            "note": "F06"
+          },
+          {
+            "code": "F08-A",
+            "name": "前支柱",
+            "spec": "EU 4040 heavy black, Slot 8 (540+40 cube = 580 arm H)",
+            "size": "540.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-B",
+            "name": "後支柱",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "940.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-C",
+            "name": "側面レール",
+            "spec": "EU 4040 heavy black, Slot 8 (40+660+40 = 740 frame D)",
+            "size": "660.0 mm",
+            "qty": "4",
+            "note": "F08"
+          },
+          {
+            "code": "F08-D",
+            "name": "横桟",
+            "spec": "EU 4040 heavy black (40+680+40 = 760 frame W. 830 w/ pads)",
+            "size": "680.0 mm",
+            "qty": "5",
+            "note": "F08"
+          },
+          {
+            "code": "F08-X",
+            "name": "対角ブレース",
+            "spec": "2× 760 mm + 4× 340 mm (37.1°/52.9° miters) + 2× 4 mm X-plates",
+            "size": "EU 4040",
+            "qty": "1 set",
+            "note": "F08 Confirm diagonal lengths and end treatment on a full-size template before cutting."
+          },
+          {
+            "code": "F08-CONN",
+            "name": "接続金具セット",
+            "spec": "4× 3-way cubes + 12× M8×25 CSK, 24× 90° gussets, 8× adjustable angle brackets, 80× M8 T-nuts, 72× M8×16",
+            "size": "4040 Slot-8",
+            "qty": "1 kit",
+            "note": "F08"
+          },
+          {
+            "code": "F08-CUSH",
+            "name": "張り地とストラップ",
+            "spec": "Seat, backrest, 2× arm pads (black leather + 45D foam) + 4× D-ring plates + harness",
+            "size": "Complete set",
+            "qty": "1 set",
+            "note": "F08"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "F01",
+            "coords": "1240 × 560 × 540 mm",
+            "detail": "左右分割式の膝立ちベンチ"
+          },
+          {
+            "component": "F12",
+            "coords": "1100 × 840 × 920 mm",
+            "detail": "横桟2本のローフレーム"
+          },
+          {
+            "component": "F07",
+            "coords": "1440 × 1760 × 85 mm",
+            "detail": "壁掛けX型フレーム"
+          },
+          {
+            "component": "F06",
+            "coords": "900 × 420 × 2100 mm",
+            "detail": "照明付きキャビネット"
+          },
+          {
+            "component": "F08",
+            "coords": "830 × 820 × 1020 mm",
+            "detail": "革張りの肘掛け椅子"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "F01 · コーナーキューブ",
+            "details": "コーナーキューブ8個用の端面のM8ねじ穴を確認します。"
+          },
+          {
+            "step": 2,
+            "title": "F01 · 側面フレーム",
+            "details": "側面フレームを閉じる前にTナット104個を挿入します。"
+          },
+          {
+            "step": 3,
+            "title": "F01 · 横桟",
+            "details": "横桟7本と内側レール2本を取り付け、対角寸法を比較します。"
+          },
+          {
+            "step": 4,
+            "title": "F01 · クッション",
+            "details": "斜め支持材2本とパッド5個を取り付け、中央の隙間が160 mmか確認します。"
+          }
+        ]
+      }
+    ],
+    "open_plans_intro": "Frame & TetherがCC BY-NC-SA 4.0で無償公開するオープン設計図面、4040アルミフレーム切断寸法表、穴位置座標、印刷対応の組立マニュアル。"
   },
   "ko": {
     "products": {
       "sectioned-upholstered-bench": {
+        "subtitle": "맞춤 압출 알루미늄 본디지 벤치 & 모듈형 BDSM 구속 벤치",
+        "ref_size": "1680 × 480 × 500 mm(스튜디오 참고 치수, 최종 규격은 승인 도면 기준 확정)",
+        "custom_range": "길이 (A) 1350–2000 mm · 패드 너비 420–580 mm · 메인 패드 높이 (B) 440–560 mm",
+        "profile_spec": "EU 4040 / 4080 고하중 6063-T5/T6 압출 알루미늄(두께 ≥ 2.2 mm), 매트 블랙 아노다이징 또는 분체 도장 마감",
+        "workflow": "2D/3D 멀티 패드 배치 도면 승인 → 업홀스터리, 스트랩 및 하드웨어 스와치 확정 → 포산 프레임 가공 및 멀티 패드 제작 → 조립 적합성 및 마감 QC(품질 검수) → 무표기 플랫팩 또는 크레이트 포장 출고",
         "lead": "위에서 보면 본디지 벤치 특유의 구성이 드러납니다. 넓은 중앙 패드부터 양옆의 좁은 패드까지 각각 검은 스트랩이 가로지릅니다.",
         "overview": "빛을 받으면 반짝이는 버클과 스트랩에 자연스럽게 어우러지는 버클 중 어느 쪽이 좋으세요? 견적서에는 스트랩과 금속 부속을 구분해 달라고 요청하세요.",
         "story": "이 공간을 두 가지 관점에서 살펴보세요. 문에서 보면, 패드의 줄이 벤치의 리듬을 만들어 벽 패널이나 캐비넷의 구획과 일치하게 만듭니다. 가까운 거리에서 보면, 패드 사이의 프레임과 각 패드 주변의 좁은 테두리를 볼 수 있습니다. 패드의 개수를 변경하면 전체적인 인상이 달라집니다. 긴 중앙의 패드는 시선을 편안하게 해줍니다. 여러 개의 작은 부분으로 나누면 테두리가 더 많이 드러납니다. 아치형 벤치는 이미 공간에 강한 패턴이 있는 경우, 좀 더 조용하고 부드러운 대안을 제공합니다.",
@@ -1784,6 +4009,11 @@ export default {
         ]
       },
       "arched-upholstered-bench": {
+        "subtitle": "은밀한 맞춤 알루미늄 스팽킹 벤치 & 침실용 본디지 벤치",
+        "ref_size": "1320 × 440 × 520 mm(스튜디오 참고 치수, 최종 규격은 승인 도면 기준 확정)",
+        "custom_range": "길이 (A) 1100–1600 mm · 너비 380–520 mm · 아치 높이 (B) 440–580 mm",
+        "profile_spec": "EU 4040 고하중 6063-T5/T6 압출 알루미늄(두께 ≥ 2.0 mm), 클리어 새틴 아노다이징 또는 분체 도장 마감",
+        "workflow": "2D/3D 곡선 도면 승인 → 마감 및 곡면 리브 업홀스터리 스와치 확정 → 포산 CNC 프로파일 가공 및 업홀스터리 제작 → 치수 QC(품질 검수) → 무표기 수출 포장 출고",
         "lead": "스팽킹 벤치의 곡선을 침대 발치에 어울리는 비례로 풀었습니다. 붉은 스티치가 침실 연출 이미지 속 본디지 로프의 색과 이어집니다.",
         "overview": "침실에서 눈에 띄지 않게 하려면 검은 스티치를, 전용 플레이룸이라면 로프나 커프의 붉은색을 살린 파이핑을 요청해 보세요.",
         "story": "침대는 방에 긴 수평선을 제공합니다. 침대 밑에 또 다른 수평선을 추가하면 두 개의 요소가 하나의 블록처럼 보일 수 있습니다. 여기에서는 의자의 머리 부분에서 푹 지나간 가죽과 의자 기단 바로 위로 끝나는 디자인이 특징입니다. 두 요소 사이의 작은 그림자는 각 재료의 개별적인 형태를 보여줍니다. 의장의 양 끝의 곡선에 따라 가는 파이핑이 이어져, 의자의 전체적인 색상을 베드나 커튼의 색상으로 간접적으로 표현할 수 있습니다.",
@@ -1815,6 +4045,11 @@ export default {
         ]
       },
       "burgundy-upholstered-chair": {
+        "subtitle": "히든 커프 서랍이 내장된 은밀한 D/s 쓰론 체어 & BDSM 암체어",
+        "ref_size": "720 × 680 × 860 mm · 유효 좌석 너비 (A) 540 mm · 좌석 높이 (B) 450 mm(참고 치수)",
+        "custom_range": "유효 좌석 너비 (A) 480–620 mm · 깊이 620–760 mm · 좌석 높이 (B) 410–490 mm · 맞춤 서랍 유격 설계",
+        "profile_spec": "EU 4040 정밀 6063-T5/T6 압출 알루미늄(두께 ≥ 2.0 mm), 브러시드 실버 아노다이징 또는 맞춤 다크 마감",
+        "workflow": "2D/3D 좌석 및 서랍 유격 도면 승인 → 마감재 및 프레임 스와치 확정 → 포산 알루미늄 접합 가공, 레일 장착 및 업홀스터리 → 작동 및 봉제 QC(품질 검수) → 무표기 크레이트 포장 출고",
         "lead": "서로 합의한 D/s 의식을 위한 버건디색 왕좌입니다. 얕은 서랍을 닫으면 안쪽에 패딩을 댄 커프 한 쌍이 좌석 아래로 사라집니다.",
         "overview": "버클을 포함한 커프나 칼라의 크기를 알려 주세요. 소장품 사진 없이도 서랍 안감과 여유 공간을 계획할 수 있습니다.",
         "story": "의자는 익숙한 문제로 시작되었습니다. 의자 근처에 있어야 할 작은 물건이 종종 가까운 테이블 위에 놓입니다. 의자 밑의 수납 공간에는 그 물건을 의자의 범위 안에 유지합니다. 앞면에서 보면, 쿠션 아래쪽 가장자리를 따라 얇은 알루미늄 레일이 있습니다. 수납 공간을 열면, 좌석 색과 비슷한 색상의 안감을 볼 수 있습니다. 이 금속 스트립을 좁게 유지하면, 가죽을 덮는 공간이 늘어나지만, 보관할 수 있는 높이를 제한합니다. 이러한 균형은 초기에 검토하는 것이 좋습니다.",
@@ -1846,6 +4081,11 @@ export default {
         ]
       },
       "inset-cushion-stool": {
+        "subtitle": "은밀한 맞춤 알루미늄 퀴닝 스툴 & 분리형 인서트 드레싱 스툴",
+        "ref_size": "460 × 460 × 470 mm · 중앙 인서트 Ø 240 mm(스튜디오 참고 치수)",
+        "custom_range": "정사각 상판 너비 (A) 400–540 mm · 맞춤 높이 (B) 410–510 mm · 개구부 Ø 190–280 mm",
+        "profile_spec": "EU 3030 / 4040 6063-T5/T6 압출 알루미늄(두께 ≥ 2.0 mm), 새틴 실버 아노다이징 또는 맞춤 분체 도장",
+        "workflow": "2D/3D 상판 및 개구부 도면 승인 → 접힘 마감 봉제 및 폼 스와치 확정 → 포산 프레임 조립 및 정밀 인서트 업홀스터리 → 플러그 끼워맞춤 공차 QC(품질 검수) → 무표기 카톤 박스 출고",
         "lead": "원형 쿠션을 끼우면 화장대 의자처럼 보입니다. 쿠션을 들어내면 가장자리를 부드럽게 마감한 퀴닝 스툴 특유의 개구부가 드러납니다.",
         "overview": "같은 소재로 마감하면 쿠션의 경계가 덜 보입니다. 손잡이 탭에는 좋아하는 칼라와 같은 색으로 포인트를 줄 수 있습니다.",
         "story": "원형과 사각형의 차이는 의자를 위에서 볼 때 가장 두드러집니다. 방에서 멀리서 보면, 패브릭의 두께와 노출된 알루미늄의 양이 눈에 띄게 됩니다. 따라서 이 디자인은 두 가지 뷰로 제작하는 데 유용합니다. 일관된 삽입부 디자인은 사각형의 형태를 강조합니다. 다른 색상을 사용하여 중앙에 주목을 집중할 수 있습니다. 동일한 트림은 두 가지 형태 모두에 적용되어, 드레스 의자에서 유래된 디테일을 훨씬 작은 형태로 이어갈 수 있습니다.",
@@ -1875,6 +4115,11 @@ export default {
         ]
       },
       "canopy-bed": {
+        "subtitle": "맞춤 알루미늄 본디지 캐노피 침대 & 4기둥 BDSM 구속 침대",
+        "ref_size": "2160 × 1720 × 2120 mm · 1600 × 2000 mm 매트리스 기준 설계(참고 렌더링)",
+        "custom_range": "외부 너비 (A) 1520–2160 mm · 길이 2020–2320 mm · 캐노피 높이 (B) 1950–2350 mm(엘리베이터 반입용 분해식 레일 구조)",
+        "profile_spec": "EU 4080 / 8080 고하중 6063-T5/T6 압출 알루미늄(두께 ≥ 2.5–3.0 mm), 매트 블랙 아노다이징(현수 하중 등급을 의미하지 않음)",
+        "workflow": "매트리스 및 설치 공간 여유 3D 도면 승인 → 아노다이징 마감 및 하드웨어 검토 → 포산 장척 레일 CNC 가공 및 가조립 테스트 → 접합부 및 라벨링 QC(품질 검수) → 무표기 녹다운 크레이트 포장 출고",
         "lead": "문간에서는 검은 링이 눈에 잘 띄지 않습니다. 베개에 누워 올려다보면 링들이 캐노피 침대에 본디지 베드 특유의 인상을 더합니다.",
         "overview": "문에서 어떤 링이 보이는지 도면으로 확인해 보세요. 렌더링은 허용 하중이나 사람을 매다는 용도에 대한 승인을 의미하지 않습니다.",
         "story": "천 개의 덮개는 상부 프레임이 완전히 열려 있어도 방의 높이를 변화시킬 수 있습니다. 창문의 상단을 따라 이어지는 난간은 침대를 건축과 연결하는 느낌을 줄 수 있습니다. 높은 공간에서 침실 영역에 독특한 스케일을 부여할 수 있습니다. 이 디자인은 매트리스를 난간에 가깝게 배치하고 측면을 개방합니다. 전체 높이를 결정하기 전에, 문에서 보는 것과 베개에서 보는 것을 비교해 보세요. 동일한 난간이 두 위치에서 완전히 다른 모습으로 보일 수 있습니다.",
@@ -1903,6 +4148,11 @@ export default {
         ]
       },
       "freestanding-frame": {
+        "subtitle": "자립형 알루미늄 본디지 프레임 & 모듈형 BDSM 슬링 리그",
+        "ref_size": "2080 × 900 × 2140 mm(스튜디오 참고 치수, 현장 및 하중 검토 별도 필수)",
+        "custom_range": "베이스 너비 (A) 1650–2300 mm · 지지발 깊이 800–1100 mm · 프레임 높이 (B) 1950–2350 mm",
+        "profile_spec": "EU 8080 고하중 6063-T5/T6 더블 슬롯 압출 알루미늄(두께 ≥ 3.0 mm) 및 거셋 보강 지지발(사용 전 전문가 하중 평가 필수)",
+        "workflow": "공간 배치 및 전문 기술 검토 → 마감, 슬링 및 하드웨어 사양 확정 → 포산 중량 프로파일 가공 및 전체 가조립 검증 → 치수 및 체결 부품 QC(품질 검수) → 무표기 녹다운 수출용 크레이트",
         "lead": "버클이 달린 두 고리 사이에 어두운 색의 슬링이 걸려 있습니다. 개방형 프레임이 슬링의 윤곽을 강조해 개인 BDSM 플레이룸의 시선을 한곳에 모읍니다.",
         "overview": "슬링과 고리, 프레임의 사양은 따로 명시해야 합니다. 용도와 하중 한계는 자격을 갖춘 전문가가 서면으로 검토해야 합니다.",
         "story": "개방적인 프레임은 빈 벽에 비해 작게 보일 수 있으며, 문이나 소파 옆에 놓으면 훨씬 더 크게 보일 수 있습니다. 앞면에서 가장 쉽게 놓치는 요소는 바로 프레임의 기반입니다. 이의 튀어나온 부분은 사람들이 이 프레임을 지나갈 때의 움직임을 결정합니다. 우리는 먼저 실제 공간의 평면도와 프레임을 향한 시점을 사용하여 시작합니다. 이들을 함께 살펴보면, 가구가 차지하는 공간과 그 주변에 여전히 여유를 두어야 하는 공간을 분리하는 데 도움이 됩니다. 좌석의 위치 또한 방 안의 전체적인 시각에 영향을 미칩니다.",
@@ -1932,6 +4182,11 @@ export default {
         ]
       },
       "suspended-daybed": {
+        "subtitle": "맞춤 알루미늄 서스펜디드 BDSM 데이베드 & 건축형 본디지 라운지 프레임",
+        "ref_size": "2140 × 1060 × 2180 mm(실내용 참고 치수, 인체 현수 하중 등급 미지원)",
+        "custom_range": "프레임 길이 (A) 1850–2300 mm · 너비 900–1300 mm · 최고 높이 (B) 1950–2350 mm",
+        "profile_spec": "EU 6060 / 8080 고하중 6063-T5/T6 압출 알루미늄(두께 ≥ 2.5–3.0 mm), 다크 아노다이징 또는 건축용 분체 도장",
+        "workflow": "실내 여유 공간 및 현장 조건 도면 승인 → 실내용/UV 내후성 업홀스터리 및 체인 하드웨어 확정 → 포산 마이터 박공 가공, 가조립 및 듀얼 패드 제작 → 출고 전 QC(품질 검수) → 무표기 녹다운 크레이트",
         "lead": "아래쪽 쿠션 위로 가느다란 체인에 매달린 붉은 패널이 떠 있습니다. 팽팽한 금속과 부드러운 쿠션의 대비가 BDSM 스위트룸에 서스펜션의 이미지를 더합니다.",
         "overview": "체인을 강조할지 프레임에 어우러지게 할지 선택해 보세요. 이 이미지로는 사람을 매다는 용도에 적합한지 판단할 수 없습니다.",
         "story": "기울어진 형태는 벽에서 떨어져 있을 때조차 명확한 중앙을 만들어 줍니다. 개방적인 측면은 방 전체를 조망할 수 있게 해줍니다. 최상부의 부분은 아래 부분을 그림자로 가려, 양쪽 표면의 색상을 바꾸면 전체적인 느낌이 달라집니다. 한쪽 표면에 부드러운 소재를 사용하면 다른 쪽 표면이 더욱 두드러지게 됩니다. 방의 주요 입구와 주변 의자를 통해 전체적인 공간을 살펴본 후, 최상부의 형태가 얼마나 강조될지 결정합니다.",
@@ -1962,6 +4217,11 @@ export default {
         ]
       },
       "red-top-low-table": {
+        "subtitle": "맞춤 압출 알루미늄으로 제작한 은밀한 본디지 커피 테이블",
+        "ref_size": "1200 × 640 × 380 mm(스튜디오 참고 치수, 링 디테일은 비하중 설계 요소)",
+        "custom_range": "상판 길이 (A) 900–1500 mm · 깊이 500–800 mm · 높이 (B) 330–450 mm",
+        "profile_spec": "EU 4040 고하중 6063-T5/T6 매트 블랙 아노다이징 알루미늄 섀시 및 언더레일 매립형 링 마운트",
+        "workflow": "소파 거리 및 동선 2D/3D 도면 승인 → 상판 표면, 엣지 프로파일 및 프레임 마감 스와치 확정 → 포산 프레임 제작 및 상판 접합 → 수평도 및 마감 QC(품질 검수) → 무표기 플랫팩 또는 완제품 크레이트 출고",
         "lead": "붉은 상판 위에는 커피 한 잔이, 그 가장자리 아래에는 금속 링에 달린 검은 고리가 보입니다. 일상적인 거실에 본디지의 요소를 은근하게 더했습니다.",
         "overview": "소파에서 금속 부속이 어떻게 보일지 문의해 보세요. 링과 고리는 디자인 참고용이며 허용 하중은 명시되어 있지 않습니다.",
         "story": "위에서 보면 낮은 탁자는 훨씬 넓은 색 영역을 제공합니다. 좁은 선반이나 암체에 비해 말이죠. 이 디자인에서 소파에서 바라볼 때, 빨간색 부분이 대부분의 시야를 차지하며, 탁자의 개방적인 받침 덕분에 방 전체에서 러그를 쉽게 볼 수 있습니다. 두 색상이 자연스럽게 어우러지도록 얇은 어두운 테두리가 사용되었습니다. 집에서 효과를 확인하려면, 소파 옆 바닥에 비슷한 색상과 크기의 종이나 천을 놓아보세요.",
@@ -1991,6 +4251,11 @@ export default {
         ]
       },
       "full-length-storage-mirror": {
+        "subtitle": "은밀한 히든 BDSM 수납 전신거울 & 숨은 구속구·하네스 보관 캐비닛",
+        "ref_size": "620 × 460 × 1780 mm(스튜디오 참고 치수, 최종 후면 레일 배치는 도면 기준 확정)",
+        "custom_range": "너비 500–780 mm · 지지발 깊이 (A) 400–540 mm · 전체 높이 (B) 1650–1920 mm · 맞춤형 후면 레일 간격",
+        "profile_spec": "EU 4040 6063-T5/T6 다크 아노다이징 알루미늄 외곽 프레임 및 전도 방지 베이스, 비산 방지 안전 백킹 거울 유리 적용",
+        "workflow": "시선 및 후면 레일 가동 범위 도면 승인 → 프레임 마감 및 안전 유리 백킹 사양 확인 → 포산 프레임 조립, 레일 장착 및 안정성 검사 → 거울 표면 및 크레이트 보호 포장 QC(품질 검수) → 무표기 목재 크레이트 출고",
         "lead": "앞쪽은 전신 거울이고 뒤쪽에는 본디지 하네스와 한 쌍의 커프를 걸 수 있습니다. 거울 면을 입구로 향하게 두면 문간에서 소장품이 보이지 않습니다.",
         "overview": "하네스를 걸었을 때의 길이와 커프가 차지하는 공간을 알려 주세요. 치수만으로도 레일 배치를 계획할 수 있습니다.",
         "story": "거울은 바로 앞을 서 있는 사람에게는 레일을 가려주면서, 문에서 바라볼 때에는 동일한 레일을 보여줄 수 있습니다. 거울의 위치만큼, 뒷면의 디자인만큼 중요합니다. 방에 도착해서 거울을 지나고 옷장으로 향하는 모습을 상상해 보세요. 각 위치는 옷장의 다양한 모습을 보여줍니다. 벽에서 약간 벗어나면 레일을 더 쉽게 이용할 수 있습니다. 거울을 약간 돌리면 방문자가 거울에 비치는 모습이 달라집니다.",
@@ -2022,6 +4287,11 @@ export default {
         ]
       },
       "tabletop-brass-bell": {
+        "subtitle": "알루미늄 스탠드형 맞춤 D/s 리추얼 황동 벨 & BDSM 서비스 벨",
+        "ref_size": "220 × 120 × 260 mm(스튜디오 참고 치수, 단독 주문 또는 공간 패키지 동반 주문 가능)",
+        "custom_range": "스탠드 너비 (A) 180–280 mm · 깊이 100–150 mm · 전체 높이 (B) 220–320 mm · 맞춤형 풀 스트랩",
+        "profile_spec": "컴팩트 EU 2020 / 3030 6063-T5 다크 아노다이징 압출 알루미늄 스탠드 및 정밀 가공/주조 황동 벨",
+        "workflow": "비율 및 마감 확인 → 황동 표면 및 풀 스트랩 스와치 점검 → 스탠드 가공, 황동 마감 및 타종 음색 검수 → 보호 폼 내장 무표기 소포 또는 통합 크레이트 출고",
         "lead": "D/s 봉사 의식을 함께하는 두 사람에게 한 번의 종소리는 서로 정한 시작 신호가 될 수 있습니다. 황동 종은 옆에 놓인 칼라의 링과 같은 빛을 띱니다.",
         "overview": "종의 손잡이 끈에 칼라나 안대의 색을 담을 수 있습니다. 두 분에게 어떤 디테일이 특별한지 알려 주세요.",
         "story": "종 양옆에는 여백이 있습니다. 밝은 벽을 배경으로 하면 어두운 기둥이 황동의 윤곽을 강조합니다. 어두운 수납장 위에서는 종 자체가 돋보입니다. 마감 한 가지를 서랍 손잡이나 테이블 프레임과 맞추면 모든 색을 반복하지 않아도 공간에 통일감을 줄 수 있습니다.",
@@ -2203,12 +4473,12 @@ export default {
         "동일한 조명 아래에서, 얼굴의 긴 부분, 재단 끝, 그리고 모서리를 비교할 수 있을까요?"
       ],
       "anodized_aluminum": [
-        "아노다이즈 알루미늄",
+        "양극 산화 알루미늄",
         "금속은 마감 아래에서도 여전히 드러나 보입니다. 마감의 방향과 인접한 부재 간의 허용 가능한 변동성을 비교해 보세요.",
         "인접한 부분들을 하나의 서명된 기준으로 함께 검토할 수 있습니까?"
       ],
       "powder_coated_aluminum": [
-        "알루미늄 분체 도장",
+        "분체 도장 알루미늄",
         "코팅은 더욱 균일한 색상을 제공할 수 있습니다. 특히, 연결 부위와 홈 주변에서 광택과 표면 질감을 별도로 명시하십시오.",
         "샘플이 최종적인 가장자리 질감과 평평한 표면을 보여주나요?"
       ],
@@ -2437,6 +4707,46 @@ export default {
         "summary": "손님이 일찍 도착하거나 오래 머무는 상황을 가정해 일상에 자연스럽게 어울리는 벤치를 계획합니다.",
         "path": "/blog/discreet-custom-bench-guest-room",
         "cover": "/static/journal/discreet-custom-bench-guest-room.webp"
+      },
+      {
+        "slug": "aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "title": "맞춤형 BDSM 가구 제작 시 압출 알루미늄 vs. 용접 스틸 vs. 원목 비교",
+        "group": "materials",
+        "summary": "맞춤형 BDSM 가구를 주문 제작하기 전에 압출 알루미늄 프로파일, 용접 구조용 스틸, 원목 하드우드를 무게, 내식성, 모듈성, 플랫팩 배송 및 수리 용이성 기준으로 비교해 보세요.",
+        "path": "/blog/aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "cover": "/static/journal/aluminum-vs-steel-vs-wood-bdsm-furniture.webp"
+      },
+      {
+        "slug": "discreet-hidden-bdsm-furniture-apartments",
+        "title": "아파트에 어울리는 자연스럽고 눈에 띄지 않는 맞춤형 BDSM 가구",
+        "group": "personal",
+        "summary": "현대적인 아파트와 셰어하우스에서도 현관 시선 테스트를 통과하는 은밀한 다용도 BDSM 벤치, 체어, 퀴닝 스툴, 거울, 캐노피 침대 설계 방법.",
+        "path": "/blog/discreet-hidden-bdsm-furniture-apartments",
+        "cover": "/static/journal/discreet-hidden-bdsm-furniture-apartments.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-shipping-cbm-access-guide",
+        "title": "맞춤형 BDSM 가구 국제 배송, 목재 크레이트 포장, CBM 및 반입 경로 확인 가이드",
+        "group": "professional",
+        "summary": "선적 부피(CBM) 계산법, 항공 및 해상 운송 비교, 출입문 및 엘리베이터 통과 치수 점검, 맞춤형 알루미늄 가구의 비밀 유지 국제 배송 준비 방법을 알아보세요.",
+        "path": "/blog/custom-bdsm-furniture-shipping-cbm-access-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-shipping-cbm-access-guide.webp"
+      },
+      {
+        "slug": "commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "title": "상업용 플레이룸, 스튜디오 및 부티크 호텔 BDSM 가구 사양 가이드",
+        "group": "professional",
+        "summary": "내구성과 위생 관리가 뛰어난 맞춤형 알루미늄 BDSM 가구를 발주하는 인테리어 디자이너, 부티크 호텔, 촬영 스튜디오 및 상업 시설을 위한 기술 조달 사양 가이드.",
+        "path": "/blog/commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "cover": "/static/journal/commercial-dungeon-studio-hotel-furniture-spec-guide.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "title": "맞춤형 BDSM 가구 비용 분석: 소재, 엔지니어링, 크레이트 포장 및 견적 비교 가이드",
+        "group": "professional",
+        "summary": "4040 대 8080 프로파일, 아노다이징, 업홀스터리 및 샘플 제작부터 ISPM-15 수출용 크레이트 포장, 화물 CBM, 동일 조건 견적 비교에 이르기까지 맞춤형 압출 알루미늄 BDSM 가구 가격을 실제로 결정짓는 핵심 요소를 알아봅니다.",
+        "path": "/blog/custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-cost-breakdown-quote-guide.webp"
       }
     ],
     "groups": {
@@ -2486,7 +4796,7 @@ export default {
         "title": "해외 배송",
         "details": [
           "해외 배송에는 해당 수출입 요건에 맞는 정확한 통관 서류가 첨부됩니다.",
-          "실제 상품을 정확하게 신고합니다. 통관과 관세 및 세금 납부는 고객이 담당합니다."
+          "실제 물품을 정확히 신고하며 수입 통관과 관세 및 세금 부담 주체를 견적서에 명시합니다."
         ]
       },
       "support": {
@@ -2541,9 +4851,13 @@ export default {
         "이동 및 현장 확인은 지시를 따릅니다. 문제 발생 시, 주문 번호를 함께 보고해주세요."
       ]
     },
-    "shipping": "저희는 운송만 주선합니다. 통관, 관세와 세금 납부, 실내 반입 및 설치 준비는 고객이 담당합니다.",
+    "shipping": "일반 배송은 고객이 수입 통관과 관세 및 세금을 부담합니다. 가능한 지역에서는 당사가 통관과 관세 및 수입세를 부담하는 DDP 배송도 제공합니다. 서면 합의가 없는 한 하차, 실내 반입, 설치는 별도입니다.",
     "shipping_intro": "도시, 국가, 우편번호 및 수량을 알려주세요. 주문 최종 확정 전에 배송 가능 여부, 포장 치수, 운송비 및 전달 장소를 확인합니다.",
     "shipping_steps": [
+      [
+        "관세와 세금을 포함해 배송할 수 있나요?",
+        "DDP 견적서에 인도 장소, 수입자 관련 약정과 포함 비용이 명시됩니다. 관세와 수입세를 다시 더하지 마세요."
+      ],
       [
         "포장 목록을 계획하세요.",
         "보호용 모서리, 충전재, 그리고 포장 상자를 준비하십시오. 각 포장 번호, 외부 치수, 총 중량 및 개수를 요청하십시오. 계획을 위한 추정치와 실제 포장된 수량을 기준으로 문의하십시오."
@@ -2623,11 +4937,1032 @@ export default {
     },
     "blank": "빈 PDF 양식",
     "schedule": "스프레드시트 다운로드",
-    "fit_advice": "설계 단계에서 팀 소속 의사가 디자이너에게 자문을 제공합니다."
+    "fit_advice": "설계 단계에서 팀 소속 의사가 디자이너에게 자문을 제공합니다.",
+    "open_plans": [
+      {
+        "id": "foldable-4040-stealth-bench",
+        "title": "접이식 4040 스텔스 벤치",
+        "summary": "Open Plan #01: 접이식 스텔스 벤치(1200 x 560 x 480 mm) 제작 사양, 26개 품목의 4040 알루미늄 BOM, 밀리미터 단위 홀 좌표 및 인쇄용 PDF 조립 매뉴얼.",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/foldable-4040-stealth-bench",
+        "markdown_path": "/open-plans/foldable-4040-stealth-bench.md",
+        "hero_image": "/static/open-plans/foldable-4040-stealth-bench/01-incline.webp",
+        "dimensions": "1200 x 560 x 480 mm (folded 175 mm)",
+        "backrest_angles": "0 / 15 / 30 / 45 deg",
+        "anchor_points": "8 x DIN 580 M8",
+        "bom_count": 26,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "PDF 엔지니어링 매뉴얼 다운로드",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Excel BOM (.xlsx) 다운로드",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "CSV 재단 목록 (.csv) 다운로드",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A1",
+            "name": "메인 세로 사이드 레일",
+            "spec": "4040 고강도 6063-T5/T6 블랙 아노다이징, 두께 >= 2.2 mm",
+            "size": "1200",
+            "qty": "2",
+            "note": "엔드 캡 장착 전 레일당 M8 T-너트 18개 사전 삽입"
+          },
+          {
+            "code": "A2",
+            "name": "메인 프레임 가로 크로스바",
+            "spec": "4040 고강도 블랙 아노다이징",
+            "size": "260",
+            "qty": "3",
+            "note": "X = 60, 430, 1140 mm 위치에 장착"
+          },
+          {
+            "code": "A3",
+            "name": "매립형 중앙 랙 캐리어",
+            "spec": "2020 블랙 아노다이징 알루미늄",
+            "size": "670",
+            "qty": "1",
+            "note": "X = 430~1140 mm 구간에서 A1 하단과 평면 정렬"
+          },
+          {
+            "code": "B1",
+            "name": "광폭 전복 방지 바닥 베이스 바",
+            "spec": "4040 고강도 블랙 아노다이징",
+            "size": "560",
+            "qty": "2",
+            "note": "측면 안정성을 위한 전·후방 바닥 베이스"
+          },
+          {
+            "code": "B2",
+            "name": "수직 다리 기둥",
+            "spec": "4040 고강도 블랙 아노다이징",
+            "size": "300",
+            "qty": "4",
+            "note": "중심 간격 300 mm; 상단이 A1 하단에 직접 밀착 지지"
+          },
+          {
+            "code": "B3",
+            "name": "다리 포탈 상부 타이 바",
+            "spec": "4040 고강도 블랙 아노다이징",
+            "size": "260",
+            "qty": "2",
+            "note": "B2 기둥 상단에서 40 mm 아래에 장착"
+          },
+          {
+            "code": "C1-BAR",
+            "name": "전면 발목 롤러 바",
+            "spec": "외경 Dia 25 x 2.0 mm 스테인리스 또는 흑색 강관",
+            "size": "420",
+            "qty": "1",
+            "note": "H = 180 mm 높이에 탈착식 전면 롤러 장착"
+          },
+          {
+            "code": "C1-FOAM",
+            "name": "NBR 발목 롤러 패드",
+            "spec": "흑색 독립기포 NBR 폼, 내경 ID 24 x 외경 OD 80 mm",
+            "size": "160",
+            "qty": "2",
+            "note": "C1-BAR 양쪽 끝단에 끼워 장착"
+          },
+          {
+            "code": "C2-RACK",
+            "name": "매립형 3단 노치 스틸 래더 랙",
+            "spec": "6 mm 분체도장 강판, 3개 홈과 4개 돌기 구조",
+            "size": "340 x 36 x 6",
+            "qty": "1",
+            "note": "돌기 상단은 A1 상면보다 최소 20 mm 아래에 위치"
+          },
+          {
+            "code": "C2-ARM",
+            "name": "트윈 스트랩 등받이 지지대 암",
+            "spec": "20 x 4 mm 평강 스트랩 2개 및 Dia 12 mm 스테인리스 핀",
+            "size": "260",
+            "qty": "1",
+            "note": "접이 높이 16 mm (풀링 잠금 핀 포함)"
+          },
+          {
+            "code": "C2-BRKT",
+            "name": "등받이 클레비스 피벗 브래킷",
+            "spec": "4 mm 분체도장 스틸 U자형 브래킷",
+            "size": "90 x 50 x 32",
+            "qty": "1",
+            "note": "P1에 u = 360 mm, v = +/-18 mm 위치로 볼트 체결"
+          },
+          {
+            "code": "D1",
+            "name": "접이식 대각선 다리 고정 브레이스",
+            "spec": "5 mm 분체도장 평강 바, 홀 중심 간격 240.0 mm",
+            "size": "270 x 25 x 5",
+            "qty": "4",
+            "note": "하부 피벗은 B2, 상부 스타 노브는 A1에 체결"
+          },
+          {
+            "code": "T1",
+            "name": "은폐형 좌석 하부 수납 트레이",
+            "spec": "1.5 mm 분체도장 강판 또는 알루미늄 트레이",
+            "size": "310 x 250 x 35",
+            "qty": "1",
+            "note": "자석식 좌석 P2 아래 후면 베이 내부에 거치"
+          },
+          {
+            "code": "P1",
+            "name": "각도 조절식 등받이 쿠션",
+            "spec": "18 mm 자작나무 합판, 50 mm 45D 폼, 블랙 가죽",
+            "size": "720 x 340 x 68",
+            "qty": "1",
+            "note": "가죽 마감 작업 전에 M6 프롱 T-너트 사전 삽입"
+          },
+          {
+            "code": "P2",
+            "name": "탈착식 자석 좌석 쿠션",
+            "spec": "18 mm 자작나무 합판, 50 mm 45D 폼, 블랙 가죽",
+            "size": "400 x 340 x 68",
+            "qty": "1",
+            "note": "4개의 자석으로 X = 20~420 mm 구간에 부착"
+          },
+          {
+            "code": "HW-CORN40",
+            "name": "4040 고강도 코너 거셋",
+            "spec": "블랙 아노다이징 주조 알루미늄 (M8 볼트 포함)",
+            "size": "40 x 40",
+            "qty": "24",
+            "note": "메인 프레임용 12개, 다리 포탈용 12개"
+          },
+          {
+            "code": "HW-CORN20",
+            "name": "A3용 2020 코너 거셋",
+            "spec": "블랙 아노다이징 2020 브래킷 (볼트 포함)",
+            "size": "20 x 20",
+            "qty": "4",
+            "note": "A3 캐리어를 A2 크로스바에 고정"
+          },
+          {
+            "code": "HW-HINGE",
+            "name": "4040 고강도 접이식 힌지",
+            "spec": "흑색 아연 합금 또는 스틸 4040 맞대기 힌지",
+            "size": "40 x 40",
+            "qty": "4",
+            "note": "내측면 기준 X = 120 및 X = 1080 mm 위치"
+          },
+          {
+            "code": "HW-BACKH",
+            "name": "3인치 스테인리스 등받이 힌지",
+            "spec": "304 스테인리스강, 두께 3.0 mm, 무광 블랙",
+            "size": "75 x 50 x 3",
+            "qty": "2",
+            "note": "P1 후단부를 X = 440 mm 위치의 A2에 연결"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "장형 M8 T-슬롯 너트",
+            "spec": "Slot 8 규격 20 mm 탄소강 슬라이딩 너트",
+            "size": "M8 x 20",
+            "qty": "52",
+            "note": "A1 레일에 36개 사전 삽입 및 다리용 16개"
+          },
+          {
+            "code": "HW-KNOB",
+            "name": "M8 스타 그립 잠금 노브",
+            "spec": "흑색 나일론 노브 (M8 x 25 스테인리스 스터드)",
+            "size": "M8 x 25",
+            "qty": "4",
+            "note": "두 바퀴만 풀면 공구 없이 다리 접기 가능"
+          },
+          {
+            "code": "HW-BOLT",
+            "name": "강도 등급 8.8 육각 렌치 볼트 세트",
+            "spec": "흑착색 ISO 4762 M8 및 M6 볼트와 와셔",
+            "size": "M8 / M6",
+            "qty": "1",
+            "note": "M8 잠금 너트 4개 및 피벗 슬리브 포함"
+          },
+          {
+            "code": "HW-EYE",
+            "name": "단조 M8 리프팅 아이 볼트",
+            "spec": "304 스테인리스 DIN 580 (나일론 와셔 포함)",
+            "size": "M8",
+            "qty": "8",
+            "note": "A1 레일에 4개, B1 바닥 바 끝단에 4개"
+          },
+          {
+            "code": "HW-MAG",
+            "name": "접시머리 네오디뮴 자석",
+            "spec": "N52 Dia 20 x 4 mm 자석 및 스트라이크 와셔",
+            "size": "20 x 4",
+            "qty": "4",
+            "note": "외부 걸쇠 없이 P2 좌석 쿠션을 고정"
+          },
+          {
+            "code": "HW-FOOT",
+            "name": "관절형 고무 수평 조절 발",
+            "spec": "M8 나사축 및 Dia 40 mm 고무 패드",
+            "size": "M8 x 40",
+            "qty": "4",
+            "note": "B1 하단 L = 40 및 520 mm 지점에 장착"
+          },
+          {
+            "code": "HW-TRIM",
+            "name": "슬롯 커버 및 4040 엔드 캡",
+            "spec": "흑색 8 mm PVC 슬롯 스트립 6 m 및 엔드 캡 10개",
+            "size": "40 x 40",
+            "qty": "1",
+            "note": "피부가 닿는 모든 슬롯과 개방 끝단을 마감"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 60, 430, 1140 mm",
+            "detail": "내측 슬롯: A2 크로스바 및 코너 거셋"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 150, 350 mm",
+            "detail": "내측 슬롯: T1 은폐형 수납 트레이 플랜지"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 120, 1080 mm",
+            "detail": "하단 슬롯: 4040 내측 접이식 다리 힌지"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 269.5, 930.5 mm",
+            "detail": "외측 슬롯: 240.0 mm 브레이스용 D1 스타 노브 잠금부"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 300, 860 mm",
+            "detail": "외측 슬롯: 상부 DIN 580 M8 아이 볼트"
+          },
+          {
+            "component": "A3 + C2",
+            "coords": "X = 640, 740, 840 mm",
+            "detail": "45도, 30도, 15도용 노치 홈; 20 mm 매립 배치"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 130, 430 mm",
+            "detail": "상단 슬롯: 중심 간격 300 mm의 B2 다리 기둥"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 35, 525 / 40, 520 mm",
+            "detail": "상단 슬롯: 하부 M8 아이 볼트; 하단 슬롯: 고무 수평 조절 발"
+          },
+          {
+            "component": "B2 (x4)",
+            "coords": "H = 150 / 260 mm",
+            "detail": "외측 슬롯: D1 하부 피벗; 내측 슬롯: B3 타이 바"
+          },
+          {
+            "component": "P1 보드",
+            "coords": "u = 360, v = +/-18 mm",
+            "detail": "C2 클레비스 브래킷용 M6 프롱 T-너트 4개"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "각 A1 레일에 18개의 M8 T-너트 사전 삽입",
+            "details": "크로스바나 엔드 캡을 체결하기 전에 각 A1 레일에 20 mm 장형 M8 T-너트 18개(내측 8, 외측 4, 하단 4, 상단 2)를 모두 밀어 넣고 마스킹 테이프로 대략적인 위치를 고정하십시오."
+          },
+          {
+            "step": 2,
+            "title": "메인 외곽 프레임 및 A3 매립형 랙 조립",
+            "details": "X = 60, 430, 1140 mm 위치에서 A1 레일을 3개의 A2 크로스바에 볼트로 체결하고 대각선 길이가 1.5 mm 오차 이내인지 확인하십시오. 2020 A3 캐리어를 A1 하단과 평면이 되도록 맞추고 6 mm 스틸 래더 랙을 장착합니다."
+          },
+          {
+            "step": 3,
+            "title": "양쪽 560 mm 다리 포탈 프레임 제작",
+            "details": "각 560 mm B1 바닥 바 위에 300 mm 중심 간격으로 2개의 300 mm B2 기둥을 장착하고, 상단에서 40 mm 아래에 B3 타이 바를 추가한 뒤 수평 조절 발과 하부 아이 볼트를 설치하십시오."
+          },
+          {
+            "step": 4,
+            "title": "접이식 힌지 및 45도 D1 잠금 브레이스 장착",
+            "details": "X = 120 및 X = 1080 mm 위치에 4개의 4040 접이식 힌지를 부착하고, B2 상단에 1 mm 실리콘 패드를 붙인 뒤 기둥을 A1 하단에 빈틈없이 밀착시키고 4개의 240.0 mm D1 브레이스를 스타 노브로 잠그십시오."
+          },
+          {
+            "step": 5,
+            "title": "등받이 T-너트, 힌지 및 트윈 스트랩 지지대 설치",
+            "details": "마감 천/가죽 작업 전에 P1 합판 뒷면에 M6 프롱 T-너트를 압입하십시오. X = 440 mm 위치의 A2에 3인치 힌지 2개를 장착하고 C2 클레비스와 트윈 스트랩 암을 볼트로 고정한 뒤, 트레이 T1을 거치하고 자석 좌석 P2를 올려놓습니다."
+          },
+          {
+            "step": 6,
+            "title": "발목 롤러, 앵커 볼트 및 안전 마감재 장착",
+            "details": "H = 180 mm 높이에 탈착식 C1 폼 롤러를 장착하고, 나일론 와셔를 끼워 8개의 모든 M8 아이 볼트를 최소 10 mm 깊이로 단단히 조인 다음, 노출된 슬롯에 8 mm PVC 커버를 끼우고 10개의 엔드 캡을 모두 결합하십시오."
+          }
+        ]
+      },
+      {
+        "id": "8080-9-ring-portal-gantry",
+        "title": "8080 9링 포털 갠트리",
+        "summary": "오픈 플랜 #02: 9링 포털 갠트리(2080 × 833.1 × 2140 mm) 제작 사양, 16종 EU 8080 알루미늄 자재명세서(BOM), 6000 mm × 2본 자재 네스팅 계획, 밀리미터 단위 마이터 및 슬롯 좌표, 인쇄용 PDF 조립 매뉴얼.",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/8080-9-ring-portal-gantry",
+        "markdown_path": "/open-plans/8080-9-ring-portal-gantry.md",
+        "hero_image": "/static/open-plans/8080-9-ring-portal-gantry/01-living-room.webp",
+        "dimensions": "2080 x 833.1 x 2140 mm (2144 mm w/ 4 mm caps)",
+        "clear_opening": "1920 x 2060 mm",
+        "anchor_points": "9 x DIN 580 M8 (Slot 10 may use M10)",
+        "bom_count": 16,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "PDF 엔지니어링 매뉴얼 다운로드",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Excel BOM (.xlsx) 다운로드",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "CSV 재단 목록 (.csv) 다운로드",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A",
+            "name": "상단 보 (톱 빔)",
+            "spec": "EU 8080 헤비듀티 6063-T5/T6 블랙 아노다이징, 살두께 >= 3.0 mm, Slot 8",
+            "size": "1920.0",
+            "qty": "1",
+            "note": "90도 직각 절단 (±0.5 mm); T-너트 17개 사전 삽입"
+          },
+          {
+            "code": "B",
+            "name": "수직 기둥 (포스트)",
+            "spec": "EU 8080 헤비듀티 6063-T5/T6 블랙 아노다이징, Slot 8",
+            "size": "2060.0",
+            "qty": "2",
+            "note": "90도 직각 절단 (±0.5 mm); 기둥당 T-너트 20개 사전 삽입"
+          },
+          {
+            "code": "C",
+            "name": "베이스 풋 바",
+            "spec": "EU 8080 헤비듀티 6063-T5/T6 블랙 아노다이징, Slot 8",
+            "size": "833.1",
+            "qty": "2",
+            "note": "90도 직각 절단; E 끝단과 플러시 정렬; 풋당 T-너트 12개"
+          },
+          {
+            "code": "D",
+            "name": "상단 대각 브레이스",
+            "spec": "EU 8080 헤비듀티 6063-T5/T6 블랙 아노다이징, Slot 8",
+            "size": "652.1 L / 492.1 S",
+            "qty": "2",
+            "note": "대칭 45도 절단 (±0.2°); 내측 변 길이 348.0 mm; 개당 T-너트 4개"
+          },
+          {
+            "code": "E",
+            "name": "하단 대각 브레이스",
+            "spec": "EU 8080 헤비듀티 6063-T5/T6 블랙 아노다이징, Slot 8",
+            "size": "532.5 L / 372.5 S",
+            "qty": "4",
+            "note": "대칭 45도 절단 (±0.2°); 내측 변 길이 263.4 mm; 개당 T-너트 4개"
+          },
+          {
+            "code": "F",
+            "name": "90도 듀얼 슬롯 거셋",
+            "spec": "블랙 알루미늄 다이캐스팅 8홀 거셋, 피치 40 mm, Slot 8 탭",
+            "size": "80 x 80 x 78",
+            "qty": "6",
+            "note": "상단 2개 + 베이스 4개; 개당 볼트 8본 (총 48본); 9~11 mm 플랜지"
+          },
+          {
+            "code": "G",
+            "name": "45도 예각 거셋",
+            "spec": "8080 45도 4홀 거셋 (또는 4040 45도 2홀 브래킷 24개 병렬 장착)",
+            "size": "85 x 85 x 78",
+            "qty": "12",
+            "note": "예각 코너 12개소; 코너당 볼트 4본 (총 48본); 끝단에서 볼트 거리 >= 55 mm"
+          },
+          {
+            "code": "H1",
+            "name": "90도 브래킷 볼트",
+            "spec": "강도등급 10.9/8.8 흑색 ISO 4762 육각 소켓 머리 볼트",
+            "size": "M8 x 20",
+            "qty": "48",
+            "note": "9~11 mm 주조 F 플랜지용; 돌출 길이 <= 11.0 mm"
+          },
+          {
+            "code": "H2",
+            "name": "45도 브래킷 볼트",
+            "spec": "강도등급 10.9/8.8 흑색 ISO 4762 육각 소켓 머리 볼트",
+            "size": "M8 x 16",
+            "qty": "48",
+            "note": "6~8 mm 압출 G 플랜지용; 슬롯 바닥 간섭 방지"
+          },
+          {
+            "code": "H3",
+            "name": "브래킷 와셔 세트",
+            "spec": "흑색 탄소강 DIN 125 평와셔 + DIN 127 스프링 락와셔",
+            "size": "M8 (OD16 x 1.6)",
+            "qty": "96",
+            "note": "브래킷 볼트당 평와셔 1개 및 스프링 락와셔 1개"
+          },
+          {
+            "code": "N1",
+            "name": "헤비듀티 슬라이드 T-너트",
+            "spec": "장형 탄소강 슬라이드인 T-너트, 길이 20~22 mm, Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "105",
+            "note": "브래킷용 96개 + 아이볼트용 9개 = 정량 105개 (여유분 포함 115개 발주)"
+          },
+          {
+            "code": "J1",
+            "name": "단조 아이볼트",
+            "spec": "304 스테인리스강 단조 DIN 580 폐쇄형 아이볼트 (Slot 10은 M10 사용 가능)",
+            "size": "M8 x 16-18",
+            "qty": "9",
+            "note": "상단 5개 + 기둥 4개; 나사산 체결 깊이 >= 10 mm; 절곡 와이어 링 사용 금지"
+          },
+          {
+            "code": "J2",
+            "name": "대경 평와셔 (펜더 와셔)",
+            "spec": "304 스테인리스강 DIN 9021 고강도 대경 평와셔",
+            "size": "M8 (OD24 x 2.0)",
+            "qty": "9",
+            "note": "8.2 mm 슬롯 립을 가로질러 하중을 분산하고 표면 아노다이징 보호"
+          },
+          {
+            "code": "J3",
+            "name": "수직 정렬 심 팩",
+            "spec": "304 스테인리스강 정밀 심 (0.5 mm × 18매 + 1.0 mm × 18매)",
+            "size": "M8 (OD18)",
+            "qty": "1 set",
+            "note": "규정 토크 체결 시 9개 아이볼트를 모두 정밀하게 수직 정렬(클로킹)"
+          },
+          {
+            "code": "K",
+            "name": "8080 사각 엔드 캡",
+            "spec": "블랙 PA66 나일론 4.0 mm 플랜지 압입식 캡, Slot 8",
+            "size": "80 x 80 x 4",
+            "qty": "6",
+            "note": "기둥 상단 2개 + 풋 끝단 4개; 모든 T-너트 삽입 후 맨 마지막에 장착"
+          },
+          {
+            "code": "P",
+            "name": "미끄럼 방지 베이스 패드",
+            "spec": "3M 점착 배면 처리된 70A EPDM/NBR 고무 스트립",
+            "size": "825 x 76 x 3",
+            "qty": "2",
+            "note": "양쪽 C 풋 하면 부착; 바닥재 보호 및 접지 마찰력 증대"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "D · 상단 브레이스 (×2)",
+            "coords": "단변 492.1 / 장변 652.1 mm",
+            "detail": "대칭 45도 절단; 내측 변 마킹 348.0 mm; A 상에 997.8 mm 유효 스팬 확보"
+          },
+          {
+            "component": "E · 베이스 브레이스 (×4)",
+            "coords": "단변 372.5 / 장변 532.5 mm",
+            "detail": "대칭 45도 절단; 내측 변 마킹 263.4 mm; 외측 끝단은 C 끝단과 플러시 정렬"
+          },
+          {
+            "component": "상단 링 #1-#5",
+            "coords": "X = 192, 576, 960, 1344, 1728 mm",
+            "detail": "보 A 전면 상단 슬롯 (Z = 2120 mm); 960.0 mm 중심 기준 384 mm 등간격 피치"
+          },
+          {
+            "component": "기둥 링 (×4)",
+            "coords": "Z = 바닥 기준 520, 1695 mm",
+            "detail": "기둥 B 전면 내측 슬롯 (C 상면 기준 440 / 1615 mm 상부); E 끝단 상부 63.5 mm 여유"
+          },
+          {
+            "component": "A · T-너트 사전 삽입 (17개)",
+            "coords": "하면 6+6 / 전면 상단 5",
+            "detail": "하면 슬롯: L-Fx2, L-Gx1, R-Gx1, R-Fx2; 전면 상단 슬롯: 아이볼트용 너트 5개"
+          },
+          {
+            "component": "B · T-너트 사전 삽입 (40개)",
+            "coords": "기둥당 20개 (6+6+3+5)",
+            "detail": "전면 내측 슬롯은 아래에서 위로 반드시 Fx2 -> Gx1 -> 하단 링 -> 상단 링 순서"
+          },
+          {
+            "component": "C · T-너트 사전 삽입 (24개)",
+            "coords": "풋당 12개 (상단 슬롯당 6개)",
+            "detail": "상단 슬롯 앞→뒤 순서: 전면 Gx1, 전면 Fx2, 후면 Fx2, 후면 Gx1"
+          },
+          {
+            "component": "D & E · T-너트 사전 삽입 (24개)",
+            "coords": "브레이스당 4개 (단변면 슬롯당 2개)",
+            "detail": "예각 거셋 G용으로 각 45도 끝단에 T-너트 1개; 볼트 위치는 꼭짓점으로부터 >= 55 mm"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "자투리 시험 절단 및 볼트 깊이 검증",
+            "details": "2번 원소재(#2)의 ~938 mm 여분 자투리에서 90도 블록 1개와 45도 샘플 1개를 절단합니다. D와 E를 일괄 절단하기 전에 F에는 M8 × 20, G에는 M8 × 16을 시험 체결하여 흔들림 없음, 슬롯 바닥 긁힘 없음, 6 mm 육각 렌치 간섭 없음을 확인하십시오."
+          },
+          {
+            "step": 2,
+            "title": "105개 슬라이드 T-너트 전체 사전 삽입",
+            "details": "20~22 mm 규격의 고강도 T-너트 105개를 모두 지정된 슬롯에 밀어 넣고 마스킹 테이프로 고정합니다. 양쪽 B 기둥의 전면 내측 슬롯 배열이 아래에서 위로 Fx2 -> Gx1 -> 하단 링 -> 상단 링인지 다시 확인하십시오."
+          },
+          {
+            "step": 3,
+            "title": "상부 포털 및 상단 브레이스 D 평면 조립",
+            "details": "양쪽 B 기둥을 전면이 위로 향하도록 4개의 수평 블록 위에 내측 폭 1920 mm(외측 2080 mm) 간격으로 받치고, 보 A를 플러시로 맞춰 2 × F를 가조립합니다. 대각선 오차를 1.5 mm 이내로 직각 교정하고 내측 변 348.0 mm를 마킹한 뒤, 4 × G로 2 × D를 안착시키고 상부 볼트 32본을 교차로 규정 토크(18~22 N·m) 체결 후 마킹선을 표시합니다."
+          },
+          {
+            "step": 4,
+            "title": "베이스 풋 C 배치 및 2인 안전 인양 안착",
+            "details": "양쪽 C 풋 하면에 3 mm EPDM 패드를 부착하고, 중앙(416.55 ± 40 mm)에 80 mm 기둥 안착 기준선을 그은 뒤 C를 중심 간격 2000.0 mm로 평행 정렬합니다. 2명이 함께 ~39 kg 상부 포털을 들어 C 위에 올리고 임시 전도 방지 버팀대를 세운 뒤 4 × F를 가체결합니다."
+          },
+          {
+            "step": 5,
+            "title": "베이스 브레이스 E(×4) 장착 및 하부 본체결",
+            "details": "기둥 전·후면과 C 상면에 263.4 mm 기준선을 표시합니다. 8 × G로 4 × E 브레이스를 모두 안착시킵니다(하단 장변 끝단이 C 끝단과 플러시 일치). 수직도 1.5 mm/m 이내 및 풋 흔들림 없음을 확인한 후 하부 볼트 64본을 교차로 본체결하고 마킹선을 표시한 다음 임시 버팀대를 제거합니다."
+          },
+          {
+            "step": 6,
+            "title": "9개 아이볼트 수직 정렬 및 6개 엔드 캡 압입",
+            "details": "상단 링 #3을 X = 960.0 mm 중앙에 맞추고 #1/#2/#4/#5를 384 mm 피치로 배치하며, 기둥 링을 Z = 520 및 1695 mm에 설정합니다. OD24 × 2.0 mm 대경 와셔와 0.5 mm·1.0 mm 정렬 심을 조합해 모든 링이 규정 토크에서 수직으로 잠기도록(나사 체결 >= 10 mm) 맞춘 뒤, 마지막으로 6개 엔드 캡을 두드려 끼웁니다."
+          }
+        ]
+      },
+      {
+        "id": "five-piece-aluminum-suite",
+        "title": "알루미늄 가구 5종 세트",
+        "summary": "분리형 무릎 벤치와 낮은 프레임 뒤에 벽걸이형 X 프레임, 조명 진열장과 가죽 팔걸이 의자를 배치했습니다. 블랙 알루미늄 가구 5종의 부품 목록은 총 47개 항목입니다. 이미지는 참고용입니다. 제작 전 전문가에게 벽 고정 방식, 안정성 및 하중 검토를 의뢰하세요. 정격 하중은 제시되지 않았습니다.",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/five-piece-aluminum-suite",
+        "markdown_path": "/open-plans/five-piece-aluminum-suite.md",
+        "hero_image": "/static/open-plans/five-piece-aluminum-suite/01-main-hall.webp",
+        "dimensions": "F01 1240 × 560 × 540 mm / F12 1100 × 840 × 920 mm / F07 1440 × 1760 × 85 mm / F06 900 × 420 × 2100 mm / F08 830 × 820 × 1020 mm",
+        "bom_count": 47,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "PDF 엔지니어링 매뉴얼 다운로드",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Excel BOM (.xlsx) 다운로드",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "CSV 재단 목록 (.csv) 다운로드",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "F01-A",
+            "name": "하부 레일",
+            "spec": "EU 4040 heavy black, wall ≥2.2 mm, Slot 8",
+            "size": "1160.0 mm",
+            "qty": "2",
+            "note": "F01 Continuous from front 40 mm cube to rear (40+1160 = 1200 mm)"
+          },
+          {
+            "code": "F01-B",
+            "name": "패드 지지 레일",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "640.0 mm",
+            "qty": "4",
+            "note": "F01 Two outer and two inner rails, 140 mm apart, under the 200 mm pads."
+          },
+          {
+            "code": "F01-C",
+            "name": "다리",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "392.0 mm",
+            "qty": "4",
+            "note": "F01 40 + 392 + 40 = 472 mm. Add 68 mm upholstery for an overall height of 540 mm."
+          },
+          {
+            "code": "F01-D",
+            "name": "전면 기둥",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "140.0 mm",
+            "qty": "2",
+            "note": "F01 Between front bottom & top 3-way cubes (40+140+40 = 220 mm)"
+          },
+          {
+            "code": "F01-E",
+            "name": "측면 레일",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "440.0 mm",
+            "qty": "4",
+            "note": "F01 2 upper saddle side rails + 2 mid-height side tie rails"
+          },
+          {
+            "code": "F01-F",
+            "name": "가로대",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "480.0 mm",
+            "qty": "7",
+            "note": "F01 4 floor + 1 front-top + 2 top saddle (40+480+40 = 560.0 mm wide)"
+          },
+          {
+            "code": "F01-K",
+            "name": "경사 지지대",
+            "spec": "EU 4040 black, 45° mitered lower end",
+            "size": "240.0 mm",
+            "qty": "2",
+            "note": "F01 45° risers from mid cross-frame up to angled knee bolsters"
+          },
+          {
+            "code": "CONN-3WAY",
+            "name": "모서리 큐브",
+            "spec": "Die-cast black aluminum 40×40×40 mm + cover cap",
+            "size": "40×40×40 mm",
+            "qty": "8",
+            "note": "F01 4 front corners + 4 top saddle corners (M8 end-tap core bores)"
+          },
+          {
+            "code": "CONN-XPLT",
+            "name": "십자형 플레이트",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Outer mid-height 4-way junctions (F01-B × F01-C × F01-E)"
+          },
+          {
+            "code": "CONN-TPLT",
+            "name": "T형 플레이트",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×80×6 mm",
+            "qty": "4",
+            "note": "F01 2× rear-mid T-joints + 2× lower-mid leg-to-base T-joints"
+          },
+          {
+            "code": "CONN-LPLT",
+            "name": "L형 플레이트",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Rear-bottom corners locking rear F01-C onto continuous F01-A"
+          },
+          {
+            "code": "CONN-GUS90",
+            "name": "보강 브래킷",
+            "spec": "Die-cast black aluminum w/ Slot-8 tabs",
+            "size": "40×40×38 mm",
+            "qty": "28",
+            "note": "F01 20 for crossbars/frame + 8 for the 2 inner shin rails F01-B"
+          },
+          {
+            "code": "CONN-GUS45",
+            "name": "앵글 브래킷",
+            "spec": "Extruded black 4040 45° bracket",
+            "size": "45° · 4040",
+            "qty": "4",
+            "note": "F01 Base of both F01-K knee-bolster struts (2 per strut)"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "T 너트",
+            "spec": "20 mm carbon steel slide-in T-nut, EU Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "104 (115)",
+            "note": "F01 10 X-plt + 20 T-plt + 10 L-plt + 56 gussets + 8 45° = 104 exact Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-16",
+            "name": "육각 홈 볼트",
+            "spec": "ISO 4762 Grade 10.9 black oxide + DIN 125 washers",
+            "size": "M8 × 16",
+            "qty": "104 (115)",
+            "note": "F01 Confirm bolt engagement with the actual plate and slot stack before ordering. Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-CSK",
+            "name": "접시머리 볼트",
+            "spec": "ISO 10642 black countersunk M8×25",
+            "size": "M8 × 25 CSK",
+            "qty": "24",
+            "note": "F01 3 bolts per 3-way cube (tap profile center bores M8×25 deep)"
+          },
+          {
+            "code": "F01-P1",
+            "name": "안장 쿠션",
+            "spec": "18 mm ply + 50 mm 50D foam + black leather + red piping",
+            "size": "560×540×68 mm",
+            "qty": "1",
+            "note": "F01 Bolts to top saddle rails via 6× M6×25 + M6 pronged T-nuts"
+          },
+          {
+            "code": "F01-P2",
+            "name": "정강이 패드",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather + red piping",
+            "size": "640×200×68 mm",
+            "qty": "2",
+            "note": "F01 Dual-rail support (160 mm center gap). 8× M6×25 + pronged nuts"
+          },
+          {
+            "code": "F01-P3",
+            "name": "무릎 패드",
+            "spec": "18 mm ply + 45 mm 45D foam + black leather + red piping",
+            "size": "240×180×63 mm",
+            "qty": "2",
+            "note": "F01 Bolts to F01-K top ends via 40×80 L-plates + M6 pronged nuts"
+          },
+          {
+            "code": "F12-A",
+            "name": "하부 레일",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1100 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-B",
+            "name": "가로대",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "760 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-C",
+            "name": "기둥",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "880 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-D",
+            "name": "패드 지지 레일",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1020 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PLT",
+            "name": "L형 플레이트",
+            "spec": "Black steel/alu, bolts centered on T-slot",
+            "size": "120×120×6 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-GUS",
+            "name": "보강 브래킷",
+            "spec": "Die-cast black aluminum, Slot 8",
+            "size": "40×40×38 mm",
+            "qty": "16",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PAD",
+            "name": "벤치 패드",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather",
+            "size": "920×320×68 mm",
+            "qty": "1",
+            "note": "F12"
+          },
+          {
+            "code": "F12-CUFF",
+            "name": "가죽 커프",
+            "spec": "2× Ø110 mm + 2× Ø65 mm + OD24 washers",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F12"
+          },
+          {
+            "code": "F12-HW",
+            "name": "철물 세트",
+            "spec": "62 exact (order 70) M8 T-nuts, 52 exact (order 60) M8×16, 6× M6×25+pronged nuts, 6× caps, 6× feet",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F12 Confirm the hardware count against the final joint layout before purchase."
+          },
+          {
+            "code": "F07-A",
+            "name": "대각선 빔",
+            "spec": "EU 4080 heavy black, Slot 8",
+            "size": "2150.0 mm",
+            "qty": "1",
+            "note": "F07"
+          },
+          {
+            "code": "F07-B",
+            "name": "분할 암",
+            "spec": "EU 4080 heavy black, Slot 8 (tucked under hub plates)",
+            "size": "1020.0 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HUB",
+            "name": "중앙 연결판",
+            "spec": "6 mm black steel (front + back pair)",
+            "size": "220×220×6 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-PLT",
+            "name": "벽면 고정판",
+            "spec": "8 mm black steel, 4× Ø11 mm holes",
+            "size": "180×180×8 mm",
+            "qty": "4",
+            "note": "F07"
+          },
+          {
+            "code": "F07-CUFF",
+            "name": "가죽 커프",
+            "spec": "4× leather cuffs w/ buckles & D-rings",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HW",
+            "name": "철물 세트",
+            "spec": "16× M10×80 anchors, 8× M8×65 Gr 10.9 + nyloc nuts, 16× M8×20, 16× M8 T-nuts, 4× 4080 caps",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F07 Reference only. Have the wall, fixings and hub reviewed for the intended loads."
+          },
+          {
+            "code": "F06-A",
+            "name": "기둥",
+            "spec": "EU 3030 black, Slot 8",
+            "size": "2040.0 mm",
+            "qty": "4",
+            "note": "F06"
+          },
+          {
+            "code": "F06-B",
+            "name": "가로대",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "840.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-C",
+            "name": "측면 레일",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "360.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-CONN",
+            "name": "연결 부품 세트",
+            "spec": "8× 3030 3-way cubes + 24× M6×20 CSK + 32× 3030 cast 90° gussets + 72× M6 T-nuts & M6×12",
+            "size": "3030 Slot-8",
+            "qty": "1 kit",
+            "note": "F06 Confirm anti-tip fittings separately. The manual also specifies two upper wall brackets."
+          },
+          {
+            "code": "F06-WOOD",
+            "name": "선반 및 서랍",
+            "spec": "5× 18 mm shelves (838×358), 1× 18 mm divider, 2× drawers (385×340×180) + 350 mm slides, 6 mm back",
+            "size": "Walnut",
+            "qty": "1 set",
+            "note": "F06"
+          },
+          {
+            "code": "F06-LED",
+            "name": "조명 및 행거봉",
+            "spec": "5× 820 mm black diffuser channels + 24V COB + 60W PSU + Ø16 rod + 8× hooks",
+            "size": "24V 2700K",
+            "qty": "1 kit",
+            "note": "F06"
+          },
+          {
+            "code": "F08-A",
+            "name": "전면 기둥",
+            "spec": "EU 4040 heavy black, Slot 8 (540+40 cube = 580 arm H)",
+            "size": "540.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-B",
+            "name": "후면 기둥",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "940.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-C",
+            "name": "측면 레일",
+            "spec": "EU 4040 heavy black, Slot 8 (40+660+40 = 740 frame D)",
+            "size": "660.0 mm",
+            "qty": "4",
+            "note": "F08"
+          },
+          {
+            "code": "F08-D",
+            "name": "가로대",
+            "spec": "EU 4040 heavy black (40+680+40 = 760 frame W. 830 w/ pads)",
+            "size": "680.0 mm",
+            "qty": "5",
+            "note": "F08"
+          },
+          {
+            "code": "F08-X",
+            "name": "대각 버팀대",
+            "spec": "2× 760 mm + 4× 340 mm (37.1°/52.9° miters) + 2× 4 mm X-plates",
+            "size": "EU 4040",
+            "qty": "1 set",
+            "note": "F08 Confirm diagonal lengths and end treatment on a full-size template before cutting."
+          },
+          {
+            "code": "F08-CONN",
+            "name": "연결 부품 세트",
+            "spec": "4× 3-way cubes + 12× M8×25 CSK, 24× 90° gussets, 8× adjustable angle brackets, 80× M8 T-nuts, 72× M8×16",
+            "size": "4040 Slot-8",
+            "qty": "1 kit",
+            "note": "F08"
+          },
+          {
+            "code": "F08-CUSH",
+            "name": "덮개 및 스트랩",
+            "spec": "Seat, backrest, 2× arm pads (black leather + 45D foam) + 4× D-ring plates + harness",
+            "size": "Complete set",
+            "qty": "1 set",
+            "note": "F08"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "F01",
+            "coords": "1240 × 560 × 540 mm",
+            "detail": "분리형 무릎 벤치"
+          },
+          {
+            "component": "F12",
+            "coords": "1100 × 840 × 920 mm",
+            "detail": "가로대 2개가 달린 낮은 프레임"
+          },
+          {
+            "component": "F07",
+            "coords": "1440 × 1760 × 85 mm",
+            "detail": "벽걸이형 X 프레임"
+          },
+          {
+            "component": "F06",
+            "coords": "900 × 420 × 2100 mm",
+            "detail": "조명 진열장"
+          },
+          {
+            "component": "F08",
+            "coords": "830 × 820 × 1020 mm",
+            "detail": "가죽 팔걸이 의자"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "F01 · 모서리 큐브",
+            "details": "모서리 큐브 8개에 연결할 끝단 M8 나사산을 확인합니다."
+          },
+          {
+            "step": 2,
+            "title": "F01 · 측면 프레임",
+            "details": "측면 프레임을 닫기 전에 T 너트 104개를 끼웁니다."
+          },
+          {
+            "step": 3,
+            "title": "F01 · 가로대",
+            "details": "가로대 7개와 안쪽 레일 2개를 장착하고 대각선 길이를 비교합니다."
+          },
+          {
+            "step": 4,
+            "title": "F01 · 쿠션",
+            "details": "경사 지지대 2개와 패드 5개를 설치하고 중앙 간격 160 mm를 확인합니다."
+          }
+        ]
+      }
+    ],
+    "open_plans_intro": "Frame & Tether가 CC BY-NC-SA 4.0 라이선스로 무료 공개하는 오픈 엔지니어링 도면, 4040 알루미늄 재단 목록, 홀 좌표 및 인쇄용 조립 매뉴얼."
   },
   "es": {
     "products": {
       "sectioned-upholstered-bench": {
+        "subtitle": "Banco de bondage en aluminio extruido a medida y banco modular de sujeción BDSM",
+        "ref_size": "1680 × 480 × 500 mm (referencia ilustrativa de estudio; medidas definitivas fijadas en el plano aprobado)",
+        "custom_range": "Longitud (A) 1350–2000 mm · Anchura del cojín 420–580 mm · Altura del cojín principal (B) 440–560 mm",
+        "profile_spec": "Aluminio extruido reforzado EU 4040 / 4080 6063-T5/T6 (espesor ≥ 2.2 mm), anodizado negro mate o lacado al polvo",
+        "workflow": "Aprobación de plano 2D/3D de distribución multicojín → validación de muestras de tapicería, correas y herrajes → mecanizado de estructura y tapizado multicojín en Foshan → control de ajuste y acabado → envío neutro desmontado o en caja de madera",
         "lead": "Desde arriba se reconoce la disposición de un banco de bondage. Las correas negras cruzan cada pieza acolchada, desde el centro ancho hasta los dos apoyos estrechos de los lados.",
         "overview": "¿Prefieres que las hebillas reflejen la luz o se confundan con las correas? Pide que las correas y los herrajes figuren por separado en el presupuesto.",
         "story": "Considere el banco desde dos perspectivas. Desde la entrada, una fila de almohadillas cortas le da al banco un ritmo que puede seguir las divisiones de los paneles de pared o los armarios. Desde un primer plano, se ve el espacio entre las almohadillas y el borde estrecho que las rodea. Cambiar el número de secciones modifica la impresión general. Una almohadilla central más larga proporciona un lugar para que la vista se repose. Varias divisiones más pequeñas hacen que el borde sea más visible. El banco arqueado ofrece una alternativa más discreta si la habitación ya tiene un patrón dominante.",
@@ -2659,6 +5994,11 @@ export default {
         ]
       },
       "arched-upholstered-bench": {
+        "subtitle": "Banco de spanking discreto en aluminio a medida y banco de bondage de dormitorio",
+        "ref_size": "1320 × 440 × 520 mm (referencia ilustrativa de estudio; medidas definitivas fijadas en el plano aprobado)",
+        "custom_range": "Longitud (A) 1100–1600 mm · Anchura 380–520 mm · Altura del arco (B) 440–580 mm",
+        "profile_spec": "Aluminio extruido reforzado EU 4040 6063-T5/T6 (espesor ≥ 2.0 mm), anodizado satinado natural o lacado al polvo",
+        "workflow": "Aprobación de plano de curvatura 2D/3D → validación de muestras de acabado y tapicería acanalada curva → corte CNC de perfiles y tapizado en Foshan → control dimensional → envío neutro de exportación",
         "lead": "La curva de un banco de spanking adopta las proporciones de un banco de pie de cama. La costura roja recoge el color de la cuerda de bondage que se ve en el dormitorio.",
         "overview": "Para un dormitorio discreto, pide costuras negras. En una sala de juegos, el vivo puede repetir el rojo de las cuerdas o las muñequeras.",
         "story": "Una cama ya proporciona a una habitación un elemento horizontal dominante. Una segunda línea recta en su base puede hacer que las dos piezas parezcan un solo bloque. Aquí, el tapizado se aleja de la parte superior del banco y termina justo por encima de una base delgada y brillante. La pequeña sombra entre ellas permite que cada material tenga su propio contorno. Una fina línea de tubería sigue la curva en ambos extremos. Es un pequeño lugar para introducir el color de una cabecera o de una cortina, sin repetirlo en todo el banco.",
@@ -2690,6 +6030,11 @@ export default {
         ]
       },
       "burgundy-upholstered-chair": {
+        "subtitle": "Sillón trono D/s discreto y butaca BDSM con cajón oculto para esposas",
+        "ref_size": "720 × 680 × 860 mm · Anchura libre de asiento (A) 540 mm · Altura de asiento (B) 450 mm (referencia ilustrativa)",
+        "custom_range": "Anchura libre de asiento (A) 480–620 mm · Fondo 620–760 mm · Altura de asiento (B) 410–490 mm · Altura útil de cajón a medida",
+        "profile_spec": "Aluminio extruido de precisión EU 4040 6063-T5/T6 (espesor ≥ 2.0 mm), anodizado plata cepillado o acabado oscuro a medida",
+        "workflow": "Aprobación de plano 2D/3D de holgura de asiento y cajón → validación de muestras de revestimiento y estructura → ensamblaje de aluminio, ajuste de guías y tapizado en Foshan → control de recorrido y costuras → envío neutro en caja de madera",
         "lead": "Un trono burdeos para un ritual de dominación y sumisión consensuado. Al cerrar el cajón, las dos muñequeras acolchadas desaparecen bajo el asiento.",
         "overview": "Indica las medidas de las muñequeras o del collar con la hebilla incluida. Podemos prever el forro y la holgura del cajón sin fotos de tu colección.",
         "story": "La silla comenzó con un problema familiar. Un pequeño objeto que normalmente se encuentra cerca de una silla, a menudo termina sobre una mesa cercana. Un cajón debajo del asiento lo mantiene dentro del área de la silla. Desde el frente, una delgada barra de aluminio sigue el borde inferior del cojín. Al abrir el cajón, se revela un forro de color muy similar al del cojín. Mantener esta tira de metal estrecha permite más espacio para el tapizado, pero también limita la altura de lo que se puede almacenar. Es importante revisar este equilibrio al principio.",
@@ -2721,6 +6066,11 @@ export default {
         ]
       },
       "inset-cushion-stool": {
+        "subtitle": "Taburete de queening discreto en aluminio a medida y banqueta de tocador con cojín extraíble",
+        "ref_size": "460 × 460 × 470 mm · Inserto central Ø 240 mm (referencia ilustrativa de estudio)",
+        "custom_range": "Anchura de tapa cuadrada (A) 400–540 mm · Altura ajustada (B) 410–510 mm · Abertura Ø 190–280 mm",
+        "profile_spec": "Aluminio extruido EU 3030 / 4040 6063-T5/T6 (espesor ≥ 2.0 mm), anodizado plata satinado o lacado al polvo a medida",
+        "workflow": "Aprobación de plano 2D/3D de tapa y abertura → validación de muestras de costura de borde plegado y espuma → ensamblaje de estructura y tapizado de inserto de precisión en Foshan → control de tolerancia de encaje → envío neutro en caja de cartón",
         "lead": "Con el cojín en su sitio, parece un taburete de tocador. Al retirar la pieza redonda aparece la abertura de borde acolchado característica de un taburete de queening.",
         "overview": "Una tapicería a juego disimula la pieza extraíble. La lengüeta puede contrastar con el asiento y retomar el color de tu collar favorito.",
         "story": "El contraste entre un círculo y un cuadrado es más evidente cuando se ve el taburete desde arriba. Desde el otro extremo de la habitación, es el grosor de la tapicería y la cantidad de aluminio visible lo que se percibe. Esto convierte al taburete en una pieza útil para diseñar en dos vistas. Un inserto que combine permite que el contorno cuadrado domine. Un color diferente atrae la atención hacia el centro. El mismo rodillo puede seguir tanto la forma cuadrada como la circular, incorporando un detalle de una silla de vestidor en una pieza mucho más pequeña.",
@@ -2750,6 +6100,11 @@ export default {
         ]
       },
       "canopy-bed": {
+        "subtitle": "Cama con dosel de bondage en aluminio a medida y cama BDSM de cuatro postes",
+        "ref_size": "2160 × 1720 × 2120 mm · Dimensionada para colchón de referencia de 1600 × 2000 mm (render ilustrativo)",
+        "custom_range": "Anchura exterior (A) 1520–2160 mm · Longitud 2020–2320 mm · Altura del dosel (B) 1950–2350 mm (largueros desmontables para acceso en ascensor)",
+        "profile_spec": "Aluminio extruido reforzado EU 4080 / 8080 6063-T5/T6 (espesor ≥ 2.5–3.0 mm), anodizado negro mate (no implica certificación de carga en suspensión)",
+        "workflow": "Aprobación de plano 3D de colchón y holguras de estancia → revisión de acabado anodizado y herrajes → mecanizado CNC de largueros y premontaje de prueba en Foshan → control de uniones y etiquetado → envío neutro desmontado en caja de madera",
         "lead": "Desde la puerta apenas se ven las anillas negras. Desde la almohada, le dan al dosel el carácter de una cama de bondage.",
         "overview": "Pide un dibujo que muestre qué anillas se ven desde la puerta. La imagen no acredita una capacidad de carga ni autoriza la suspensión de personas.",
         "story": "Un dosel crea una sensación de altura en la habitación, incluso cuando la parte superior está completamente abierta. Una barandilla que sigue la altura de una ventana puede hacer que la cama se sienta integrada con la arquitectura. Una línea inferior puede darle a la zona de descanso su propia escala en una habitación alta. El diseño presentado mantiene la cama cerca de las barandillas inferiores y deja los lados abiertos. Antes de decidir la altura total, compare la vista desde la puerta con la vista desde la almohada. La misma barra puede verse muy diferente desde esas dos posiciones.",
@@ -2778,6 +6133,11 @@ export default {
         ]
       },
       "freestanding-frame": {
+        "subtitle": "Estructura autoportante de bondage en aluminio y pórtico modular para sling BDSM",
+        "ref_size": "2080 × 900 × 2140 mm (referencia ilustrativa de estudio; requiere evaluación independiente de ubicación y cargas)",
+        "custom_range": "Anchura de base (A) 1650–2300 mm · Profundidad de pies 800–1100 mm · Altura de estructura (B) 1950–2350 mm",
+        "profile_spec": "Aluminio extruido reforzado de doble ranura EU 8080 6063-T5/T6 (espesor ≥ 3.0 mm) con pies con cartelas de refuerzo (requiere evaluación cualificada de carga antes de su uso)",
+        "workflow": "Plano de estancia y revisión técnica profesional → validación de especificaciones de acabado, sling y herrajes → mecanizado de perfiles pesados y premontaje completo de prueba en Foshan → control dimensional y de fijaciones → caja neutra de exportación desmontada",
         "lead": "Un asiento oscuro de tipo sling cuelga entre dos lazadas con hebillas. El marco abierto lo convierte en el punto focal de una sala privada de BDSM.",
         "overview": "El asiento, las lazadas y el marco requieren especificaciones individuales. Un profesional cualificado debe evaluar por escrito el uso previsto y los límites de carga.",
         "story": "Un marco abierto puede parecer pequeño en comparación con una pared vacía, y mucho más grande cuando se coloca junto a una puerta o un sofá. El elemento que más fácilmente se pasa por alto en una vista frontal es la base. Sus extremos proyectados influyen en la forma en que las personas se mueven alrededor de la pieza. Comenzamos con un plano de la habitación real y una vista que enfoca el marco. Observar estos dos elementos juntos ayuda a distinguir el espacio que ocupa el mueble del espacio que debe permanecer despejado a su alrededor. La posición del asiento también afecta la vista de la habitación.",
@@ -2807,6 +6167,11 @@ export default {
         ]
       },
       "suspended-daybed": {
+        "subtitle": "Diván suspendido BDSM en aluminio a medida y estructura arquitectónica de bondage",
+        "ref_size": "2140 × 1060 × 2180 mm (referencia ilustrativa de interior; no homologado para suspensión de personas)",
+        "custom_range": "Longitud de estructura (A) 1850–2300 mm · Anchura 900–1300 mm · Altura en cumbrera (B) 1950–2350 mm",
+        "profile_spec": "Aluminio extruido reforzado EU 6060 / 8080 6063-T5/T6 (espesor ≥ 2.5–3.0 mm), anodizado oscuro o lacado arquitectónico al polvo",
+        "workflow": "Aprobación de plano de holguras interiores y condiciones de emplazamiento → validación de tapicería de interior/UV y cadenas → mecanizado de hastiales a inglete, premontaje de prueba y tapizado de doble cojín en Foshan → control previo al envío → caja neutra desmontada",
         "lead": "Un panel rojo cuelga de finas cadenas sobre el cojín inferior. El contraste entre el metal tenso y la tapicería suave evoca la suspensión en una suite BDSM.",
         "overview": "Las cadenas pueden destacar o fundirse con el marco. La imagen no demuestra que la pieza sea apta para suspender a una persona.",
         "story": "La forma inclinada define un centro claro para el día, incluso cuando se aleja de una pared. Los laterales abiertos permiten ver a través de la habitación. Debajo del techo, el elemento superior tapizado proyecta una sombra sobre el inferior, por lo que cambiar el color de cualquiera de las dos superficies modifica la apariencia del conjunto. Utilizar un tejido más suave en un nivel puede hacer que el otro resalte. Analizamos la habitación desde la entrada principal y desde los asientos cercanos para determinar qué tan prominente debe ser el borde superior.",
@@ -2837,6 +6202,11 @@ export default {
         ]
       },
       "red-top-low-table": {
+        "subtitle": "Mesa de centro de bondage discreta en aluminio extruido a medida",
+        "ref_size": "1200 × 640 × 380 mm (referencia ilustrativa de estudio; las anillas son detalles de diseño sin clasificación de carga)",
+        "custom_range": "Longitud de tablero (A) 900–1500 mm · Fondo 500–800 mm · Altura (B) 330–450 mm",
+        "profile_spec": "Chasis en aluminio EU 4040 reforzado 6063-T5/T6 anodizado negro mate con soportes de anilla empotrados bajo el larguero",
+        "workflow": "Aprobación de plano 2D/3D de alcance desde sofá y zona de paso → validación de muestras de superficie de tablero, canto y acabado de estructura → fabricación de estructura y fijación de tablero en Foshan → control de nivelación y acabado → envío neutro desmontado o montado en caja de madera",
         "lead": "Sobre el tablero rojo hay una taza de café. Bajo el borde, los lazos negros que cuelgan de anillas metálicas son un guiño al bondage en el salón.",
         "overview": "Pregunta cómo se verían los herrajes desde el sofá. Las anillas y los lazos son referencias de diseño sin capacidad de carga especificada.",
         "story": "Una mesa baja se ve con frecuencia desde arriba. Esto convierte su superficie en un área de color mucho mayor que una estantería estrecha o un reposabrazos. En este diseño, el color rojo ocupa la mayor parte de la vista desde el sofá, mientras que la base abierta permite que la alfombra se vea desde todo el salón. Un borde oscuro delgado ayuda a que los dos colores se unan. Para evaluar el efecto en casa, coloque un trozo de papel o tela del color y tamaño aproximados junto al sofá en el suelo.",
@@ -2866,6 +6236,11 @@ export default {
         ]
       },
       "full-length-storage-mirror": {
+        "subtitle": "Espejo con almacenaje BDSM oculto y armario discreto para arneses y sujeciones",
+        "ref_size": "620 × 460 × 1780 mm (referencia ilustrativa de estudio; disposición final de barras traseras fijada en plano)",
+        "custom_range": "Anchura 500–780 mm · Profundidad de pie (A) 400–540 mm · Altura total (B) 1650–1920 mm · Separación de barras traseras a medida",
+        "profile_spec": "Perímetro y base antivuelco en aluminio EU 4040 6063-T5/T6 anodizado oscuro con vidrio de espejo con lámina de seguridad",
+        "workflow": "Aprobación de plano de línea de visión y alcance de barras traseras → confirmación de acabado de marco y respaldo de vidrio de seguridad → ensamblaje de marco, ajuste de barras y prueba de estabilidad en Foshan → control de superficie del espejo y protección de embalaje → envío neutro en caja de madera",
         "lead": "Por delante, un espejo de cuerpo entero. Por detrás, espacio para un arnés de bondage y sus muñequeras, fuera de la vista desde la entrada si el espejo mira hacia la puerta.",
         "overview": "Indica el largo del arnés colgado y cuánto espacio ocupan las muñequeras. Con esas medidas podemos distribuir las barras.",
         "story": "Un espejo puede ocultar una barra de rieles para alguien que está de pie directamente frente a él, mientras que la misma barra permanece visible desde la puerta. La posición de la pieza es tan importante como el diseño de la parte posterior. Imagina llegar a la habitación, pasar frente al espejo y girar hacia un armario. Cada posición ofrece una vista diferente del almacenamiento. Una ligera desviación del muro puede hacer que las barras sean más fáciles de alcanzar. Al inclinar ligeramente el espejo, se puede cambiar lo que un visitante ve en el reflejo.",
@@ -2897,6 +6272,11 @@ export default {
         ]
       },
       "tabletop-brass-bell": {
+        "subtitle": "Campana ritual D/s de latón a medida y timbre de servicio BDSM con soporte de aluminio",
+        "ref_size": "220 × 120 × 260 mm (referencia ilustrativa de estudio; pieza independiente o integrada en pedidos de estancia)",
+        "custom_range": "Anchura de soporte (A) 180–280 mm · Fondo 100–150 mm · Altura total (B) 220–320 mm · Correa de tiro a medida",
+        "profile_spec": "Soporte compacto en aluminio extruido EU 2020 / 3030 6063-T5 anodizado oscuro con campana de latón mecanizada o fundida",
+        "workflow": "Confirmación de proporciones y acabado → revisión de muestras de superficie de latón y correa de tiro → mecanizado del soporte, acabado del latón e inspección acústica → envío neutro en paquete acolchado con espuma o en caja consolidada",
         "lead": "En un ritual de servicio D/s, un toque de campana puede marcar el inicio acordado por ambas partes. El latón hace juego con la anilla del collar que está al lado.",
         "overview": "El tirador puede retomar el color de un collar o un antifaz. Cuéntanos qué detalle tiene un significado especial para ti.",
         "story": "El soporte deja un espacio abierto a ambos lados de la campana. Vista contra una pared pálida, las estructuras oscuras resaltan el brillo de la campana. Sobre un mueble oscuro, la campana en sí se convierte en el elemento más destacado. Combinar un acabado con el tirador de una cajón o el marco de una mesa puede unificar la pieza con la habitación, sin repetir todos los colores.",
@@ -3083,7 +6463,7 @@ export default {
         "¿Pueden las partes adyacentes ser revisadas conjuntamente en relación con una referencia firmada?"
       ],
       "powder_coated_aluminum": [
-        "Aluminio recubierto con pintura en polvo.",
+        "Aluminio con pintura en polvo",
         "Un recubrimiento puede proporcionar un color más uniforme. Especificar el brillo y la textura de la superficie por separado, especialmente en las uniones y los recovecos.",
         "¿La muestra muestra la textura final en un borde y una superficie plana?"
       ],
@@ -3312,6 +6692,46 @@ export default {
         "summary": "Usar un ensayo para invitados y una lista práctica del fabricante de muebles para planificar un banco personalizado discreto que funciona cuando alguien llega temprano o se queda más tiempo.",
         "path": "/blog/discreet-custom-bench-guest-room",
         "cover": "/static/journal/discreet-custom-bench-guest-room.webp"
+      },
+      {
+        "slug": "aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "title": "Aluminio extruido vs. acero soldado vs. madera maciza para mobiliario BDSM a medida",
+        "group": "materials",
+        "summary": "Compare perfiles de aluminio extruido, acero estructural soldado y madera dura maciza en peso, resistencia a la corrosión, modularidad, envío desmontado y reparabilidad antes de encargar mobiliario BDSM a medida.",
+        "path": "/blog/aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "cover": "/static/journal/aluminum-vs-steel-vs-wood-bdsm-furniture.webp"
+      },
+      {
+        "slug": "discreet-hidden-bdsm-furniture-apartments",
+        "title": "Mobiliario BDSM a medida discreto y oculto a plena vista para apartamentos",
+        "group": "personal",
+        "summary": "Cómo planificar bancos BDSM, sillas, taburetes queening, espejos y camas con dosel discretos y de doble uso que superen la prueba de línea de visión desde la puerta en apartamentos modernos y viviendas compartidas.",
+        "path": "/blog/discreet-hidden-bdsm-furniture-apartments",
+        "cover": "/static/journal/discreet-hidden-bdsm-furniture-apartments.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-shipping-cbm-access-guide",
+        "title": "Guía de envío, embalaje en caja de madera, CBM y acceso de entrega para mobiliario BDSM a medida",
+        "group": "professional",
+        "summary": "Aprenda a calcular el volumen de envío (CBM), comparar el flete aéreo y marítimo, verificar el gálibo de puertas y ascensores y preparar una entrega internacional discreta de mobiliario de aluminio a medida.",
+        "path": "/blog/custom-bdsm-furniture-shipping-cbm-access-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-shipping-cbm-access-guide.webp"
+      },
+      {
+        "slug": "commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "title": "Guía de especificaciones de mobiliario BDSM para salas comerciales, estudios y hoteles boutique",
+        "group": "professional",
+        "summary": "Guía técnica de especificaciones de compra para diseñadores de interiores, hoteles boutique, estudios fotográficos y locales comerciales que encargan mobiliario BDSM de aluminio a medida duradero y fácil de limpiar.",
+        "path": "/blog/commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "cover": "/static/journal/commercial-dungeon-studio-hotel-furniture-spec-guide.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "title": "Desglose de costes del mobiliario BDSM a medida: materiales, ingeniería, embalaje y guía para comparar presupuestos",
+        "group": "professional",
+        "summary": "Comprenda qué determina realmente el precio del mobiliario BDSM a medida en aluminio extruido: desde perfiles 4040 frente a 8080, anodizado, tapicería y muestreo hasta embalaje de exportación ISPM-15, volumen de flete en CBM y comparación homogénea de presupuestos.",
+        "path": "/blog/custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-cost-breakdown-quote-guide.webp"
       }
     ],
     "groups": {
@@ -3361,7 +6781,7 @@ export default {
         "title": "Envíos internacionales",
         "details": [
           "Los envíos internacionales incluyen documentación aduanera precisa conforme a los requisitos aplicables de importación y exportación.",
-          "Declaramos la mercancía real. Tú gestionas el despacho de aduanas y pagas los aranceles e impuestos."
+          "Declaramos la mercancía real. La oferta escrita indica quién asume el despacho, los aranceles y los impuestos."
         ]
       },
       "support": {
@@ -3416,9 +6836,13 @@ export default {
         "El tránsito y la autorización local siguen al envío. Informe cualquier problema de inmediato, incluyendo la referencia del pedido."
       ]
     },
-    "shipping": "Solo organizamos el transporte. Tú te encargas del despacho de aduanas, el pago de aranceles e impuestos, el traslado al interior y la instalación.",
+    "shipping": "En el envío estándar te encargas del despacho de importación, los aranceles y los impuestos. En rutas disponibles ofrecemos DDP y asumimos estos trámites y pagos. Descarga, traslado al interior e instalación se contratan aparte salvo acuerdo escrito.",
     "shipping_intro": "Por favor, envíenos su ciudad, país, código postal y la cantidad. Verificamos la disponibilidad del transportista, las dimensiones del paquete, el costo de envío y el punto de entrega antes de finalizar el pedido.",
     "shipping_steps": [
+      [
+        "¿Pueden entregar con aranceles e impuestos incluidos?",
+        "La oferta DDP escrita detalla el punto de entrega, quién actúa como importador y los gastos incluidos. No vuelvas a sumar aranceles ni impuestos de importación."
+      ],
       [
         "Elabora la lista de equipaje.",
         "Incluya esquinas protectoras, relleno y cajas de protección. Solicite el número de cada paquete, las dimensiones exteriores, el peso bruto y la cantidad. Utilice estimaciones para la planificación y cifras confirmadas de empaque para la reserva."
@@ -3498,11 +6922,1032 @@ export default {
     },
     "blank": "PDF en blanco",
     "schedule": "Descargar hoja de cálculo",
-    "fit_advice": "Un médico del equipo asesora a nuestros diseñadores durante el diseño."
+    "fit_advice": "Un médico del equipo asesora a nuestros diseñadores durante el diseño.",
+    "open_plans": [
+      {
+        "id": "foldable-4040-stealth-bench",
+        "title": "Banco ocultable plegable 4040",
+        "summary": "Plano abierto #01: especificación constructiva, BOM de 26 ítems en aluminio 4040, coordenadas milimétricas de taladrado y manual de montaje imprimible en PDF para un banco ocultable plegable (1200 x 560 x 480 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/foldable-4040-stealth-bench",
+        "markdown_path": "/open-plans/foldable-4040-stealth-bench.md",
+        "hero_image": "/static/open-plans/foldable-4040-stealth-bench/01-incline.webp",
+        "dimensions": "1200 x 560 x 480 mm (folded 175 mm)",
+        "backrest_angles": "0 / 15 / 30 / 45 deg",
+        "anchor_points": "8 x DIN 580 M8",
+        "bom_count": 26,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Descargar manual técnico en PDF",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Descargar BOM en Excel (.xlsx)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Descargar lista de corte CSV (.csv)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A1",
+            "name": "Largueros longitudinales principales",
+            "spec": "Aluminio 4040 reforzado 6063-T5/T6 anodizado negro, pared >= 2.2 mm",
+            "size": "1200",
+            "qty": "2",
+            "note": "Precargar 18 tuercas en T M8 por larguero antes de colocar los tapones"
+          },
+          {
+            "code": "A2",
+            "name": "Travesaños transversales del bastidor principal",
+            "spec": "Aluminio 4040 reforzado anodizado negro",
+            "size": "260",
+            "qty": "3",
+            "note": "Montar en X = 60, 430, 1140 mm"
+          },
+          {
+            "code": "A3",
+            "name": "Portacremallera central empotrado",
+            "spec": "Aluminio 2020 anodizado negro",
+            "size": "670",
+            "qty": "1",
+            "note": "Enrasado con la cara inferior de A1 entre X = 430 y 1140 mm"
+          },
+          {
+            "code": "B1",
+            "name": "Barras base anchas antivuelco",
+            "spec": "Aluminio 4040 reforzado anodizado negro",
+            "size": "560",
+            "qty": "2",
+            "note": "Base de suelo delantera y trasera para estabilidad lateral"
+          },
+          {
+            "code": "B2",
+            "name": "Columnas verticales de pata",
+            "spec": "Aluminio 4040 reforzado anodizado negro",
+            "size": "300",
+            "qty": "4",
+            "note": "Distancia entre centros 300 mm; el extremo superior apoya bajo A1"
+          },
+          {
+            "code": "B3",
+            "name": "Barras de unión superiores de pórtico",
+            "spec": "Aluminio 4040 reforzado anodizado negro",
+            "size": "260",
+            "qty": "2",
+            "note": "Montar 40 mm por debajo del extremo superior de las columnas B2"
+          },
+          {
+            "code": "C1-BAR",
+            "name": "Barra delantera para rodillo de tobillos",
+            "spec": "Tubo de acero inoxidable o acero negro Ø 25 x 2.0 mm",
+            "size": "420",
+            "qty": "1",
+            "note": "Rodillo delantero desmontable montado a H = 180 mm"
+          },
+          {
+            "code": "C1-FOAM",
+            "name": "Almohadillas de NBR para rodillo de tobillos",
+            "spec": "Espuma NBR negra de célula cerrada, DI 24 x DE 80 mm",
+            "size": "160",
+            "qty": "2",
+            "note": "Deslizar sobre los extremos exteriores de C1-BAR"
+          },
+          {
+            "code": "C2-RACK",
+            "name": "Cremallera empotrada de acero de 3 muescas",
+            "spec": "Acero pintado al polvo de 6 mm, 3 valles y 4 crestas",
+            "size": "340 x 36 x 6",
+            "qty": "1",
+            "note": "Las crestas quedan al menos 20 mm por debajo de la cara superior de A1"
+          },
+          {
+            "code": "C2-ARM",
+            "name": "Brazo tirante de doble pletina para respaldo",
+            "spec": "Dos pletinas planas de acero de 20 x 4 mm con pasador inoxidable Ø 12 mm",
+            "size": "260",
+            "qty": "1",
+            "note": "Altura plegada de 16 mm con pasador de bloqueo con anilla"
+          },
+          {
+            "code": "C2-BRKT",
+            "name": "Soporte de horquilla pivotante del respaldo",
+            "spec": "Soporte en U de acero pintado al polvo de 4 mm",
+            "size": "90 x 50 x 32",
+            "qty": "1",
+            "note": "Se atornilla a P1 en u = 360 mm, v = +/-18 mm"
+          },
+          {
+            "code": "D1",
+            "name": "Tirantes diagonales plegables de bloqueo de patas",
+            "spec": "Pletina de acero pintado al polvo de 5 mm, entre centros 240.0 mm",
+            "size": "270 x 25 x 5",
+            "qty": "4",
+            "note": "Pivote inferior en B2; pomo estrella superior en A1"
+          },
+          {
+            "code": "T1",
+            "name": "Bandeja portaobjetos oculta bajo el asiento",
+            "spec": "Cubeta de acero pintado al polvo o aluminio de 1.5 mm",
+            "size": "310 x 250 x 35",
+            "qty": "1",
+            "note": "Cuelga en el hueco trasero bajo el asiento magnético P2"
+          },
+          {
+            "code": "P1",
+            "name": "Cojín de respaldo abatible",
+            "spec": "Contrachapado de abedul de 18 mm, espuma 45D de 50 mm, cuero negro",
+            "size": "720 x 340 x 68",
+            "qty": "1",
+            "note": "Instalar tuercas de púas M6 antes de tapizar"
+          },
+          {
+            "code": "P2",
+            "name": "Cojín de asiento magnético desmontable",
+            "spec": "Contrachapado de abedul de 18 mm, espuma 45D de 50 mm, cuero negro",
+            "size": "400 x 340 x 68",
+            "qty": "1",
+            "note": "Se monta de X = 20 a 420 mm con cuatro imanes"
+          },
+          {
+            "code": "HW-CORN40",
+            "name": "Escuadras de esquina reforzadas 4040",
+            "spec": "Aluminio fundido anodizado negro con tornillos M8",
+            "size": "40 x 40",
+            "qty": "24",
+            "note": "12 para el bastidor principal y 12 para los pórticos de patas"
+          },
+          {
+            "code": "HW-CORN20",
+            "name": "Escuadras de esquina 2020 para A3",
+            "spec": "Escuadras 2020 anodizadas negras con tornillos",
+            "size": "20 x 20",
+            "qty": "4",
+            "note": "Fija el soporte A3 a los travesaños A2"
+          },
+          {
+            "code": "HW-HINGE",
+            "name": "Bisagras plegables reforzadas 4040",
+            "spec": "Bisagras planas 4040 de aleación de zinc o acero negro",
+            "size": "40 x 40",
+            "qty": "4",
+            "note": "Caras interiores en X = 120 y X = 1080 mm"
+          },
+          {
+            "code": "HW-BACKH",
+            "name": "Bisagras inoxidables de 3 pulgadas para respaldo",
+            "spec": "Acero inoxidable 304, pala de 3.0 mm, negro mate",
+            "size": "75 x 50 x 3",
+            "qty": "2",
+            "note": "Une el borde trasero de P1 a A2 en X = 440 mm"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "Tuercas en T alargadas M8",
+            "spec": "Tuercas deslizantes de acero al carbono de 20 mm para ranura 8",
+            "size": "M8 x 20",
+            "qty": "52",
+            "note": "36 precargadas en los largueros A1 más 16 para las patas"
+          },
+          {
+            "code": "HW-KNOB",
+            "name": "Pomos estrella de bloqueo M8",
+            "spec": "Pomo de nailon negro con espárrago inoxidable M8 x 25",
+            "size": "M8 x 25",
+            "qty": "4",
+            "note": "Aflojar dos vueltas para plegar las patas sin herramientas"
+          },
+          {
+            "code": "HW-BOLT",
+            "name": "Kit de tornillos Allen clase 8.8",
+            "spec": "Tornillos ISO 4762 M8 y M6 pavonados negros con arandelas",
+            "size": "M8 / M6",
+            "qty": "1",
+            "note": "Incluye cuatro tuercas autoblocantes M8 y casquillos de pivote"
+          },
+          {
+            "code": "HW-EYE",
+            "name": "Cáncamos forjados de elevación M8",
+            "spec": "Acero inoxidable 304 DIN 580 con arandelas de nailon",
+            "size": "M8",
+            "qty": "8",
+            "note": "Cuatro en los largueros A1 y cuatro en los extremos de pie B1"
+          },
+          {
+            "code": "HW-MAG",
+            "name": "Imanes de neodimio avellanados",
+            "spec": "Imanes N52 Ø 20 x 4 mm con arandelas receptoras",
+            "size": "20 x 4",
+            "qty": "4",
+            "note": "Retiene el cojín de asiento P2 sin cierres visibles"
+          },
+          {
+            "code": "HW-FOOT",
+            "name": "Pies niveladores articulados de goma",
+            "spec": "Vástago roscado M8 con base de goma Ø 40 mm",
+            "size": "M8 x 40",
+            "qty": "4",
+            "note": "Montar bajo los extremos de B1 en L = 40 y 520 mm"
+          },
+          {
+            "code": "HW-TRIM",
+            "name": "Cubreranuras y tapones finales 4040",
+            "spec": "6 m de perfil cubreranura PVC negro de 8 mm y 10 tapones finales",
+            "size": "40 x 40",
+            "qty": "1",
+            "note": "Cubrir todas las ranuras en contacto con la piel y los extremos abiertos"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 60, 430, 1140 mm",
+            "detail": "Ranura interior: travesaños A2 y escuadras de esquina"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 150, 350 mm",
+            "detail": "Ranura interior: pestañas de la bandeja portaobjetos oculta T1"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 120, 1080 mm",
+            "detail": "Ranura inferior: bisagras 4040 para plegado interior de patas"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 269.5, 930.5 mm",
+            "detail": "Ranura exterior: bloqueos con pomo estrella D1 para tirantes de 240.0 mm"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 300, 860 mm",
+            "detail": "Ranura exterior: cáncamos superiores DIN 580 M8"
+          },
+          {
+            "component": "A3 + C2",
+            "coords": "X = 640, 740, 840 mm",
+            "detail": "Valles de muesca para 45, 30 y 15 grados; empotrados 20 mm"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 130, 430 mm",
+            "detail": "Ranura superior: columnas de pata B2 con separación entre centros de 300 mm"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 35, 525 / 40, 520 mm",
+            "detail": "Ranura superior: cáncamos bajos M8; ranura inferior: pies niveladores de goma"
+          },
+          {
+            "component": "B2 (x4)",
+            "coords": "H = 150 / 260 mm",
+            "detail": "Ranura exterior: pivote inferior D1; ranura interior: barra de unión B3"
+          },
+          {
+            "component": "Tablero P1",
+            "coords": "u = 360, v = +/-18 mm",
+            "detail": "Cuatro tuercas de púas M6 para el soporte de horquilla C2"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Precargar 18 tuercas en T M8 en cada larguero A1",
+            "details": "Antes de montar travesaños o tapones, desliza las 18 tuercas en T alargadas de 20 mm M8 en cada larguero A1 (8 interior, 4 exterior, 4 inferior, 2 superior) y sujeta sus posiciones aproximadas con cinta de pintor."
+          },
+          {
+            "step": 2,
+            "title": "Montar el bastidor perimetral principal y la cremallera empotrada A3",
+            "details": "Atornilla los largueros A1 a los tres travesaños A2 en X = 60, 430 y 1140 mm y comprueba las diagonales con margen de 1.5 mm. Ajusta el soporte 2020 A3 enrasado con la parte inferior de A1 y monta la cremallera de acero de 6 mm."
+          },
+          {
+            "step": 3,
+            "title": "Construir ambos pórticos de patas de 560 mm",
+            "details": "Monta dos columnas B2 de 300 mm sobre cada barra base B1 de 560 mm a 300 mm entre centros, añade las barras de unión B3 a 40 mm por debajo de la parte superior e instala los pies niveladores y los cáncamos bajos."
+          },
+          {
+            "step": 4,
+            "title": "Colocar bisagras plegables y tirantes de bloqueo D1 a 45 grados",
+            "details": "Fija cuatro bisagras plegables 4040 en X = 120 y X = 1080 mm, coloca almohadillas de silicona de 1 mm sobre los extremos de B2, asienta las columnas enrasadas bajo A1 y bloquea los cuatro tirantes D1 de 240.0 mm con los pomos estrella."
+          },
+          {
+            "step": 5,
+            "title": "Instalar tuercas del respaldo, bisagras y tirante de doble pletina",
+            "details": "Clava a presión las tuercas de púas M6 en el tablero de contrachapado P1 antes de tapizar. Monta las dos bisagras de 3 pulgadas en A2 en X = 440 mm, atornilla la horquilla C2 y el brazo de doble pletina, coloca la bandeja T1 y fija el asiento magnético P2."
+          },
+          {
+            "step": 6,
+            "title": "Terminar rodillo de tobillos, cáncamos de anclaje y remates de seguridad",
+            "details": "Coloca el rodillo de espuma desmontable C1 a H = 180 mm, aprieta los ocho cáncamos M8 al menos 10 mm de rosca con arandelas de nailon, presiona los cubreranuras de PVC de 8 mm en las ranuras expuestas y encaja los 10 tapones finales."
+          }
+        ]
+      },
+      {
+        "id": "8080-9-ring-portal-gantry",
+        "title": "Pórtico 8080 de 9 anillas",
+        "summary": "Plano Abierto #02: especificación constructiva, lista de materiales de 16 partidas en aluminio EU 8080, plano de corte en barras de 2 x 6000 mm, coordenadas milimétricas de ingletes y ranuras, y manual de montaje en PDF imprimible para un pórtico de 9 anillas (2080 x 833.1 x 2140 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/8080-9-ring-portal-gantry",
+        "markdown_path": "/open-plans/8080-9-ring-portal-gantry.md",
+        "hero_image": "/static/open-plans/8080-9-ring-portal-gantry/01-living-room.webp",
+        "dimensions": "2080 x 833.1 x 2140 mm (2144 mm w/ 4 mm caps)",
+        "clear_opening": "1920 x 2060 mm",
+        "anchor_points": "9 x DIN 580 M8 (Slot 10 may use M10)",
+        "bom_count": 16,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Descargar manual técnico en PDF",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Descargar BOM en Excel (.xlsx)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Descargar lista de corte CSV (.csv)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A",
+            "name": "Viga superior",
+            "spec": "EU 8080 pesado 6063-T5/T6 anodizado negro, pared >= 3.0 mm, Ranura 8",
+            "size": "1920.0",
+            "qty": "1",
+            "note": "Cortes rectos a 90 grados (+/-0.5 mm); precargar 17 tuercas en T"
+          },
+          {
+            "code": "B",
+            "name": "Pilares verticales",
+            "spec": "EU 8080 pesado 6063-T5/T6 anodizado negro, Ranura 8",
+            "size": "2060.0",
+            "qty": "2",
+            "note": "Cortes rectos a 90 grados (+/-0.5 mm); precargar 20 tuercas en T por pilar"
+          },
+          {
+            "code": "C",
+            "name": "Pies de base",
+            "spec": "EU 8080 pesado 6063-T5/T6 anodizado negro, Ranura 8",
+            "size": "833.1",
+            "qty": "2",
+            "note": "Cortes rectos a 90 grados; enrasados con puntas de E; 12 tuercas en T por pie"
+          },
+          {
+            "code": "D",
+            "name": "Riostras diagonales superiores",
+            "spec": "EU 8080 pesado 6063-T5/T6 anodizado negro, Ranura 8",
+            "size": "652.1 L / 492.1 S",
+            "qty": "2",
+            "note": "45 grados simétricos (+/-0.2 grados); cateto 348.0 mm; 4 tuercas en T c/u"
+          },
+          {
+            "code": "E",
+            "name": "Riostras diagonales inferiores",
+            "spec": "EU 8080 pesado 6063-T5/T6 anodizado negro, Ranura 8",
+            "size": "532.5 L / 372.5 S",
+            "qty": "4",
+            "note": "45 grados simétricos (+/-0.2 grados); cateto 263.4 mm; 4 tuercas en T c/u"
+          },
+          {
+            "code": "F",
+            "name": "Escuadras de doble ranura a 90 grados",
+            "spec": "Escuadra de aluminio fundido negro de 8 taladros, paso 40 mm, pestañas Ranura 8",
+            "size": "80 x 80 x 78",
+            "qty": "6",
+            "note": "2 sup. + 4 base; 8 tornillos c/u (48 en total); ala de 9 a 11 mm"
+          },
+          {
+            "code": "G",
+            "name": "Escuadras agudas a 45 grados",
+            "spec": "Escuadra 8080 a 45 grados de 4 taladros (o 24 x 4040 a 45 grados de 2 taladros en montaje doble)",
+            "size": "85 x 85 x 78",
+            "qty": "12",
+            "note": "12 ángulos agudos; 4 tornillos por ángulo (48 total); tornillo >= 55 mm desde punta"
+          },
+          {
+            "code": "H1",
+            "name": "Tornillos para escuadras a 90 grados",
+            "spec": "Tornillo cilíndrico negro con hexágono interior ISO 4762 clase 10.9/8.8",
+            "size": "M8 x 20",
+            "qty": "48",
+            "note": "Para alas fundidas F de 9 a 11 mm; saliente <= 11.0 mm"
+          },
+          {
+            "code": "H2",
+            "name": "Tornillos para escuadras a 45 grados",
+            "spec": "Tornillo cilíndrico negro con hexágono interior ISO 4762 clase 10.9/8.8",
+            "size": "M8 x 16",
+            "qty": "48",
+            "note": "Para alas extruidas G de 6 a 8 mm; evita tope en fondo de ranura"
+          },
+          {
+            "code": "H3",
+            "name": "Juegos de arandelas para escuadras",
+            "spec": "Acero al carbono negro: arandela plana DIN 125 + arandela elástica DIN 127",
+            "size": "M8 (OD16 x 1.6)",
+            "qty": "96",
+            "note": "Una arandela plana más una arandela elástica por cada tornillo de escuadra"
+          },
+          {
+            "code": "N1",
+            "name": "Tuercas en T deslizantes reforzadas",
+            "spec": "Tuerca en T deslizante alargada de acero al carbono, 20 a 22 mm, Ranura 8",
+            "size": "M8 · Ranura 8",
+            "qty": "105",
+            "note": "96 de escuadra + 9 de cáncamo = 105 exactas (pedir 115 con repuestos)"
+          },
+          {
+            "code": "J1",
+            "name": "Cáncamos forjados",
+            "spec": "Cáncamo cerrado forjado DIN 580 en acero inoxidable 304 (Ranura 10 admite M10)",
+            "size": "M8 x 16-18",
+            "qty": "9",
+            "note": "5 superiores + 4 en pilares; roscado >= 10 mm; sin anillas de alambre doblado"
+          },
+          {
+            "code": "J2",
+            "name": "Arandelas de ala ancha sobredimensionadas",
+            "spec": "Arandela gruesa de ala ancha DIN 9021 en acero inoxidable 304",
+            "size": "M8 (OD24 x 2.0)",
+            "qty": "9",
+            "note": "Puentea los labios de la ranura de 8.2 mm para repartir la carga y proteger el acabado"
+          },
+          {
+            "code": "J3",
+            "name": "Juego de galgas de orientación",
+            "spec": "Galgas de precisión en acero inoxidable 304 (18 x 0.5 mm + 18 x 1.0 mm)",
+            "size": "M8 (OD18)",
+            "qty": "1 set",
+            "note": "Orienta los 9 cáncamos estrictamente verticales al par máximo"
+          },
+          {
+            "code": "K",
+            "name": "Tapones cuadrados 8080",
+            "spec": "Tapón a presión en nailon PA66 negro con valona de 4.0 mm, Ranura 8",
+            "size": "80 x 80 x 4",
+            "qty": "6",
+            "note": "2 coronaciones de pilar + 4 extremos de pie; montar al final tras todas las tuercas en T"
+          },
+          {
+            "code": "P",
+            "name": "Bandas de base antideslizantes",
+            "spec": "Banda de goma EPDM/NBR 70A con dorso adhesivo 3M",
+            "size": "825 x 76 x 3",
+            "qty": "2",
+            "note": "Cara inferior de ambos pies C; protege el pavimento y aumenta el agarre"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "D · Riostra superior (x2)",
+            "coords": "Corto 492.1 / Largo 652.1 mm",
+            "detail": "Cortes simétricos a 45 grados; cota de cateto interior 348.0 mm; deja 997.8 mm de luz libre en A"
+          },
+          {
+            "component": "E · Riostra de base (x4)",
+            "coords": "Corto 372.5 / Largo 532.5 mm",
+            "detail": "Cortes simétricos a 45 grados; cota de cateto interior 263.4 mm; puntas exteriores enrasadas con extremos de C"
+          },
+          {
+            "component": "Anillas superiores #1-#5",
+            "coords": "X = 192, 576, 960, 1344, 1728 mm",
+            "detail": "Ranura frontal superior de viga A (Z = 2120 mm); paso uniforme de 384 mm centrado en 960.0 mm"
+          },
+          {
+            "component": "Anillas de pilar (x4)",
+            "coords": "Z = 520, 1695 mm desde el suelo",
+            "detail": "Ranura frontal interior de pilares B (440 / 1615 mm sobre cara sup. de C); 63.5 mm libres sobre punta de E"
+          },
+          {
+            "component": "A · Precarga de tuercas en T (17)",
+            "coords": "Inferior 6+6 / Frontal superior 5",
+            "detail": "Ranuras inferiores: L-Fx2, L-Gx1, R-Gx1, R-Fx2; ranura frontal superior: 5 tuercas de cáncamo"
+          },
+          {
+            "component": "B · Precarga de tuercas en T (40)",
+            "coords": "20 por pilar (6+6+3+5)",
+            "detail": "La ranura frontal interior de abajo hacia arriba DEBE ser Fx2 -> Gx1 -> Anilla baja -> Anilla alta"
+          },
+          {
+            "component": "C · Precarga de tuercas en T (24)",
+            "coords": "12 por pie (6 por ranura superior)",
+            "detail": "Ranuras superiores de delante hacia atrás: Frontal Gx1, Frontal Fx2, Trasera Fx2, Trasera Gx1"
+          },
+          {
+            "component": "D y E · Precarga de tuercas en T (24)",
+            "coords": "4 por riostra (2 por ranura de cara corta)",
+            "detail": "Una tuerca en T en cada extremo a 45 grados para escuadra aguda G; tornillo >= 55 mm del vértice"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Corte de prueba en retal y verificación de profundidad de tornillo",
+            "details": "Corte un bloque a 90 grados y una muestra a 45 grados del sobrante de ~938 mm de la Barra #2. Realice un apriete de prueba de F con M8 x 20 y de G con M8 x 16 para confirmar ausencia de juego, ausencia de marcas en el fondo de la ranura y acceso libre para llave Allen de 6 mm antes de cortar en serie D y E."
+          },
+          {
+            "step": 2,
+            "title": "Precargar las 105 tuercas en T deslizantes",
+            "details": "Deslice las 105 tuercas en T reforzadas de 20 a 22 mm en sus ranuras asignadas y fíjelas con cinta de carrocero. Verifique dos veces que la ranura frontal interior de ambos pilares B siga el orden Fx2 -> Gx1 -> Anilla baja -> Anilla alta de abajo hacia arriba."
+          },
+          {
+            "step": 3,
+            "title": "Ensamblar en plano el pórtico superior y las riostras D",
+            "details": "Apoye ambos pilares B cara arriba sobre cuatro calzos nivelados con 1920 mm de luz interior (2080 mm exterior), inserte la viga A enrasada y coloque 2 x F. Escuadre diagonales dentro de 1.5 mm, marque catetos interiores de 348.0 mm, asiente 2 x D con 4 x G, apriete alternadamente los 32 tornillos superiores al par (18 a 22 N·m) y trace marcas testigo."
+          },
+          {
+            "step": 4,
+            "title": "Posicionar los pies de base C e izado controlado entre dos personas",
+            "details": "Aplique las bandas de EPDM de 3 mm bajo ambos pies C, trace marcas de apoyo de pilar de 80 mm en el punto medio (416.55 +/- 40 mm) y alinee C en paralelo a 2000.0 mm entre ejes. Entre dos personas, alce el pórtico superior de ~39 kg sobre C, añada puntales provisionales antivuelco y aproxime 4 x F."
+          },
+          {
+            "step": 5,
+            "title": "Instalar las 4 riostras de base E y dar el par final en la base",
+            "details": "Marque 263.4 mm hacia arriba en caras frontal y trasera de los pilares y sobre las caras superiores de C. Asiente las 4 riostras E (puntas de arista larga inferior enrasadas con extremos de C) con 8 x G. Verifique aplomado dentro de 1.5 mm/m y cero balanceo de pies, apriete al par los 64 tornillos de base alternadamente, marque testigo y retire los puntales."
+          },
+          {
+            "step": 6,
+            "title": "Orientar 9 cáncamos y colocar 6 tapones a presión",
+            "details": "Centre la Anilla Superior #3 en X = 960.0 mm, espacie #1/#2/#4/#5 a paso de 384 mm y fije las anillas de pilar en Z = 520 y 1695 mm. Use arandelas anchas OD24 x 2.0 mm más galgas de orientación de 0.5 y 1.0 mm para que cada anilla quede vertical al par completo (roscado >= 10 mm). Coloque a golpes los 6 tapones al final."
+          }
+        ]
+      },
+      {
+        "id": "five-piece-aluminum-suite",
+        "title": "Conjunto de cinco muebles de aluminio",
+        "summary": "El banco de rodillas y el bastidor bajo se sitúan frente al marco mural en X, la vitrina y el sillón de cuero. Los cinco muebles de aluminio negro comparten una lista de 47 partidas. Imágenes ilustrativas. Encargue la revisión de los anclajes, la estabilidad y las cargas antes de fabricar. No se indica una carga admisible.",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/five-piece-aluminum-suite",
+        "markdown_path": "/open-plans/five-piece-aluminum-suite.md",
+        "hero_image": "/static/open-plans/five-piece-aluminum-suite/01-main-hall.webp",
+        "dimensions": "F01 1240 × 560 × 540 mm / F12 1100 × 840 × 920 mm / F07 1440 × 1760 × 85 mm / F06 900 × 420 × 2100 mm / F08 830 × 820 × 1020 mm",
+        "bom_count": 47,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Descargar manual técnico en PDF",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Descargar BOM en Excel (.xlsx)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Descargar lista de corte CSV (.csv)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "F01-A",
+            "name": "Largueros de base",
+            "spec": "EU 4040 heavy black, wall ≥2.2 mm, Slot 8",
+            "size": "1160.0 mm",
+            "qty": "2",
+            "note": "F01 Continuous from front 40 mm cube to rear (40+1160 = 1200 mm)"
+          },
+          {
+            "code": "F01-B",
+            "name": "Guías de apoyo",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "640.0 mm",
+            "qty": "4",
+            "note": "F01 Two outer and two inner rails, 140 mm apart, under the 200 mm pads."
+          },
+          {
+            "code": "F01-C",
+            "name": "Patas",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "392.0 mm",
+            "qty": "4",
+            "note": "F01 40 + 392 + 40 = 472 mm. Add 68 mm upholstery for an overall height of 540 mm."
+          },
+          {
+            "code": "F01-D",
+            "name": "Postes delanteros",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "140.0 mm",
+            "qty": "2",
+            "note": "F01 Between front bottom & top 3-way cubes (40+140+40 = 220 mm)"
+          },
+          {
+            "code": "F01-E",
+            "name": "Largueros laterales",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "440.0 mm",
+            "qty": "4",
+            "note": "F01 2 upper saddle side rails + 2 mid-height side tie rails"
+          },
+          {
+            "code": "F01-F",
+            "name": "Travesaños",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "480.0 mm",
+            "qty": "7",
+            "note": "F01 4 floor + 1 front-top + 2 top saddle (40+480+40 = 560.0 mm wide)"
+          },
+          {
+            "code": "F01-K",
+            "name": "Soportes inclinados",
+            "spec": "EU 4040 black, 45° mitered lower end",
+            "size": "240.0 mm",
+            "qty": "2",
+            "note": "F01 45° risers from mid cross-frame up to angled knee bolsters"
+          },
+          {
+            "code": "CONN-3WAY",
+            "name": "Cubos de esquina",
+            "spec": "Die-cast black aluminum 40×40×40 mm + cover cap",
+            "size": "40×40×40 mm",
+            "qty": "8",
+            "note": "F01 4 front corners + 4 top saddle corners (M8 end-tap core bores)"
+          },
+          {
+            "code": "CONN-XPLT",
+            "name": "Placas en cruz",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Outer mid-height 4-way junctions (F01-B × F01-C × F01-E)"
+          },
+          {
+            "code": "CONN-TPLT",
+            "name": "Placas en T",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×80×6 mm",
+            "qty": "4",
+            "note": "F01 2× rear-mid T-joints + 2× lower-mid leg-to-base T-joints"
+          },
+          {
+            "code": "CONN-LPLT",
+            "name": "Placas en L",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Rear-bottom corners locking rear F01-C onto continuous F01-A"
+          },
+          {
+            "code": "CONN-GUS90",
+            "name": "Cartelas",
+            "spec": "Die-cast black aluminum w/ Slot-8 tabs",
+            "size": "40×40×38 mm",
+            "qty": "28",
+            "note": "F01 20 for crossbars/frame + 8 for the 2 inner shin rails F01-B"
+          },
+          {
+            "code": "CONN-GUS45",
+            "name": "Escuadras",
+            "spec": "Extruded black 4040 45° bracket",
+            "size": "45° · 4040",
+            "qty": "4",
+            "note": "F01 Base of both F01-K knee-bolster struts (2 per strut)"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "Tuercas en T",
+            "spec": "20 mm carbon steel slide-in T-nut, EU Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "104 (115)",
+            "note": "F01 10 X-plt + 20 T-plt + 10 L-plt + 56 gussets + 8 45° = 104 exact Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-16",
+            "name": "Tornillos Allen",
+            "spec": "ISO 4762 Grade 10.9 black oxide + DIN 125 washers",
+            "size": "M8 × 16",
+            "qty": "104 (115)",
+            "note": "F01 Confirm bolt engagement with the actual plate and slot stack before ordering. Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-CSK",
+            "name": "Tornillos avellanados",
+            "spec": "ISO 10642 black countersunk M8×25",
+            "size": "M8 × 25 CSK",
+            "qty": "24",
+            "note": "F01 3 bolts per 3-way cube (tap profile center bores M8×25 deep)"
+          },
+          {
+            "code": "F01-P1",
+            "name": "Cojín de asiento",
+            "spec": "18 mm ply + 50 mm 50D foam + black leather + red piping",
+            "size": "560×540×68 mm",
+            "qty": "1",
+            "note": "F01 Bolts to top saddle rails via 6× M6×25 + M6 pronged T-nuts"
+          },
+          {
+            "code": "F01-P2",
+            "name": "Apoyos de espinilla",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather + red piping",
+            "size": "640×200×68 mm",
+            "qty": "2",
+            "note": "F01 Dual-rail support (160 mm center gap). 8× M6×25 + pronged nuts"
+          },
+          {
+            "code": "F01-P3",
+            "name": "Apoyos de rodilla",
+            "spec": "18 mm ply + 45 mm 45D foam + black leather + red piping",
+            "size": "240×180×63 mm",
+            "qty": "2",
+            "note": "F01 Bolts to F01-K top ends via 40×80 L-plates + M6 pronged nuts"
+          },
+          {
+            "code": "F12-A",
+            "name": "Largueros de base",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1100 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-B",
+            "name": "Travesaños",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "760 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-C",
+            "name": "Montantes",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "880 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-D",
+            "name": "Guías de apoyo",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1020 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PLT",
+            "name": "Placas en L",
+            "spec": "Black steel/alu, bolts centered on T-slot",
+            "size": "120×120×6 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-GUS",
+            "name": "Cartelas",
+            "spec": "Die-cast black aluminum, Slot 8",
+            "size": "40×40×38 mm",
+            "qty": "16",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PAD",
+            "name": "Cojín de banco",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather",
+            "size": "920×320×68 mm",
+            "qty": "1",
+            "note": "F12"
+          },
+          {
+            "code": "F12-CUFF",
+            "name": "Esposas de cuero",
+            "spec": "2× Ø110 mm + 2× Ø65 mm + OD24 washers",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F12"
+          },
+          {
+            "code": "F12-HW",
+            "name": "Kit de herrajes",
+            "spec": "62 exact (order 70) M8 T-nuts, 52 exact (order 60) M8×16, 6× M6×25+pronged nuts, 6× caps, 6× feet",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F12 Confirm the hardware count against the final joint layout before purchase."
+          },
+          {
+            "code": "F07-A",
+            "name": "Viga diagonal",
+            "spec": "EU 4080 heavy black, Slot 8",
+            "size": "2150.0 mm",
+            "qty": "1",
+            "note": "F07"
+          },
+          {
+            "code": "F07-B",
+            "name": "Brazos divididos",
+            "spec": "EU 4080 heavy black, Slot 8 (tucked under hub plates)",
+            "size": "1020.0 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HUB",
+            "name": "Placas centrales",
+            "spec": "6 mm black steel (front + back pair)",
+            "size": "220×220×6 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-PLT",
+            "name": "Placas de pared",
+            "spec": "8 mm black steel, 4× Ø11 mm holes",
+            "size": "180×180×8 mm",
+            "qty": "4",
+            "note": "F07"
+          },
+          {
+            "code": "F07-CUFF",
+            "name": "Esposas de cuero",
+            "spec": "4× leather cuffs w/ buckles & D-rings",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HW",
+            "name": "Kit de herrajes",
+            "spec": "16× M10×80 anchors, 8× M8×65 Gr 10.9 + nyloc nuts, 16× M8×20, 16× M8 T-nuts, 4× 4080 caps",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F07 Reference only. Have the wall, fixings and hub reviewed for the intended loads."
+          },
+          {
+            "code": "F06-A",
+            "name": "Montantes",
+            "spec": "EU 3030 black, Slot 8",
+            "size": "2040.0 mm",
+            "qty": "4",
+            "note": "F06"
+          },
+          {
+            "code": "F06-B",
+            "name": "Travesaños",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "840.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-C",
+            "name": "Largueros laterales",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "360.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-CONN",
+            "name": "Kit de conectores",
+            "spec": "8× 3030 3-way cubes + 24× M6×20 CSK + 32× 3030 cast 90° gussets + 72× M6 T-nuts & M6×12",
+            "size": "3030 Slot-8",
+            "qty": "1 kit",
+            "note": "F06 Confirm anti-tip fittings separately. The manual also specifies two upper wall brackets."
+          },
+          {
+            "code": "F06-WOOD",
+            "name": "Estantes y cajones",
+            "spec": "5× 18 mm shelves (838×358), 1× 18 mm divider, 2× drawers (385×340×180) + 350 mm slides, 6 mm back",
+            "size": "Walnut",
+            "qty": "1 set",
+            "note": "F06"
+          },
+          {
+            "code": "F06-LED",
+            "name": "Iluminación y barra",
+            "spec": "5× 820 mm black diffuser channels + 24V COB + 60W PSU + Ø16 rod + 8× hooks",
+            "size": "24V 2700K",
+            "qty": "1 kit",
+            "note": "F06"
+          },
+          {
+            "code": "F08-A",
+            "name": "Postes delanteros",
+            "spec": "EU 4040 heavy black, Slot 8 (540+40 cube = 580 arm H)",
+            "size": "540.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-B",
+            "name": "Postes traseros",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "940.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-C",
+            "name": "Largueros laterales",
+            "spec": "EU 4040 heavy black, Slot 8 (40+660+40 = 740 frame D)",
+            "size": "660.0 mm",
+            "qty": "4",
+            "note": "F08"
+          },
+          {
+            "code": "F08-D",
+            "name": "Travesaños",
+            "spec": "EU 4040 heavy black (40+680+40 = 760 frame W. 830 w/ pads)",
+            "size": "680.0 mm",
+            "qty": "5",
+            "note": "F08"
+          },
+          {
+            "code": "F08-X",
+            "name": "Riostras diagonales",
+            "spec": "2× 760 mm + 4× 340 mm (37.1°/52.9° miters) + 2× 4 mm X-plates",
+            "size": "EU 4040",
+            "qty": "1 set",
+            "note": "F08 Confirm diagonal lengths and end treatment on a full-size template before cutting."
+          },
+          {
+            "code": "F08-CONN",
+            "name": "Kit de conectores",
+            "spec": "4× 3-way cubes + 12× M8×25 CSK, 24× 90° gussets, 8× adjustable angle brackets, 80× M8 T-nuts, 72× M8×16",
+            "size": "4040 Slot-8",
+            "qty": "1 kit",
+            "note": "F08"
+          },
+          {
+            "code": "F08-CUSH",
+            "name": "Tapicería y correas",
+            "spec": "Seat, backrest, 2× arm pads (black leather + 45D foam) + 4× D-ring plates + harness",
+            "size": "Complete set",
+            "qty": "1 set",
+            "note": "F08"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "F01",
+            "coords": "1240 × 560 × 540 mm",
+            "detail": "Banco de rodillas con apoyos separados"
+          },
+          {
+            "component": "F12",
+            "coords": "1100 × 840 × 920 mm",
+            "detail": "Bastidor bajo de doble travesaño"
+          },
+          {
+            "component": "F07",
+            "coords": "1440 × 1760 × 85 mm",
+            "detail": "Bastidor mural en X"
+          },
+          {
+            "component": "F06",
+            "coords": "900 × 420 × 2100 mm",
+            "detail": "Vitrina iluminada"
+          },
+          {
+            "component": "F08",
+            "coords": "830 × 820 × 1020 mm",
+            "detail": "Sillón de cuero"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "F01 · Cubos de esquina",
+            "details": "Compruebe las roscas M8 de los extremos para los ocho cubos."
+          },
+          {
+            "step": 2,
+            "title": "F01 · Bastidores laterales",
+            "details": "Inserte las 104 tuercas en T antes de cerrar los bastidores laterales."
+          },
+          {
+            "step": 3,
+            "title": "F01 · Travesaños",
+            "details": "Monte los siete travesaños y las dos guías interiores. Compare las diagonales."
+          },
+          {
+            "step": 4,
+            "title": "F01 · Cojines",
+            "details": "Instale los dos soportes inclinados y los cinco cojines. Compruebe el hueco central de 160 mm."
+          }
+        ]
+      }
+    ],
+    "open_plans_intro": "Planos de ingeniería abiertos gratuitos, listas de corte de aluminio 4040, coordenadas de taladrado y manuales de montaje imprimibles de Frame & Tether bajo licencia CC BY-NC-SA 4.0."
   },
   "de": {
     "products": {
       "sectioned-upholstered-bench": {
+        "subtitle": "Maßgefertigte Bondage-Bank aus Strangpressaluminium & modulare BDSM-Fixierbank",
+        "ref_size": "1680 × 480 × 500 mm (Studio-Referenzbeispiel; endgültige Maße gemäß freigegebener Zeichnung)",
+        "custom_range": "Länge (A) 1350–2000 mm · Polsterbreite 420–580 mm · Hauptpolsterhöhe (B) 440–560 mm",
+        "profile_spec": "EU 4040 / 4080 schweres 6063-T5/T6 Strangpressaluminium (Wandstärke ≥ 2.2 mm), mattschwarz eloxiert oder pulverbeschichtet",
+        "workflow": "Freigabe der 2D/3D-Mehrpolster-Layoutzeichnung → Abnahme von Polster-, Riemen- & Beschlagmustern → Rahmenbearbeitung & Mehrpolsterfertigung in Foshan → Passform- & Finish-QC → neutraler Flatpack- oder Kistenversand",
         "lead": "Von oben ist die typische Form einer Bondagebank gut zu erkennen. Schwarze Riemen verlaufen quer über die Polster, vom breiten Mittelteil bis zu den schmalen Außenpolstern.",
         "overview": "Sollen die Schnallen das Licht reflektieren oder mit den Riemen verschmelzen? Lassen Sie Riemen und Beschläge im Angebot getrennt ausweisen.",
         "story": "Betrachten Sie den Raum aus zwei Perspektiven. Vom Türrahmen aus erzeugt eine Reihe von kleinen Polstern eine rhythmische Form für die Bank, die den Abständen von Wandpaneelen oder Schränken folgen kann. Wenn man sich genauer ansieht, sieht man den Abstand zwischen den Polstern und den schmalen Rand um jeden einzelnen. Durch die Veränderung der Anzahl der Abschnitte ändert sich die Gesamtwirkung. Ein längerer zentraler Polster bietet dem Auge einen Ort zum Ausruhen. Mehr kürzere Abschnitte bringen mehr der Umrandung ins Blickfeld. Die gebogene Bank bietet eine ruhigere Alternative, wenn der Raum bereits ein starkes Muster aufweist.",
@@ -3534,6 +7979,11 @@ export default {
         ]
       },
       "arched-upholstered-bench": {
+        "subtitle": "Diskrete maßgefertigte Aluminium-Spanking-Bank & Schlafzimmer-Bondage-Bank",
+        "ref_size": "1320 × 440 × 520 mm (Studio-Referenzbeispiel; endgültige Maße gemäß freigegebener Zeichnung)",
+        "custom_range": "Länge (A) 1100–1600 mm · Breite 380–520 mm · Bogenhöhe (B) 440–580 mm",
+        "profile_spec": "EU 4040 schweres 6063-T5/T6 Strangpressaluminium (Wandstärke ≥ 2.0 mm), klar satiniert eloxiert oder pulverbeschichtet",
+        "workflow": "Freigabe der 2D/3D-Kurvenzeichnung → Abnahme von Finish & gewölbtem Rippenpolster-Muster → CNC-Profilzuschnitt & Polsterung in Foshan → Maß-QC → neutraler Exportversand",
         "lead": "Die Rundung einer Spankingbank trifft auf die Proportionen einer Bettbank. Die rote Naht greift die Farbe des Bondageseils auf, das in der Raumansicht auf dem Bett liegt.",
         "overview": "Für eine dezente Bettbank bieten sich schwarze Nähte an. Im Spielzimmer kann die Kedernaht das Rot Ihrer Seile oder Manschetten aufnehmen.",
         "story": "Ein Bett verleiht einem Raum bereits eine lange, horizontale Linie. Eine zweite, gerade Linie an der Fußseite kann die beiden Teile wie ein einzelnes Element erscheinen lassen. Hier rollen die Polsterungen vom Rand des Bunkers weg und enden knapp oberhalb einer schlanken, hellen Basis. Der kleine Schatten zwischen ihnen lässt jedem Material seine eigene Form erkennen. Eine feine Rohrschiene folgt der Kurve an beiden Enden. Dies ist ein kleiner Ort, um die Farbe eines Kopfteils oder eines Vorhangs einzuführen, ohne sie über die gesamte Bank zu wiederholen.",
@@ -3565,6 +8015,11 @@ export default {
         ]
       },
       "burgundy-upholstered-chair": {
+        "subtitle": "Diskreter D/s-Thronsessel & BDSM-Sessel mit verdeckter Manschettenschublade",
+        "ref_size": "720 × 680 × 860 mm · Lichte Sitzbreite (A) 540 mm · Sitzhöhe (B) 450 mm (Referenzbeispiel)",
+        "custom_range": "Lichte Sitzbreite (A) 480–620 mm · Tiefe 620–760 mm · Sitzhöhe (B) 410–490 mm · Individuelles Schubladenspiel",
+        "profile_spec": "EU 4040 Präzisions-Strangpressaluminium 6063-T5/T6 (Wandstärke ≥ 2.0 mm), silber gebürstet eloxiert oder individuelles dunkles Finish",
+        "workflow": "Freigabe der 2D/3D-Sitz- und Schubladenspielzeichnung → Abnahme von Bezugs- & Rahmenmustern → Aluminium-Fügetechnik, Auszugsmontage & Polsterung in Foshan → Lauf- & Naht-QC → neutraler Kistenversand",
         "lead": "Ein bordeauxroter Thron für ein einvernehmliches D/s-Ritual. Schließt sich die flache Schublade, verschwinden die beiden gepolsterten Manschetten unter dem Sitz.",
         "overview": "Nennen Sie uns die Maße Ihrer Manschetten oder Ihres Halsbands samt Schnalle. Für die Planung von Futter und Spielraum brauchen wir kein Foto Ihrer Sammlung.",
         "story": "Der Stuhl begann mit einem vertrauten Problem: Ein kleines Objekt, das normalerweise in der Nähe eines Stuhls liegen sollte, findet oft einen Platz auf einem benachbarten Tisch. Ein Fach unter dem Sitz hält es innerhalb des Bereichs des Stuhls. Von vorne verläuft eine schlanke Aluminiumleiste entlang des unteren Randes des Sitzes. Wenn das Fach geöffnet wird, zeigt sich eine Polsterung, deren Farbe der Sitz ähnelt. Durch die Beibehaltung dieser Metallstreifen schmal lässt, wird jedoch mehr Platz für die Polsterung geschaffen, aber auch die maximale Höhe, die darin gelagert werden kann, begrenzt. Diese Abwägung sollte frühzeitig überprüft werden.",
@@ -3596,6 +8051,11 @@ export default {
         ]
       },
       "inset-cushion-stool": {
+        "subtitle": "Diskreter maßgefertigter Aluminium-Queening-Hocker & Schminkhocker mit herausnehmbarem Einsatz",
+        "ref_size": "460 × 460 × 470 mm · Mitteleinsatz Ø 240 mm (Studio-Referenzbeispiel)",
+        "custom_range": "Quadratische Sitzflächenbreite (A) 400–540 mm · Angepasste Höhe (B) 410–510 mm · Öffnung Ø 190–280 mm",
+        "profile_spec": "EU 3030 / 4040 6063-T5/T6 Strangpressaluminium (Wandstärke ≥ 2.0 mm), satinsilber eloxiert oder individuell pulverbeschichtet",
+        "workflow": "Freigabe der 2D/3D-Sitzflächen- und Öffnungszeichnung → Abnahme von Falznaht- & Schaumstoffmustern → Rahmenmontage & Präzisions-Einsatzpolsterung in Foshan → Passungstoleranz-QC → neutraler Kartonversand",
         "lead": "Mit dem runden Kissen wirkt der Hocker wie ein Sitz am Schminktisch. Nehmen Sie es heraus, kommt die gepolsterte Öffnung eines Queening-Hockers zum Vorschein.",
         "overview": "Ein einheitlicher Bezug kaschiert den Einsatz. Die Zuglasche kann als Kontrast die Farbe Ihres Lieblingshalsbands aufgreifen.",
         "story": "Der Gegensatz zwischen einem Kreis und einem Quadrat ist am deutlichsten, wenn der Stuhl von oben betrachtet wird. Wenn man ihn von der anderen Seite des Raumes sieht, fällt die Dicke des gepolsterten Oberteils und die Menge des freiliegenden Aluminiums auf. Daher ist dieser Stuhl besonders geeignet, um ihn in zwei verschiedenen Ansichten zu entwerfen. Ein passendes Einsatzelement ermöglicht es, dass die quadratische Form im Vordergrund steht. Eine andere Farbe lenkt die Aufmerksamkeit auf den Mittelpunkt. Das gleiche Profil kann sowohl für die verschiedenen Formen verwendet werden und ein Detail von einem Schmückstuhl in ein deutlich kleineres Möbelstück übertragen.",
@@ -3625,6 +8085,11 @@ export default {
         ]
       },
       "canopy-bed": {
+        "subtitle": "Maßgefertigtes Aluminium-Bondage-Himmelbett & Vierpfosten-BDSM-Bett",
+        "ref_size": "2160 × 1720 × 2120 mm · Ausgelegt auf eine 1600 × 2000 mm Matratzenreferenz (illustrative Darstellung)",
+        "custom_range": "Außenbreite (A) 1520–2160 mm · Länge 2020–2320 mm · Baldachinhöhe (B) 1950–2350 mm (zerlegbare Schienen für Aufzugszugang)",
+        "profile_spec": "EU 4080 / 8080 schweres 6063-T5/T6 Strangpressaluminium (Wandstärke ≥ 2.5–3.0 mm), mattschwarz eloxiert (keine ausgewiesene Traglast für Hängeaufhängung)",
+        "workflow": "Freigabe der 3D-Matratzen- & Raumfreiraumzeichnung → Prüfung von Eloxalfinish & Beschlägen → Langschienen-CNC-Bearbeitung & Probemontage in Foshan → Verbindungs- & Kennzeichnungs-QC → neutraler zerlegter Kistenversand",
         "lead": "Von der Tür aus fallen die schwarzen Ringe kaum auf. Vom Kopfkissen aus verleihen sie dem Himmelbett den Charakter eines Bondagebetts.",
         "overview": "Fragen Sie nach einer Zeichnung mit Blick von der Tür. Die Visualisierung enthält weder eine Traglastangabe noch eine Freigabe zum Aufhängen von Personen.",
         "story": "Ein Kopfteil verändert den wahrgenommenen Raumhöhe, selbst wenn der obere Rahmen vollständig offen ist. Ein Geländer, das dem oberen Fensterrand folgt, kann das Kopfteil mit der Architektur verbinden. Eine untere Linie kann dem Schlafbereich eine eigene Dimension in einem hohen Raum geben. Das gezeigte Design hält die Matratze nahe am unteren Geländer und lässt die Seiten offen. Bevor Sie die Gesamtgröße wählen, vergleichen Sie die Ansicht von der Tür mit der Ansicht vom Kopfende. Das gleiche Geländer kann aus diesen beiden Perspektiven sehr unterschiedlich wirken.",
@@ -3653,6 +8118,11 @@ export default {
         ]
       },
       "freestanding-frame": {
+        "subtitle": "Freistehender Aluminium-Bondage-Rahmen & modulares BDSM-Sling-Gestell",
+        "ref_size": "2080 × 900 × 2140 mm (Studio-Referenzbeispiel; Standort- und Lastprüfung gesondert erforderlich)",
+        "custom_range": "Basisbreite (A) 1650–2300 mm · Fußtiefe 800–1100 mm · Rahmenhöhe (B) 1950–2350 mm",
+        "profile_spec": "EU 8080 schweres 6063-T5/T6 Doppelnut-Strangpressaluminium (Wandstärke ≥ 3.0 mm) mit Knotenblech-Standfüßen (qualifizierte Lastbewertung vor Nutzung erforderlich)",
+        "workflow": "Raumlayout & fachliche technische Prüfung → Abnahme der Finish-, Sling- & Beschlagspezifikation → Schwerprofilbearbeitung & vollständige Probemontage in Foshan → Maß- & Befestigungsmittel-QC → neutrale zerlegte Exportkiste",
         "lead": "Zwischen zwei Schlaufen mit Schnallen hängt ein dunkler Sling. Der offene Rahmen macht ihn zum Blickfang im privaten BDSM-Spielzimmer.",
         "overview": "Sling, Schlaufen und Rahmen brauchen jeweils eigene Spezifikationen. Eine qualifizierte Fachkraft muss die vorgesehene Nutzung und die Lastgrenzen schriftlich beurteilen.",
         "story": "Ein offenes Gestell kann im Vergleich zu einer leeren Wand klein wirken, aber deutlich größer, wenn es an eine Tür oder ein Sofa gestellt wird. Der am stärksten übersehene Aspekt bei einer Frontansicht ist die Basis. Ihre hervorstehenden Enden beeinflussen, wie Menschen um das Objekt herumgehen. Wir beginnen mit einem Grundriss des Raumes und einer Ansicht, die das Gestell zeigt. Wenn man diese beiden Ansichten zusammen betrachtet, hilft dies, den Raum zu trennen, den die Möbel einnehmen, von dem Raum, der um das Gestell herum frei bleiben muss. Auch die Position des Sitzbereichs beeinflusst die Sicht in den Raum.",
@@ -3682,6 +8152,11 @@ export default {
         ]
       },
       "suspended-daybed": {
+        "subtitle": "Maßgefertigtes hängendes BDSM-Daybed aus Aluminium & architektonischer Bondage-Loungerahmen",
+        "ref_size": "2140 × 1060 × 2180 mm (Innenraum-Referenzbeispiel; nicht für menschliche Hängeaufhängung zertifiziert)",
+        "custom_range": "Rahmenlänge (A) 1850–2300 mm · Breite 900–1300 mm · Firsthöhe (B) 1950–2350 mm",
+        "profile_spec": "EU 6060 / 8080 schweres 6063-T5/T6 Strangpressaluminium (Wandstärke ≥ 2.5–3.0 mm), dunkel eloxiert oder mit Architektur-Pulverbeschichtung",
+        "workflow": "Freigabe der Innenraum- und Standortbedingungszeichnung → Abnahme von Innen-/UV-Polsterung & Kettenbeschlägen → Gehrungs-Giebelbearbeitung, Probemontage & Doppelpolsterung in Foshan → Versand-QC → neutrale zerlegte Kiste",
         "lead": "An feinen Ketten schwebt ein rotes Polsterelement über der Liegefläche. Der Kontrast zwischen straffem Metall und weichem Polster greift das Motiv der Aufhängung in einer BDSM-Suite auf.",
         "overview": "Sollen die Ketten hervortreten oder sich dem Rahmen anpassen? Das Bild belegt keine Eignung zum Aufhängen von Personen.",
         "story": "Die geneigten Linien sorgen dafür, dass das Daybed auch abseits einer Wand einen klaren Mittelpunkt hat. Die offenen Seiten ermöglichen einen Blick durch den Raum. Unterhalb des Gipfels wirft der darüber liegende, gepolsterte Bereich einen Schatten auf den darunter liegenden, wodurch sich die Wirkung des Paares durch die Veränderung der Farbe einer der Oberflächen ändert. Ein dezenteres Material auf einer Ebene lässt die andere stärker hervorschillern. Wir betrachten den Raum sowohl vom Haupteingang als auch von nahegelegter Sitzmöbel aus, um zu entscheiden, wie deutlich die obere Linie sein sollte.",
@@ -3712,6 +8187,11 @@ export default {
         ]
       },
       "red-top-low-table": {
+        "subtitle": "Diskreter Bondage-Couchtisch aus maßgefertigtem Strangpressaluminium",
+        "ref_size": "1200 × 640 × 380 mm (Studio-Referenzbeispiel; Ringe sind nicht tragende Designdetails)",
+        "custom_range": "Tischplattenlänge (A) 900–1500 mm · Tiefe 500–800 mm · Höhe (B) 330–450 mm",
+        "profile_spec": "EU 4040 schweres 6063-T5/T6 mattschwarz eloxiertes Aluminiumgestell mit versenkten Untergurt-Ringaufnahmen",
+        "workflow": "Freigabe der 2D/3D-Sofareichweiten- & Durchgangszeichnung → Abnahme von Plattenoberfläche, Kantenprofil & Rahmenfinish-Muster → Rahmenfertigung & Plattenverklebung in Foshan → Planheits- & Finish-QC → neutraler Flatpack- oder Montiert-Kistenversand",
         "lead": "Auf der roten Platte steht eine Kaffeetasse. Knapp unter der Kante hängen schwarze Schlaufen an Metallringen und bringen einen dezenten Bondage-Akzent ins Wohnzimmer.",
         "overview": "Fragen Sie, wie die Beschläge vom Sofa aus wirken. Ringe und Schlaufen sind Gestaltungsvorschläge ohne angegebene Traglast.",
         "story": "Ein niedriger Tisch wird oft aus erhöhter Perspektive zu sehen sein. Dadurch ergibt sich eine deutlich größere Farbfläche im Vergleich zu einem schmalen Regal oder einem Armlehnen. Bei diesem Design nimmt die rote Oberseite den größten Teil des Ausblicks vom Sofa ein, während die offene Basis es ermöglicht, den Teppich auch aus dem Raum heraus sichtbar zu machen. Eine dünne, dunkle Umrandung hilft, die beiden Farben miteinander zu verbinden. Um den Effekt zu beurteilen, legen Sie ein Stück Papier oder Stoff in der ungefähren Farbe und Größe direkt neben dem Sofa auf den Boden.",
@@ -3741,6 +8221,11 @@ export default {
         ]
       },
       "full-length-storage-mirror": {
+        "subtitle": "Versteckter BDSM-Aufbewahrungsspiegel & diskreter Schrankspiegel für Fesseln und Geschirre",
+        "ref_size": "620 × 460 × 1780 mm (Studio-Referenzbeispiel; endgültige Rückschienen-Aufteilung gemäß Zeichnung)",
+        "custom_range": "Breite 500–780 mm · Fußtiefe (A) 400–540 mm · Gesamthöhe (B) 1650–1920 mm · Individueller Rückschienenabstand",
+        "profile_spec": "EU 4040 6063-T5/T6 dunkel eloxierter Aluminiumrahmen & kippsicherer Standfuß mit Sicherheits-Spiegelglas mit Splitterschutzfolie",
+        "workflow": "Freigabe der Sichtlinien- & Rückschienen-Reichweitenzeichnung → Bestätigung von Rahmenfinish & Sicherheitsglas-Rückseite → Rahmenmontage, Schienenanbau & Standfestigkeitsprüfung in Foshan → Spiegeloberflächen- & Kistenschutz-QC → neutraler Holzkistenversand",
         "lead": "Vorne ein Ankleidespiegel, hinten Platz für Bondage-Harness und passende Manschetten. Zeigt die Spiegelfläche zur Tür, bleibt die Rückseite von dort aus verborgen.",
         "overview": "Wie lang ist der Harness, wenn er hängt? Wie viel Platz benötigen die Manschetten? Diese Maße genügen für die Planung der Stangen.",
         "story": "Ein Spiegel kann eine Schiene für jemanden erscheinen, der direkt davor steht, während die gleiche Schiene aus der Tür heraus sichtbar bleibt. Die Position des Spiegels ist genauso wichtig wie das Design des Rücks. Stellen Sie sich vor, Sie betreten den Raum, gehen an dem Spiegel vorbei und drehen sich zum Schrank. Jede Position bietet eine andere Perspektive auf den Schrank. Eine Versetzung des Spiegels vom Wand kann die Zugänglichkeit der Schiene erleichtern. Durch eine leichte Verschiebung des Spiegels kann ein Besucher das, was er im Spiegelbild sieht, verändern.",
@@ -3772,6 +8257,11 @@ export default {
         ]
       },
       "tabletop-brass-bell": {
+        "subtitle": "Maßgefertigte D/s-Ritualglocke aus Messing & BDSM-Serviceglocke auf Aluminiumständer",
+        "ref_size": "220 × 120 × 260 mm (Studio-Referenzbeispiel; einzeln oder zusammen mit Raumaufträgen erhältlich)",
+        "custom_range": "Ständerbreite (A) 180–280 mm · Tiefe 100–150 mm · Gesamthöhe (B) 220–320 mm · Individueller Zugriemen",
+        "profile_spec": "Kompakter Ständer aus EU 2020 / 3030 6063-T5 dunkel eloxiertem Strangpressaluminium mit gedrehter/gegossener Messingglocke",
+        "workflow": "Bestätigung von Proportion & Finish → Prüfung von Messingoberfläche & Zugriemenmuster → Ständerbearbeitung, Messingveredelung & Klangprüfung → neutrales Paket mit Schaumstoffeinlage oder Sammel-Kistenversand",
         "lead": "Bei einem gemeinsamen D/s-Dienstritual kann ein Glockenton den vereinbarten Anfang markieren. Das Messing greift den Farbton des Rings am Halsband daneben auf.",
         "overview": "Die Zugschlaufe kann die Farbe eines Halsbands oder einer Augenbinde aufnehmen. Welches Detail hat für Sie besondere Bedeutung?",
         "story": "Der Sockel lässt einen freien Raum seitlich vom Glockenkasten frei. Im Gegenlicht an einer hellen Wand zeichnen die dunklen Stützen die klare Form des Messings. Auf einem dunklen Schrank wird der Glockenkasten selbst zum auffälligsten Detail. Durch die Übereinstimmung eines Finiering mit einem Griff oder einem Tischgestell kann das Möbelstück nahtlos in den Raum integriert werden, ohne jedes einzelne Farbsymbol zu wiederholen.",
@@ -3958,7 +8448,7 @@ export default {
         "Können benachbarte Teile gemeinsam im Hinblick auf eine bestimmte, unterzeichnete Referenz überprüft werden?"
       ],
       "powder_coated_aluminum": [
-        "Pulverbeschichteter Aluminium",
+        "Pulverbeschichtetes Aluminium",
         "Eine Beschichtung kann zu einer gleichmäßigeren Farbe führen. Bitte geben Sie Glanz und Oberflächenstruktur separat an, insbesondere an den Übergängen und Vertiefungen.",
         "Zeigt die Probe die finale Textur an einer Kante und einer flachen Fläche?"
       ],
@@ -4187,6 +8677,46 @@ export default {
         "summary": "Verwenden Sie eine Gästeprobe und eine Liste der Anforderungen eines praktischen Möbelherstellers, um eine diskrete benutzerdefinierte Bank zu planen, die funktioniert, wenn jemand früh ankommt oder länger bleibt.",
         "path": "/blog/discreet-custom-bench-guest-room",
         "cover": "/static/journal/discreet-custom-bench-guest-room.webp"
+      },
+      {
+        "slug": "aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "title": "Stranggepresstes Aluminium vs. geschweißter Stahl vs. Massivholz für maßgefertigte BDSM-Möbel",
+        "group": "materials",
+        "summary": "Vergleichen Sie stranggepresste Aluminiumprofile, geschweißten Baustahl und massives Hartholz hinsichtlich Gewicht, Korrosionsbeständigkeit, Modularität, Flat-Pack-Versand und Reparierbarkeit, bevor Sie maßgefertigte BDSM-Möbel in Auftrag geben.",
+        "path": "/blog/aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "cover": "/static/journal/aluminum-vs-steel-vs-wood-bdsm-furniture.webp"
+      },
+      {
+        "slug": "discreet-hidden-bdsm-furniture-apartments",
+        "title": "Diskrete und unauffällig im Alltag integrierte maßgefertigte BDSM-Möbel für Wohnungen",
+        "group": "personal",
+        "summary": "So planen Sie diskrete Dual-Use-BDSM-Bänke, Sessel, Queening-Hocker, Spiegel und Himmelbetten, die in modernen Wohnungen und Wohngemeinschaften den Blicktest durch die Zimmertür bestehen.",
+        "path": "/blog/discreet-hidden-bdsm-furniture-apartments",
+        "cover": "/static/journal/discreet-hidden-bdsm-furniture-apartments.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-shipping-cbm-access-guide",
+        "title": "Leitfaden für Versand, Transportkisten, CBM und Lieferzugang bei maßgefertigten BDSM-Möbeln",
+        "group": "professional",
+        "summary": "Erfahren Sie, wie Sie das Frachtvolumen (CBM) berechnen, Luft- und Seefracht vergleichen, Tür- und Aufzugsmaße prüfen und den diskreten internationalen Versand maßgefertigter Aluminiummöbel vorbereiten.",
+        "path": "/blog/custom-bdsm-furniture-shipping-cbm-access-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-shipping-cbm-access-guide.webp"
+      },
+      {
+        "slug": "commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "title": "Spezifikationsleitfaden für BDSM-Möbel in gewerblichen Spielräumen, Studios und Boutique-Hotels",
+        "group": "professional",
+        "summary": "Ein technischer Beschaffungsleitfaden für Innenarchitekten, Boutique-Hotels, Fotostudios und gewerbliche Betreiber, die langlebige, leicht zu reinigende maßgefertigte BDSM-Möbel aus Aluminium in Auftrag geben.",
+        "path": "/blog/commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "cover": "/static/journal/commercial-dungeon-studio-hotel-furniture-spec-guide.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "title": "Kostenaufschlüsselung für maßgefertigte BDSM-Möbel: Materialien, Konstruktion, Exportkisten und Angebotsvergleich",
+        "group": "professional",
+        "summary": "Erfahren Sie, was den Preis maßgefertigter BDSM-Möbel aus Strangpress-Aluminium wirklich bestimmt – von 4040- vs. 8080-Profilen, Eloxierung, Polsterung und Bemusterung bis zu ISPM-15-Exportkisten, Frachtvolumen (CBM) und einem fairen Angebotsvergleich.",
+        "path": "/blog/custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-cost-breakdown-quote-guide.webp"
       }
     ],
     "groups": {
@@ -4236,7 +8766,7 @@ export default {
         "title": "Internationaler Versand",
         "details": [
           "Internationale Sendungen erhalten korrekte Zollunterlagen gemäß den geltenden Ein- und Ausfuhranforderungen.",
-          "Wir deklarieren die tatsächliche Ware. Sie übernehmen die Zollabfertigung, Zölle und Steuern."
+          "Wir deklarieren die tatsächliche Ware. Das schriftliche Angebot regelt, wer Einfuhrabfertigung, Zoll und Steuern übernimmt."
         ]
       },
       "support": {
@@ -4291,9 +8821,13 @@ export default {
         "Nach dem Versand erfolgen die Überprüfung des Transports und die lokale Freigabe. Melden Sie alle Probleme umgehend unter Angabe der Auftragsnummer."
       ]
     },
-    "shipping": "Wir organisieren ausschließlich den Transport. Sie übernehmen die Zollabfertigung, Zölle und Steuern und organisieren das Hineintragen sowie die Montage.",
+    "shipping": "Beim Standardversand übernehmen Sie die Einfuhrabfertigung, Zölle und Steuern. Auf geeigneten Routen bieten wir DDP an und übernehmen diese Formalitäten und Kosten. Entladung, Transport ins Haus und Montage sind ohne schriftliche Vereinbarung separat zu organisieren.",
     "shipping_intro": "Bitte geben Sie Ihre Stadt, Ihr Land, Ihre Postleitzahl und die Menge an. Wir prüfen die Verfügbarkeit des Spediteurs, die verpackten Abmessungen, die Transportkosten und den Übergabepunkt, bevor die Bestellung finalisiert wird.",
     "shipping_steps": [
+      [
+        "Ist eine Lieferung inklusive Zoll und Steuern möglich?",
+        "Das schriftliche DDP-Angebot nennt Lieferort, Importeurregelung und enthaltene Kosten. Addieren Sie Zoll und Einfuhrsteuern nicht erneut."
+      ],
       [
         "Erstelle eine Packliste.",
         "Berücksichtigen Sie Schutzwinkeln, Polsterung und Versandboxen. Bitte geben Sie für jede Sendung die Sendungsnummer, die Außenmaße, das Bruttogewicht und die Anzahl an. Verwenden Sie Schätzungen für die Planung und bestätigte Versandzahlen für die Buchung."
@@ -4373,11 +8907,1032 @@ export default {
     },
     "blank": "PDF-Vorlage",
     "schedule": "Tabelle herunterladen",
-    "fit_advice": "Ein Arzt aus unserem Team berät die Gestalter in der Entwurfsphase."
+    "fit_advice": "Ein Arzt aus unserem Team berät die Gestalter in der Entwurfsphase.",
+    "open_plans": [
+      {
+        "id": "foldable-4040-stealth-bench",
+        "title": "Klappbare 4040-Stealth-Bank",
+        "summary": "Open Plan #01: Bauspezifikation, 26-teilige 4040-Aluminium-Stückliste, millimetergenaue Bohrungskoordinaten und druckbare PDF-Montageanleitung für eine klappbare Stealth-Bank (1200 x 560 x 480 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/foldable-4040-stealth-bench",
+        "markdown_path": "/open-plans/foldable-4040-stealth-bench.md",
+        "hero_image": "/static/open-plans/foldable-4040-stealth-bench/01-incline.webp",
+        "dimensions": "1200 x 560 x 480 mm (folded 175 mm)",
+        "backrest_angles": "0 / 15 / 30 / 45 deg",
+        "anchor_points": "8 x DIN 580 M8",
+        "bom_count": 26,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "PDF-Konstruktionshandbuch herunterladen",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Excel-Stückliste (.xlsx) herunterladen",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "CSV-Zuschnittliste (.csv) herunterladen",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A1",
+            "name": "Haupt-Längsschienen",
+            "spec": "4040 Schwerlast 6063-T5/T6 schwarz eloxiert, Wandstärke >= 2,2 mm",
+            "size": "1200",
+            "qty": "2",
+            "note": "Vor dem Aufsetzen der Kappen je Schiene 18 M8-Nutensteine vorladen"
+          },
+          {
+            "code": "A2",
+            "name": "Hauptrahmen-Querstreben",
+            "spec": "4040 Schwerlast schwarz eloxiert",
+            "size": "260",
+            "qty": "3",
+            "note": "Montage bei X = 60, 430, 1140 mm"
+          },
+          {
+            "code": "A3",
+            "name": "Versenkter Mittel-Zahnstangenträger",
+            "spec": "2020 Aluminium schwarz eloxiert",
+            "size": "670",
+            "qty": "1",
+            "note": "Bündig mit A1-Unterseite zwischen X = 430 und 1140 mm"
+          },
+          {
+            "code": "B1",
+            "name": "Breite Kippschutz-Fußstreben",
+            "spec": "4040 Schwerlast schwarz eloxiert",
+            "size": "560",
+            "qty": "2",
+            "note": "Vorder- und Hinterbodenbasis für seitliche Stabilität"
+          },
+          {
+            "code": "B2",
+            "name": "Vertikale Beinstützen",
+            "spec": "4040 Schwerlast schwarz eloxiert",
+            "size": "300",
+            "qty": "4",
+            "note": "Achsabstand 300 mm; Oberseite trägt direkt unter A1"
+          },
+          {
+            "code": "B3",
+            "name": "Obere Verbindungsstreben der Beinportale",
+            "spec": "4040 Schwerlast schwarz eloxiert",
+            "size": "260",
+            "qty": "2",
+            "note": "40 mm unterhalb der Oberkante der B2-Stützen montieren"
+          },
+          {
+            "code": "C1-BAR",
+            "name": "Vordere Knöchelrollen-Stange",
+            "spec": "Edelstahl- oder Schwarzstahlrohr Dia 25 x 2,0 mm",
+            "size": "420",
+            "qty": "1",
+            "note": "Abnehmbare Frontrolle montiert bei H = 180 mm"
+          },
+          {
+            "code": "C1-FOAM",
+            "name": "NBR-Knöchelrollenpolster",
+            "spec": "Schwarzer geschlossenzelliger NBR-Schaum, ID 24 x OD 80 mm",
+            "size": "160",
+            "qty": "2",
+            "note": "Auf die äußeren Enden von C1-BAR aufschieben"
+          },
+          {
+            "code": "C2-RACK",
+            "name": "Versenkte 3-Kerben-Stahlrasterleiste",
+            "spec": "6 mm pulverbeschichteter Stahl, 3 Täler und 4 Spitzen",
+            "size": "340 x 36 x 6",
+            "qty": "1",
+            "note": "Zahnspitzen bleiben mindestens 20 mm unterhalb der A1-Oberkante"
+          },
+          {
+            "code": "C2-ARM",
+            "name": "Doppelstreben-Rückenlehnenstützarm",
+            "spec": "Zwei 20 x 4 mm Flachstahlstreben mit Dia 12 mm Edelstahlbolzen",
+            "size": "260",
+            "qty": "1",
+            "note": "Eingeklappte Höhe 16 mm mit Zugring-Sicherungsstift"
+          },
+          {
+            "code": "C2-BRKT",
+            "name": "Rückenlehnen-Gabelkopf-Schwenkbeschlag",
+            "spec": "4 mm pulverbeschichteter Stahl-U-Bügel",
+            "size": "90 x 50 x 32",
+            "qty": "1",
+            "note": "An P1 verschraubt bei u = 360 mm, v = +/-18 mm"
+          },
+          {
+            "code": "D1",
+            "name": "Klappbare diagonale Bein-Verriegelungsstreben",
+            "spec": "5 mm pulverbeschichteter Flachstahl, Lochabstand 240,0 mm",
+            "size": "270 x 25 x 5",
+            "qty": "4",
+            "note": "Unteres Drehgelenk an B2; oberer Sterngriff an A1"
+          },
+          {
+            "code": "T1",
+            "name": "Verdeckte Unter-Sitz-Ablagewanne",
+            "spec": "1,5 mm pulverbeschichtete Stahl- oder Aluminiumwanne",
+            "size": "310 x 250 x 35",
+            "qty": "1",
+            "note": "Hängt im hinteren Fach unter dem Magnetsitz P2"
+          },
+          {
+            "code": "P1",
+            "name": "Neigbares Rückenlehnenpolster",
+            "spec": "18 mm Birkensperrholz, 50 mm 45D-Schaumstoff, schwarzes Leder",
+            "size": "720 x 340 x 68",
+            "qty": "1",
+            "note": "M6-Einschlagmuttern vor dem Beziehen einsetzen"
+          },
+          {
+            "code": "P2",
+            "name": "Abnehmbares magnetisches Sitzpolster",
+            "spec": "18 mm Birkensperrholz, 50 mm 45D-Schaumstoff, schwarzes Leder",
+            "size": "400 x 340 x 68",
+            "qty": "1",
+            "note": "Montage bei X = 20 bis 420 mm mittels vier Magneten"
+          },
+          {
+            "code": "HW-CORN40",
+            "name": "4040 Schwerlast-Eckwinkel",
+            "spec": "Schwarz eloxierter Aluminiumguss mit M8-Schrauben",
+            "size": "40 x 40",
+            "qty": "24",
+            "note": "12 für den Hauptrahmen und 12 für die Beinportale"
+          },
+          {
+            "code": "HW-CORN20",
+            "name": "2020-Eckwinkel für A3",
+            "spec": "Schwarz eloxierte 2020-Winkel mit Schrauben",
+            "size": "20 x 20",
+            "qty": "4",
+            "note": "Befestigt den A3-Träger an den A2-Querstreben"
+          },
+          {
+            "code": "HW-HINGE",
+            "name": "4040 Schwerlast-Klappscharniere",
+            "spec": "Schwarze Zinklegierungs- oder Stahl-4040-Scharniere",
+            "size": "40 x 40",
+            "qty": "4",
+            "note": "Innenflächen bei X = 120 und X = 1080 mm"
+          },
+          {
+            "code": "HW-BACKH",
+            "name": "3-Zoll-Edelstahl-Rückenlehnenscharniere",
+            "spec": "Edelstahl 304, 3,0 mm Blattstärke, mattschwarz",
+            "size": "75 x 50 x 3",
+            "qty": "2",
+            "note": "Verbindet die hintere P1-Kante bei X = 440 mm mit A2"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "Verlängerte M8-Nutensteine",
+            "spec": "20 mm Kohlenstoffstahl-Gleitsteine für Nut 8 (Slot 8)",
+            "size": "M8 x 20",
+            "qty": "52",
+            "note": "36 vorgeladen in A1-Schienen plus 16 für die Beine"
+          },
+          {
+            "code": "HW-KNOB",
+            "name": "M8-Sterngriff-Klemmschrauben",
+            "spec": "Schwarzer Nylongriff mit M8 x 25 Edelstahl-Gewindestift",
+            "size": "M8 x 25",
+            "qty": "4",
+            "note": "Zwei Umdrehungen lösen für werkzeugloses Einklappen der Beine"
+          },
+          {
+            "code": "HW-BOLT",
+            "name": "Innensechskantschrauben-Satz Güteklasse 8.8",
+            "spec": "Brünierte ISO 4762 M8- und M6-Schrauben mit Unterlegscheiben",
+            "size": "M8 / M6",
+            "qty": "1",
+            "note": "Enthält vier M8-Sicherungsmuttern und Drehlagerbuchsen"
+          },
+          {
+            "code": "HW-EYE",
+            "name": "Geschmiedete M8-Ringschrauben",
+            "spec": "Edelstahl 304 DIN 580 mit Nylon-Unterlegscheiben",
+            "size": "M8",
+            "qty": "8",
+            "note": "Vier an den A1-Schienen und vier an den B1-Fußenden"
+          },
+          {
+            "code": "HW-MAG",
+            "name": "Gesenkte Neodym-Magnete",
+            "spec": "N52 Dia 20 x 4 mm Magnete mit Gegenplatten-Scheiben",
+            "size": "20 x 4",
+            "qty": "4",
+            "note": "Hält das P2-Sitzpolster ohne sichtbare Verschlüsse"
+          },
+          {
+            "code": "HW-FOOT",
+            "name": "Gelenk-Gummi-Nivellierfüße",
+            "spec": "M8-Gewindespindel mit Dia 40 mm Gummiauflage",
+            "size": "M8 x 40",
+            "qty": "4",
+            "note": "Unter den B1-Enden bei L = 40 und 520 mm montieren"
+          },
+          {
+            "code": "HW-TRIM",
+            "name": "Nutabdeckungen und 4040-Endkappen",
+            "spec": "6 m schwarzes 8 mm PVC-Nutabdeckband und 10 Endkappen",
+            "size": "40 x 40",
+            "qty": "1",
+            "note": "Alle hautberührenden Nuten und offenen Profilenden abdecken"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 60, 430, 1140 mm",
+            "detail": "Innere Nut: A2-Querstreben und Eckwinkel"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 150, 350 mm",
+            "detail": "Innere Nut: Flansche der verdeckten Ablagewanne T1"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 120, 1080 mm",
+            "detail": "Untere Nut: Nach innen klappende 4040-Beinscharniere"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 269.5, 930.5 mm",
+            "detail": "Äußere Nut: D1-Sterngriffverriegelungen für 240,0 mm Streben"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 300, 860 mm",
+            "detail": "Äußere Nut: Obere DIN 580 M8-Ringschrauben"
+          },
+          {
+            "component": "A3 + C2",
+            "coords": "X = 640, 740, 840 mm",
+            "detail": "Kerbtäler für 45, 30 und 15 Grad; 20 mm versenkt"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 130, 430 mm",
+            "detail": "Obere Nut: B2-Beinstützen im 300 mm Achsabstand"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 35, 525 / 40, 520 mm",
+            "detail": "Obere Nut: Untere M8-Ringschrauben; untere Nut: Gummi-Nivellierfüße"
+          },
+          {
+            "component": "B2 (x4)",
+            "coords": "H = 150 / 260 mm",
+            "detail": "Äußere Nut: Unteres D1-Drehgelenk; innere Nut: B3-Verbindungsstrebe"
+          },
+          {
+            "component": "P1-Platte",
+            "coords": "u = 360, v = +/-18 mm",
+            "detail": "Vier M6-Einschlagmuttern für C2-Gabelkopfbeschlag"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "18 M8-Nutensteine in jede A1-Schiene vorladen",
+            "details": "Schieben Sie vor der Montage von Querstreben oder Endkappen alle 18 verlängerten 20 mm M8-Nutensteine in jede A1-Schiene (8 innen, 4 außen, 4 unten, 2 oben) und fixieren Sie die groben Positionen mit Kreppband."
+          },
+          {
+            "step": 2,
+            "title": "Hauptaußenrahmen und versenkten A3-Träger montieren",
+            "details": "Verschrauben Sie die A1-Schienen bei X = 60, 430 und 1140 mm mit den drei A2-Querstreben und prüfen Sie die Diagonalen auf 1,5 mm Genauigkeit. Setzen Sie den 2020-A3-Träger bündig zur A1-Unterseite ein und montieren Sie die 6 mm Stahlrasterleiste."
+          },
+          {
+            "step": 3,
+            "title": "Beide 560 mm Beinportal-Rahmen aufbauen",
+            "details": "Montieren Sie zwei 300 mm B2-Stützen im 300 mm Achsabstand auf jede 560 mm B1-Fußstrebe, setzen Sie B3-Verbindungsstreben 40 mm unterhalb der Oberkante ein und montieren Sie Nivellierfüße sowie die unteren Ringschrauben."
+          },
+          {
+            "step": 4,
+            "title": "Klappscharniere und 45-Grad-D1-Verriegelungsstreben anbringen",
+            "details": "Befestigen Sie vier 4040-Klappscharniere bei X = 120 und X = 1080 mm, kleben Sie 1 mm Silikonpads auf die B2-Oberkanten, setzen Sie die Stützen bündig unter A1 an und verriegeln Sie die vier 240,0 mm D1-Streben mit den Sterngriffen."
+          },
+          {
+            "step": 5,
+            "title": "Rückenlehnen-Einschlagmuttern, Scharniere und Doppelstrebenstütze montieren",
+            "details": "Pressen Sie vor dem Beziehen die M6-Einschlagmuttern in die P1-Sperrholzrückseite ein. Montieren Sie die beiden 3-Zoll-Scharniere bei X = 440 mm an A2, verschrauben Sie den C2-Gabelkopf und den Doppelstrebenarm, setzen Sie die Wanne T1 ein und legen Sie den Magnetsitz P2 auf."
+          },
+          {
+            "step": 6,
+            "title": "Knöchelrolle, Ringschrauben und Schutzabdeckungen fertigstellen",
+            "details": "Montieren Sie die abnehmbare C1-Schaumrolle bei H = 180 mm, ziehen Sie alle acht M8-Ringschrauben mit Nylonscheiben mindestens 10 mm tief fest, drücken Sie die 8 mm PVC-Abdeckungen in offene Nuten und stecken Sie alle 10 Endkappen auf."
+          }
+        ]
+      },
+      {
+        "id": "8080-9-ring-portal-gantry",
+        "title": "8080 9-Ring-Portal-Gantry",
+        "summary": "Open Plan #02: Bauspezifikation, 16-Positionen-EU-8080-Aluminium-Stückliste (BOM), 2 × 6000 mm Zuschnitt- und Verschnittplan, millimetergenaue Gehrungs- und Nutkoordinaten sowie druckfertiges PDF-Montagehandbuch für eine 9-Ring-Portal-Gantry (2080 × 833,1 × 2140 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/8080-9-ring-portal-gantry",
+        "markdown_path": "/open-plans/8080-9-ring-portal-gantry.md",
+        "hero_image": "/static/open-plans/8080-9-ring-portal-gantry/01-living-room.webp",
+        "dimensions": "2080 x 833.1 x 2140 mm (2144 mm w/ 4 mm caps)",
+        "clear_opening": "1920 x 2060 mm",
+        "anchor_points": "9 x DIN 580 M8 (Slot 10 may use M10)",
+        "bom_count": 16,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "PDF-Konstruktionshandbuch herunterladen",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Excel-Stückliste (.xlsx) herunterladen",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "CSV-Zuschnittliste (.csv) herunterladen",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A",
+            "name": "Querträger oben (Oberhaupt)",
+            "spec": "EU 8080 schwer 6063-T5/T6 schwarz eloxiert, Wand >= 3,0 mm, Slot 8",
+            "size": "1920.0",
+            "qty": "1",
+            "note": "90-Grad-Rechteckschnitte (±0,5 mm); 17 Nutensteine vorbestücken"
+          },
+          {
+            "code": "B",
+            "name": "Vertikalpfosten",
+            "spec": "EU 8080 schwer 6063-T5/T6 schwarz eloxiert, Slot 8",
+            "size": "2060.0",
+            "qty": "2",
+            "note": "90-Grad-Rechteckschnitte (±0,5 mm); 20 Nutensteine je Pfosten vorbestücken"
+          },
+          {
+            "code": "C",
+            "name": "Fußträger (Bodenschienen)",
+            "spec": "EU 8080 schwer 6063-T5/T6 schwarz eloxiert, Slot 8",
+            "size": "833.1",
+            "qty": "2",
+            "note": "90-Grad-Rechteckschnitte; bündig mit E-Spitzen; 12 Nutensteine je Fuß"
+          },
+          {
+            "code": "D",
+            "name": "Obere Diagonalstreben",
+            "spec": "EU 8080 schwer 6063-T5/T6 schwarz eloxiert, Slot 8",
+            "size": "652.1 L / 492.1 S",
+            "qty": "2",
+            "note": "Gespiegelter 45-Grad-Schnitt (±0,2°); Innenschenkel 348,0 mm; je 4 Nutensteine"
+          },
+          {
+            "code": "E",
+            "name": "Untere Diagonalstreben",
+            "spec": "EU 8080 schwer 6063-T5/T6 schwarz eloxiert, Slot 8",
+            "size": "532.5 L / 372.5 S",
+            "qty": "4",
+            "note": "Gespiegelter 45-Grad-Schnitt (±0,2°); Innenschenkel 263,4 mm; je 4 Nutensteine"
+          },
+          {
+            "code": "F",
+            "name": "90-Grad-Doppelnutwinkel",
+            "spec": "Schwarz beschichteter Alu-Druckguss-Winkel mit 8 Bohrungen, 40 mm Raster, Slot-8-Stege",
+            "size": "80 x 80 x 78",
+            "qty": "6",
+            "note": "2 oben + 4 unten; je 8 Schrauben (48 gesamt); 9 bis 11 mm Flansch"
+          },
+          {
+            "code": "G",
+            "name": "45-Grad-Spitzwinkel",
+            "spec": "8080 45-Grad-Winkel mit 4 Bohrungen (oder 24 × 4040 45-Grad-2-Loch-Winkel paarweise)",
+            "size": "85 x 85 x 78",
+            "qty": "12",
+            "note": "12 spitze Ecken; 4 Schrauben je Ecke (48 gesamt); Schraube >= 55 mm ab Spitze"
+          },
+          {
+            "code": "H1",
+            "name": "Schrauben für 90-Grad-Winkel",
+            "spec": "Schwarze Zylinderschraube ISO 4762 mit Innensechskant, Festigkeitsklasse 10.9/8.8",
+            "size": "M8 x 20",
+            "qty": "48",
+            "note": "Für 9 bis 11 mm Gussflansche F; Überstand <= 11,0 mm"
+          },
+          {
+            "code": "H2",
+            "name": "Schrauben für 45-Grad-Winkel",
+            "spec": "Schwarze Zylinderschraube ISO 4762 mit Innensechskant, Festigkeitsklasse 10.9/8.8",
+            "size": "M8 x 16",
+            "qty": "48",
+            "note": "Für 6 bis 8 mm Strangpressflansche G; verhindert Aufsetzen auf dem Nutgrund"
+          },
+          {
+            "code": "H3",
+            "name": "Unterlegscheiben-Sets für Winkel",
+            "spec": "Schwarzer Kohlenstoffstahl DIN 125 Scheibe + DIN 127 Federring",
+            "size": "M8 (OD16 x 1.6)",
+            "qty": "96",
+            "note": "Je eine Unterlegscheibe und ein Federring pro Winkelschraube"
+          },
+          {
+            "code": "N1",
+            "name": "Schwere Einschub-Nutensteine",
+            "spec": "Langer Einschub-Nutenstein aus Kohlenstoffstahl, 20 bis 22 mm, Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "105",
+            "note": "96 für Winkel + 9 für Ringschrauben = exakt 105 (115 inkl. Reserve bestellen)"
+          },
+          {
+            "code": "J1",
+            "name": "Geschmiedete Ringschrauben",
+            "spec": "Geschlossene geschmiedete Ringschraube DIN 580 aus Edelstahl 304 (Slot 10 ggf. M10)",
+            "size": "M8 x 16-18",
+            "qty": "9",
+            "note": "5 oben + 4 an Pfosten; Einschraubtiefe >= 10 mm; keine gebogenen Drahtringe"
+          },
+          {
+            "code": "J2",
+            "name": "Große Karosseriescheiben",
+            "spec": "Schwere Karosseriescheibe DIN 9021 aus Edelstahl 304",
+            "size": "M8 (OD24 x 2.0)",
+            "qty": "9",
+            "note": "Überbrückt 8,2-mm-Nutlippen zur Lastverteilung und schützt die Eloxalschicht"
+          },
+          {
+            "code": "J3",
+            "name": "Ausricht-Passscheiben-Set",
+            "spec": "Präzisions-Passscheiben aus Edelstahl 304 (18 × 0,5 mm + 18 × 1,0 mm)",
+            "size": "M8 (OD18)",
+            "qty": "1 set",
+            "note": "Richtet alle 9 Ringschrauben bei vollem Anzugsmoment exakt vertikal aus"
+          },
+          {
+            "code": "K",
+            "name": "Quadratische 8080 Abdeckkappen",
+            "spec": "Schwarze Einsteckkappe aus PA66-Nylon mit 4,0 mm Flansch, Slot 8",
+            "size": "80 x 80 x 4",
+            "qty": "6",
+            "note": "2 Pfostenköpfe + 4 Fußenden; erst ganz zum Schluss nach allen Nutensteinen montieren"
+          },
+          {
+            "code": "P",
+            "name": "Rutschhemmende Fußunterlagen",
+            "spec": "70A EPDM/NBR-Gummistreifen mit 3M-Selbstkleberückseite",
+            "size": "825 x 76 x 3",
+            "qty": "2",
+            "note": "Unterseite beider C-Füße; schützt den Bodenbelag und erhöht die Haftreibung"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "D · Obere Strebe (×2)",
+            "coords": "Kurz 492,1 / Lang 652,1 mm",
+            "detail": "Gespiegelte 45-Grad-Schnitte; Anriss Innenschenkel 348,0 mm; belässt 997,8 mm lichte Spannweite an A"
+          },
+          {
+            "component": "E · Fußstrebe (×4)",
+            "coords": "Kurz 372,5 / Lang 532,5 mm",
+            "detail": "Gespiegelte 45-Grad-Schnitte; Anriss Innenschenkel 263,4 mm; Außenspitzen bündig mit C-Enden"
+          },
+          {
+            "component": "Obere Ringe #1–#5",
+            "coords": "X = 192, 576, 960, 1344, 1728 mm",
+            "detail": "Obere Frontnut an Träger A (Z = 2120 mm); gleichmäßiges 384-mm-Raster mittig um 960,0 mm"
+          },
+          {
+            "component": "Pfostenringe (×4)",
+            "coords": "Z = 520, 1695 mm ab Boden",
+            "detail": "Vordere Innennut der Pfosten B (440 / 1615 mm über Oberkante C); 63,5 mm Abstand über E-Spitze"
+          },
+          {
+            "component": "A · Nutenstein-Vorbestückung (17)",
+            "coords": "Unten 6+6 / Vorne oben 5",
+            "detail": "Untere Nuten: L-Fx2, L-Gx1, R-Gx1, R-Fx2; vordere obere Nut: 5 Ringschrauben-Nutensteine"
+          },
+          {
+            "component": "B · Nutenstein-Vorbestückung (40)",
+            "coords": "20 je Pfosten (6+6+3+5)",
+            "detail": "Vordere Innennut von unten nach oben ZWINGEND: Fx2 -> Gx1 -> Unterer Ring -> Oberer Ring"
+          },
+          {
+            "component": "C · Nutenstein-Vorbestückung (24)",
+            "coords": "12 je Fuß (6 je oberer Nut)",
+            "detail": "Obere Nuten von vorne nach hinten: Vorne Gx1, Vorne Fx2, Hinten Fx2, Hinten Gx1"
+          },
+          {
+            "component": "D & E · Nutenstein-Vorbestückung (24)",
+            "coords": "4 je Strebe (2 je Kurzseiten-Nut)",
+            "detail": "Je ein Nutenstein an jedem 45-Grad-Ende für Spitzwinkel G; Schraube >= 55 mm von der Spitze"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Probestück zusägen und Einschraubtiefe prüfen",
+            "details": "Sägen Sie vom ~938 mm langen Reststück der Stange #2 einen 90-Grad-Block und ein 45-Grad-Musterstück ab. Prüfen Sie F probeweise mit M8 × 20 und G mit M8 × 16 auf spielfreien Sitz, ausbleibende Nutgrund-Abdrücke und freien Zugang für den 6-mm-Innensechskantschlüssel, bevor Sie D und E serienmäßig zuschneiden."
+          },
+          {
+            "step": 2,
+            "title": "Alle 105 Einschub-Nutensteine vorbestücken",
+            "details": "Schieben Sie alle 105 schweren 20-bis-22-mm-Nutensteine in die vorgesehenen Nuten und sichern Sie sie mit Malerband. Prüfen Sie nochmals an beiden B-Pfosten, dass die vordere Innennut von unten nach oben Fx2 -> Gx1 -> Unterer Ring -> Oberer Ring aufweist."
+          },
+          {
+            "step": 3,
+            "title": "Oberportal und obere Streben D liegend vormontieren",
+            "details": "Legen Sie beide B-Pfosten mit der Frontseite nach oben auf vier nivellierte Unterlagen bei 1920 mm lichter Weite (2080 mm außen), setzen Sie Träger A bündig ein und montieren Sie 2 × F. Richten Sie die Diagonalen auf <= 1,5 mm genau rechtwinklig aus, reißen Sie 348,0 mm Innenschenkel an, setzen Sie 2 × D mit 4 × G ein, ziehen Sie alle 32 oberen Schrauben über Kreuz mit 18 bis 22 N·m an und setzen Sie Kontrollmarkierungen."
+          },
+          {
+            "step": 4,
+            "title": "Fußträger C ausrichten und zu zweit kontrolliert aufsetzen",
+            "details": "Kleben Sie 3-mm-EPDM-Streifen unter beide C-Füße, reißen Sie mittig (416,55 ± 40 mm) die 80-mm-Pfostenposition an und richten Sie C parallel im Mittenabstand von 2000,0 mm aus. Heben Sie zu zweit das ~39 kg schwere Oberportal auf C, sichern Sie es mit provisorischen Kippsicherungsstützen und ziehen Sie 4 × F handfest an."
+          },
+          {
+            "step": 5,
+            "title": "4 × Fußstreben E montieren und Fußbereich final anziehen",
+            "details": "Reißen Sie 263,4 mm an Vorder- und Rückseite der Pfosten sowie auf den Oberseiten von C an. Setzen Sie alle 4 × E-Streben mit 8 × G ein (untere Langkantenspitzen bündig mit den C-Enden). Prüfen Sie Lotrechtigkeit innerhalb 1,5 mm/m und Kippelfreiheit, ziehen Sie alle 64 unteren Schrauben abwechselnd fest an, setzen Sie Kontrollmarkierungen und entfernen Sie die Stützen."
+          },
+          {
+            "step": 6,
+            "title": "9 Ringschrauben vertikal ausrichten und 6 Endkappen einpressen",
+            "details": "Zentrieren Sie den oberen Ring #3 bei X = 960,0 mm, positionieren Sie #1/#2/#4/#5 im 384-mm-Raster und setzen Sie die Pfostenringe auf Z = 520 und 1695 mm. Kombinieren Sie OD24 × 2,0-mm-Karosseriescheiben mit 0,5- und 1,0-mm-Passscheiben, sodass jeder Ring bei vollem Drehmoment (>= 10 mm Eingriff) exakt vertikal arretiert. Schlagen Sie zuletzt alle 6 Endkappen ein."
+          }
+        ]
+      },
+      {
+        "id": "five-piece-aluminum-suite",
+        "title": "Fünfteiliges Möbelset aus Aluminium",
+        "summary": "Vor dem X-Wandrahmen, der Vitrine und dem Ledersessel stehen die Kniebank und der niedrige Rahmen. Die Stückliste der fünf Möbel aus schwarzem Aluminium umfasst 47 Positionen. Die Ansichten dienen der Orientierung. Wandbefestigung, Standsicherheit und Lasten vor der Fertigung fachlich prüfen lassen. Es ist keine Traglast angegeben.",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/five-piece-aluminum-suite",
+        "markdown_path": "/open-plans/five-piece-aluminum-suite.md",
+        "hero_image": "/static/open-plans/five-piece-aluminum-suite/01-main-hall.webp",
+        "dimensions": "F01 1240 × 560 × 540 mm / F12 1100 × 840 × 920 mm / F07 1440 × 1760 × 85 mm / F06 900 × 420 × 2100 mm / F08 830 × 820 × 1020 mm",
+        "bom_count": 47,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "PDF-Konstruktionshandbuch herunterladen",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Excel-Stückliste (.xlsx) herunterladen",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "CSV-Zuschnittliste (.csv) herunterladen",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "F01-A",
+            "name": "Bodenschienen",
+            "spec": "EU 4040 heavy black, wall ≥2.2 mm, Slot 8",
+            "size": "1160.0 mm",
+            "qty": "2",
+            "note": "F01 Continuous from front 40 mm cube to rear (40+1160 = 1200 mm)"
+          },
+          {
+            "code": "F01-B",
+            "name": "Polsterschienen",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "640.0 mm",
+            "qty": "4",
+            "note": "F01 Two outer and two inner rails, 140 mm apart, under the 200 mm pads."
+          },
+          {
+            "code": "F01-C",
+            "name": "Beine",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "392.0 mm",
+            "qty": "4",
+            "note": "F01 40 + 392 + 40 = 472 mm. Add 68 mm upholstery for an overall height of 540 mm."
+          },
+          {
+            "code": "F01-D",
+            "name": "Vorderpfosten",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "140.0 mm",
+            "qty": "2",
+            "note": "F01 Between front bottom & top 3-way cubes (40+140+40 = 220 mm)"
+          },
+          {
+            "code": "F01-E",
+            "name": "Seitenschienen",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "440.0 mm",
+            "qty": "4",
+            "note": "F01 2 upper saddle side rails + 2 mid-height side tie rails"
+          },
+          {
+            "code": "F01-F",
+            "name": "Querträger",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "480.0 mm",
+            "qty": "7",
+            "note": "F01 4 floor + 1 front-top + 2 top saddle (40+480+40 = 560.0 mm wide)"
+          },
+          {
+            "code": "F01-K",
+            "name": "Schrägstützen",
+            "spec": "EU 4040 black, 45° mitered lower end",
+            "size": "240.0 mm",
+            "qty": "2",
+            "note": "F01 45° risers from mid cross-frame up to angled knee bolsters"
+          },
+          {
+            "code": "CONN-3WAY",
+            "name": "Eckwürfel",
+            "spec": "Die-cast black aluminum 40×40×40 mm + cover cap",
+            "size": "40×40×40 mm",
+            "qty": "8",
+            "note": "F01 4 front corners + 4 top saddle corners (M8 end-tap core bores)"
+          },
+          {
+            "code": "CONN-XPLT",
+            "name": "Kreuzplatten",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Outer mid-height 4-way junctions (F01-B × F01-C × F01-E)"
+          },
+          {
+            "code": "CONN-TPLT",
+            "name": "T-Platten",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×80×6 mm",
+            "qty": "4",
+            "note": "F01 2× rear-mid T-joints + 2× lower-mid leg-to-base T-joints"
+          },
+          {
+            "code": "CONN-LPLT",
+            "name": "L-Platten",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Rear-bottom corners locking rear F01-C onto continuous F01-A"
+          },
+          {
+            "code": "CONN-GUS90",
+            "name": "Knotenbleche",
+            "spec": "Die-cast black aluminum w/ Slot-8 tabs",
+            "size": "40×40×38 mm",
+            "qty": "28",
+            "note": "F01 20 for crossbars/frame + 8 for the 2 inner shin rails F01-B"
+          },
+          {
+            "code": "CONN-GUS45",
+            "name": "Winkelverbinder",
+            "spec": "Extruded black 4040 45° bracket",
+            "size": "45° · 4040",
+            "qty": "4",
+            "note": "F01 Base of both F01-K knee-bolster struts (2 per strut)"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "Nutensteine",
+            "spec": "20 mm carbon steel slide-in T-nut, EU Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "104 (115)",
+            "note": "F01 10 X-plt + 20 T-plt + 10 L-plt + 56 gussets + 8 45° = 104 exact Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-16",
+            "name": "Innensechskantschrauben",
+            "spec": "ISO 4762 Grade 10.9 black oxide + DIN 125 washers",
+            "size": "M8 × 16",
+            "qty": "104 (115)",
+            "note": "F01 Confirm bolt engagement with the actual plate and slot stack before ordering. Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-CSK",
+            "name": "Senkschrauben",
+            "spec": "ISO 10642 black countersunk M8×25",
+            "size": "M8 × 25 CSK",
+            "qty": "24",
+            "note": "F01 3 bolts per 3-way cube (tap profile center bores M8×25 deep)"
+          },
+          {
+            "code": "F01-P1",
+            "name": "Sattelpolster",
+            "spec": "18 mm ply + 50 mm 50D foam + black leather + red piping",
+            "size": "560×540×68 mm",
+            "qty": "1",
+            "note": "F01 Bolts to top saddle rails via 6× M6×25 + M6 pronged T-nuts"
+          },
+          {
+            "code": "F01-P2",
+            "name": "Schienbeinpolster",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather + red piping",
+            "size": "640×200×68 mm",
+            "qty": "2",
+            "note": "F01 Dual-rail support (160 mm center gap). 8× M6×25 + pronged nuts"
+          },
+          {
+            "code": "F01-P3",
+            "name": "Kniepolster",
+            "spec": "18 mm ply + 45 mm 45D foam + black leather + red piping",
+            "size": "240×180×63 mm",
+            "qty": "2",
+            "note": "F01 Bolts to F01-K top ends via 40×80 L-plates + M6 pronged nuts"
+          },
+          {
+            "code": "F12-A",
+            "name": "Bodenschienen",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1100 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-B",
+            "name": "Querträger",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "760 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-C",
+            "name": "Stützen",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "880 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-D",
+            "name": "Polsterschienen",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1020 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PLT",
+            "name": "L-Platten",
+            "spec": "Black steel/alu, bolts centered on T-slot",
+            "size": "120×120×6 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-GUS",
+            "name": "Knotenbleche",
+            "spec": "Die-cast black aluminum, Slot 8",
+            "size": "40×40×38 mm",
+            "qty": "16",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PAD",
+            "name": "Bankpolster",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather",
+            "size": "920×320×68 mm",
+            "qty": "1",
+            "note": "F12"
+          },
+          {
+            "code": "F12-CUFF",
+            "name": "Ledermanschetten",
+            "spec": "2× Ø110 mm + 2× Ø65 mm + OD24 washers",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F12"
+          },
+          {
+            "code": "F12-HW",
+            "name": "Beschlagsatz",
+            "spec": "62 exact (order 70) M8 T-nuts, 52 exact (order 60) M8×16, 6× M6×25+pronged nuts, 6× caps, 6× feet",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F12 Confirm the hardware count against the final joint layout before purchase."
+          },
+          {
+            "code": "F07-A",
+            "name": "Diagonalträger",
+            "spec": "EU 4080 heavy black, Slot 8",
+            "size": "2150.0 mm",
+            "qty": "1",
+            "note": "F07"
+          },
+          {
+            "code": "F07-B",
+            "name": "Geteilte Arme",
+            "spec": "EU 4080 heavy black, Slot 8 (tucked under hub plates)",
+            "size": "1020.0 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HUB",
+            "name": "Mittelplatten",
+            "spec": "6 mm black steel (front + back pair)",
+            "size": "220×220×6 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-PLT",
+            "name": "Wandplatten",
+            "spec": "8 mm black steel, 4× Ø11 mm holes",
+            "size": "180×180×8 mm",
+            "qty": "4",
+            "note": "F07"
+          },
+          {
+            "code": "F07-CUFF",
+            "name": "Ledermanschetten",
+            "spec": "4× leather cuffs w/ buckles & D-rings",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HW",
+            "name": "Beschlagsatz",
+            "spec": "16× M10×80 anchors, 8× M8×65 Gr 10.9 + nyloc nuts, 16× M8×20, 16× M8 T-nuts, 4× 4080 caps",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F07 Reference only. Have the wall, fixings and hub reviewed for the intended loads."
+          },
+          {
+            "code": "F06-A",
+            "name": "Stützen",
+            "spec": "EU 3030 black, Slot 8",
+            "size": "2040.0 mm",
+            "qty": "4",
+            "note": "F06"
+          },
+          {
+            "code": "F06-B",
+            "name": "Querträger",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "840.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-C",
+            "name": "Seitenschienen",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "360.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-CONN",
+            "name": "Verbindersatz",
+            "spec": "8× 3030 3-way cubes + 24× M6×20 CSK + 32× 3030 cast 90° gussets + 72× M6 T-nuts & M6×12",
+            "size": "3030 Slot-8",
+            "qty": "1 kit",
+            "note": "F06 Confirm anti-tip fittings separately. The manual also specifies two upper wall brackets."
+          },
+          {
+            "code": "F06-WOOD",
+            "name": "Böden und Schubladen",
+            "spec": "5× 18 mm shelves (838×358), 1× 18 mm divider, 2× drawers (385×340×180) + 350 mm slides, 6 mm back",
+            "size": "Walnut",
+            "qty": "1 set",
+            "note": "F06"
+          },
+          {
+            "code": "F06-LED",
+            "name": "Beleuchtung und Stange",
+            "spec": "5× 820 mm black diffuser channels + 24V COB + 60W PSU + Ø16 rod + 8× hooks",
+            "size": "24V 2700K",
+            "qty": "1 kit",
+            "note": "F06"
+          },
+          {
+            "code": "F08-A",
+            "name": "Vorderpfosten",
+            "spec": "EU 4040 heavy black, Slot 8 (540+40 cube = 580 arm H)",
+            "size": "540.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-B",
+            "name": "Hinterpfosten",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "940.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-C",
+            "name": "Seitenschienen",
+            "spec": "EU 4040 heavy black, Slot 8 (40+660+40 = 740 frame D)",
+            "size": "660.0 mm",
+            "qty": "4",
+            "note": "F08"
+          },
+          {
+            "code": "F08-D",
+            "name": "Querträger",
+            "spec": "EU 4040 heavy black (40+680+40 = 760 frame W. 830 w/ pads)",
+            "size": "680.0 mm",
+            "qty": "5",
+            "note": "F08"
+          },
+          {
+            "code": "F08-X",
+            "name": "Diagonalstreben",
+            "spec": "2× 760 mm + 4× 340 mm (37.1°/52.9° miters) + 2× 4 mm X-plates",
+            "size": "EU 4040",
+            "qty": "1 set",
+            "note": "F08 Confirm diagonal lengths and end treatment on a full-size template before cutting."
+          },
+          {
+            "code": "F08-CONN",
+            "name": "Verbindersatz",
+            "spec": "4× 3-way cubes + 12× M8×25 CSK, 24× 90° gussets, 8× adjustable angle brackets, 80× M8 T-nuts, 72× M8×16",
+            "size": "4040 Slot-8",
+            "qty": "1 kit",
+            "note": "F08"
+          },
+          {
+            "code": "F08-CUSH",
+            "name": "Polster und Gurte",
+            "spec": "Seat, backrest, 2× arm pads (black leather + 45D foam) + 4× D-ring plates + harness",
+            "size": "Complete set",
+            "qty": "1 set",
+            "note": "F08"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "F01",
+            "coords": "1240 × 560 × 540 mm",
+            "detail": "Kniebank mit geteilten Polstern"
+          },
+          {
+            "component": "F12",
+            "coords": "1100 × 840 × 920 mm",
+            "detail": "Niedriger Rahmen mit zwei Querträgern"
+          },
+          {
+            "component": "F07",
+            "coords": "1440 × 1760 × 85 mm",
+            "detail": "X-Rahmen zur Wandmontage"
+          },
+          {
+            "component": "F06",
+            "coords": "900 × 420 × 2100 mm",
+            "detail": "Beleuchtete Vitrine"
+          },
+          {
+            "component": "F08",
+            "coords": "830 × 820 × 1020 mm",
+            "detail": "Ledersessel"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "F01 · Eckwürfel",
+            "details": "M8-Stirngewinde für die acht Eckwürfel prüfen."
+          },
+          {
+            "step": 2,
+            "title": "F01 · Seitenrahmen",
+            "details": "Vor dem Schließen der Seitenrahmen 104 Nutensteine einschieben."
+          },
+          {
+            "step": 3,
+            "title": "F01 · Querträger",
+            "details": "Sieben Querträger und zwei Innenschienen montieren. Diagonalen vergleichen."
+          },
+          {
+            "step": 4,
+            "title": "F01 · Polster",
+            "details": "Zwei Schrägstützen und fünf Polster montieren. Den mittleren Abstand von 160 mm prüfen."
+          }
+        ]
+      }
+    ],
+    "open_plans_intro": "Kostenlose Open-Engineering-Pläne, 4040-Aluminium-Zuschnittlisten, Bohrungskoordinaten und druckbare Montageanleitungen von Frame & Tether unter CC BY-NC-SA 4.0."
   },
   "sv": {
     "products": {
       "sectioned-upholstered-bench": {
+        "subtitle": "Måttbeställd bondagebänk i strängpressad aluminium och modulär BDSM-restraintbänk",
+        "ref_size": "1680 × 480 × 500 mm (illustrativ studioreferens; slutliga mått fastställs på godkänd ritning)",
+        "custom_range": "Längd (A) 1350–2000 mm · Dynbredd 420–580 mm · Huvuddynans höjd (B) 440–560 mm",
+        "profile_spec": "EU 4040 / 4080 kraftig strängpressad 6063-T5/T6-aluminium (godstjocklek ≥ 2.2 mm), mattsvart eloxerad eller pulverlackerad",
+        "workflow": "Godkännande av 2D/3D-ritning för flerdelsdynor → provgodkännande för klädsel, remmar och beslag → rambearbetning och flerdelsklädsel i Foshan → passforms- och finishkontroll → neutral leverans i platt paket eller trälåda",
         "lead": "Ovanifrån syns bondagebänkens typiska form. Svarta remmar löper över varje dyna, från den breda mittdelen till de två smala ytterdynorna.",
         "overview": "Ska spännena fånga ljuset eller smälta in i remmarna? Be om att få remmar och beslag specificerade var för sig i offerten.",
         "story": "Tänk på bänken från två olika vinklar. Från dörröppningen ser du en rad korta stötdämpare som ger bänken en rytm, anpassad efter avsnitten i väggpaneler eller skåp. När du kommer närmare ser du ramen mellan stötdämparna och den smala kant runt varje enskild. Genom att ändra antalet avsnitt förändras både intrycket. En längre central stöddämpare ger ögat en plats att vila. Flera kortare avsnitt visar mer av kanterna. Den böjda bänken erbjuder ett lugnare alternativ om rummet redan har ett starkt mönster.",
@@ -4409,6 +9964,11 @@ export default {
         ]
       },
       "arched-upholstered-bench": {
+        "subtitle": "Diskret måttbeställd spankingbänk i aluminium och bondagebänk för sovrum",
+        "ref_size": "1320 × 440 × 520 mm (illustrativ studioreferens; slutliga mått fastställs på godkänd ritning)",
+        "custom_range": "Längd (A) 1100–1600 mm · Bredd 380–520 mm · Båghöjd (B) 440–580 mm",
+        "profile_spec": "EU 4040 kraftig strängpressad 6063-T5/T6-aluminium (godstjocklek ≥ 2.0 mm), klar satängeloxerad eller pulverlackerad",
+        "workflow": "Godkännande av 2D/3D-kurvritning → signering av prov på ytbehandling och välvd räfflad klädsel → CNC-profilkapning och tapetsering i Foshan → måttkontroll → neutral exportleverans",
         "lead": "Spankingbänkens rundning får samma proportioner som en bänk vid sängens fotända. Den röda sömmen plockar upp färgen på bondagerepet i sovrumsbilden.",
         "overview": "För ett diskret sovrum kan du välja svarta sömmar. I ett lekrum kan passpoalen gå i samma röda nyans som repen eller manschetterna.",
         "story": "En säng ger rummet direkt en lång, horisontell linje. En ytterligare rak linje vid dess fötter kan få de två delarna att se ut som ett enda block. Här rullar stoppningen bort från benens kant och avslutas precis ovanför en smal, ljus bas. Den lilla skuggan mellan dem ger varje material sin egen form. En fin linje av rör följer kurvan vid varje ände. Det är en liten plats att introducera färgen från en huvudkudde eller ett gardin, utan att upprepa den över hela bänken.",
@@ -4440,6 +10000,11 @@ export default {
         ]
       },
       "burgundy-upholstered-chair": {
+        "subtitle": "Diskret D/s-tronfåtölj och BDSM-fåtölj med dold manschettlåda",
+        "ref_size": "720 × 680 × 860 mm · Fri sitsbredd (A) 540 mm · Sitthöjd (B) 450 mm (illustrativ referens)",
+        "custom_range": "Fri sitsbredd (A) 480–620 mm · Djup 620–760 mm · Sitthöjd (B) 410–490 mm · Anpassat lådfriutrymme",
+        "profile_spec": "EU 4040 precisionssträngpressad 6063-T5/T6-aluminium (godstjocklek ≥ 2.0 mm), borstad silvereloxerad eller anpassad mörk finish",
+        "workflow": "Godkännande av 2D/3D-ritning för sits och lådutrymme → provgodkännande för klädsel och ram → aluminiumsnickeri, skenmontering och tapetsering i Foshan → kontroll av utdrag och sömmar → neutral leverans i trälåda",
         "lead": "En vinröd tron för en D/s-ritual som ni båda samtycker till. När den grunda lådan stängs försvinner de två vadderade manschetterna under sitsen.",
         "overview": "Ange måtten på manschetterna eller halsbandet med spännet inräknat. Vi kan planera lådans foder och fria utrymme utan bilder av din samling.",
         "story": "Stolen började med ett välbekant problem. Ett litet föremål som vanligtvis placeras nära en stol, hamnar ofta på en närliggande bänk. En låda under sitsen håller det inom stolens avtryck. Från framsidan syns en smal aluminiumräfta som följer stolens nedre kant. När lådan öppnas avslöjas ett fodral som är i nära matchning med sitsen. Genom att hålla denna metallräfta smal, skapas mer utrymme för stoppning, men det begränsar också hur mycket som kan förvaras. Denna avvägning bör granskas tidigt.",
@@ -4471,6 +10036,11 @@ export default {
         ]
       },
       "inset-cushion-stool": {
+        "subtitle": "Diskret måttbeställd queeningpall i aluminium och sminkpall med uttagbar dyna",
+        "ref_size": "460 × 460 × 470 mm · Mittinsats Ø 240 mm (illustrativ studioreferens)",
+        "custom_range": "Kvadratisk toppbredd (A) 400–540 mm · Anpassad höjd (B) 410–510 mm · Öppning Ø 190–280 mm",
+        "profile_spec": "EU 3030 / 4040 strängpressad 6063-T5/T6-aluminium (godstjocklek ≥ 2.0 mm), satängsilvereloxerad eller anpassad pulverlackerad",
+        "workflow": "Godkännande av 2D/3D-ritning för topp och öppning → provgodkännande för vikt kantsöm och skum → rammontering och precisionsklädsel av insats i Foshan → kontroll av instickstolerans → neutral kartongleverans",
         "lead": "Med dynan på plats ser den ut som en pall vid ett sminkbord. Lyft bort den runda dynan så syns öppningen med vadderad kant som kännetecknar en queeningpall.",
         "overview": "Samma klädsel gör att dynan smälter in. En dragflik i kontrastfärg kan ta upp färgen på ditt favorithalsband.",
         "story": "Kontrasten mellan en cirkel och en kvadrat är tydligast när stolen ses från ovan. Från andra sidan rummet är det tjockleken på det stoppade under och mängden synlig aluminium som man märker. Det gör att detta är ett användbart föremål att designa i två vyer. Ett matchande insatsstycke låter den kvadratiska formen dominera. En annan färg drar uppmärksamheten till mitten. Samma list kan användas för både formerna, och förmedlar en detalj från en byststol till ett betydligt mindre föremål.",
@@ -4500,6 +10070,11 @@ export default {
         ]
       },
       "canopy-bed": {
+        "subtitle": "Måttbeställd bondage-himmelssäng i aluminium och BDSM-stolpsäng",
+        "ref_size": "2160 × 1720 × 2120 mm · Dimensionerad för en 1600 × 2000 mm madrassreferens (illustrativ rendering)",
+        "custom_range": "Ytterbredd (A) 1520–2160 mm · Längd 2020–2320 mm · Himmelshöjd (B) 1950–2350 mm (delbara balkar för hisstransport)",
+        "profile_spec": "EU 4080 / 8080 kraftig strängpressad 6063-T5/T6-aluminium (godstjocklek ≥ 2.5–3.0 mm), mattsvart eloxerad (ingen klassning för frihängande last avses)",
+        "workflow": "Godkännande av 3D-ritning för madrass och rumsfrihöjd → genomgång av eloxerad ytbehandling och beslag → CNC-bearbetning av långa balkar och provmontering i Foshan → kontroll av fogar och märkning → neutral leverans nedmonterad i trälåda",
         "lead": "Från dörren syns de svarta ringarna knappt. Från huvudkudden ger de himmelssängen karaktären av en bondagesäng.",
         "overview": "Be om en ritning som visar vilka ringar som syns från dörren. Bilden anger ingen lastgräns och innebär inget godkännande för upphängning av personer.",
         "story": "En baldakin förändrar rummets uppleveliga höjd, även när den övre ramen är helt öppen. En räcke som följer fönsterramen kan ge intrycket av att sängen är integrerad med byggnaden. En lägre linje kan ge sängområdet sin egen skala i ett högt rum. Den visade designen håller madrassen nära de nedre räcken och lämnar sidorna öppna. Innan du väljer den totala höjden, jämför utsikten från dörren med utsikten från sängen. Samma regel kan se väldigt olika ut från dessa två positioner.",
@@ -4528,6 +10103,11 @@ export default {
         ]
       },
       "freestanding-frame": {
+        "subtitle": "Fristående bondageram i aluminium och modulär BDSM-slingställning",
+        "ref_size": "2080 × 900 × 2140 mm (illustrativ studioreferens; separat plats- och belastningsgranskning krävs)",
+        "custom_range": "Basbredd (A) 1650–2300 mm · Fotdjup 800–1100 mm · Ramhöjd (B) 1950–2350 mm",
+        "profile_spec": "EU 8080 kraftig dubbelslitsad strängpressad 6063-T5/T6-aluminium (godstjocklek ≥ 3.0 mm) med förstärkningsstagade fötter (kvalificerad belastningsbedömning krävs före användning)",
+        "workflow": "Rumsplanering och professionell teknisk granskning → specifikation och godkännande av ytbehandling, sling och beslag → bearbetning av tunga profiler och full provmontering i Foshan → kontroll av mått och fästelement → neutral exportlåda i nedmonterat skick",
         "lead": "En mörk sling hänger mellan två öglor med spännen. Den öppna ramen gör den till blickfång i ett privat BDSM-rum.",
         "overview": "Sling, öglor och ram behöver egna specifikationer. En behörig fackperson måste göra en skriftlig bedömning av avsedd användning och lastgränser.",
         "story": "Ett öppet ram kan verka litet mot en tom vägg, men betydligt större när det placeras bredvid en dörr eller soffa. Det element som ofta missas i en framåtriktad vy är basen. Dess utstickande ändar påverkar hur människor rör sig runt möbeln. Vi börjar med en plan över rummet och en vy som visar ramen. Att titta på dem tillsammans hjälper till att skilja ut den yta som möblen upptar från den yta som behöver vara öppen runt den. Placeringen av sitsen påverkar också vyn över rummet.",
@@ -4557,6 +10137,11 @@ export default {
         ]
       },
       "suspended-daybed": {
+        "subtitle": "Måttbeställd hängande BDSM-dagbädd i aluminium och arkitektonisk bondageloungeram",
+        "ref_size": "2140 × 1060 × 2180 mm (illustrativ inomhusreferens; ej klassad för upphängning av personer)",
+        "custom_range": "Ramlängd (A) 1850–2300 mm · Bredd 900–1300 mm · Nockhöjd (B) 1950–2350 mm",
+        "profile_spec": "EU 6060 / 8080 kraftig strängpressad 6063-T5/T6-aluminium (godstjocklek ≥ 2.5–3.0 mm), mörkeloxerad eller arkitektonisk pulverlack",
+        "workflow": "Godkännande av ritning för invändigt friutrymme och rumsförhållanden → godkännande av inomhus-/UV-klädsel och kedjebeslag → geringsskuren gavelbearbetning, provmontering och dubbeldynad klädsel i Foshan → slutkontroll före leverans → neutral nedmonterad trälåda",
         "lead": "En röd panel hänger i tunna kedjor över den nedre dynan. Kontrasten mellan spänd metall och mjuk klädsel för in upphängning som tema i en BDSM-svit.",
         "overview": "Låt kedjorna framträda eller smälta in i ramen. Bilden visar inte att möbeln lämpar sig för upphängning av en person.",
         "story": "Den sluttande formen ger daybeden ett tydligt centrum, även när den står borta från en vägg. De öppna sidorna bevarar utsikten över rummet. Under den sluttande delen skapar det övre, stoppade elementet en skugga över det nedre, vilket innebär att förändra färgen på antingen ytan påverkar hur paret uppfattas. Ett lugnare tyg på en yta kan få den andra att sticka ut. Vi betraktar rummet från huvudentrén och från närliggande sittplatser för att bestämma hur framträdande den övre formen ska vara.",
@@ -4587,6 +10172,11 @@ export default {
         ]
       },
       "red-top-low-table": {
+        "subtitle": "Diskret bondage-soffbord i måttbeställd strängpressad aluminium",
+        "ref_size": "1200 × 640 × 380 mm (illustrativ studioreferens; ringarna är designelement utan bärighetsklassning)",
+        "custom_range": "Bordsskivans längd (A) 900–1500 mm · Djup 500–800 mm · Höjd (B) 330–450 mm",
+        "profile_spec": "EU 4040 kraftigt chassi i mattsvart eloxerad 6063-T5/T6-aluminium med försänkta ringfästen under sargen",
+        "workflow": "Godkännande av 2D/3D-ritning för soffräckvidd och passage → provgodkännande för bordsskiva, kantprofil och ramfinish → ramtillverkning och skivlimning i Foshan → kontroll av planhet och finish → neutral leverans i platt paket eller monterad trälåda",
         "lead": "En kaffekopp står på den röda skivan. Strax under kanten hänger svarta öglor i metallringar, en diskret anspelning på bondage i vardagsrummet.",
         "overview": "Fråga hur beslagen skulle se ut från soffan. Ringarna och öglorna är designförslag utan angiven lastgräns.",
         "story": "Ett litet bord ses ofta från ovan. Det innebär att dess yta erbjuder en mycket större färgpalett än en smal hylla eller ett armstöd. I detta design exempel dominerar den röda ytan vyn från soffan, medan den öppna basen gör att mattan syns från hela rummet. En tunn, mörk kant hjälper de två färgerna att mötas. För att bedöma effekten hemma, lägg ett stycke papper eller tyg i ungefär samma färg och storlek på golvet bredvid soffan.",
@@ -4616,6 +10206,11 @@ export default {
         ]
       },
       "full-length-storage-mirror": {
+        "subtitle": "Dold BDSM-förvaringsspegel och diskret skåpspegel för selar och bojor",
+        "ref_size": "620 × 460 × 1780 mm (illustrativ studioreferens; slutlig placering av bakre skenor fastställs på ritning)",
+        "custom_range": "Bredd 500–780 mm · Fotdjup (A) 400–540 mm · Totalhöjd (B) 1650–1920 mm · Anpassat avstånd mellan bakre skenor",
+        "profile_spec": "EU 4040 mörkeloxerad 6063-T5/T6-aluminiumram och tippsäker fotbas med splitterskyddat spegelglas",
+        "workflow": "Godkännande av ritning för siktlinje och bakre skenors åtkomst → bekräftelse av ramfinish och säkerhetsglasbaksida → rammontering, skenpassning och stabilitetstest i Foshan → kontroll av spegelyta och lådskydd → neutral leverans i trälåda",
         "lead": "Framtill en helkroppsspegel, baktill plats för en bondagesele och matchande manschetter. När spegeln vetter mot dörren syns utrustningen inte från ingången.",
         "overview": "Ange selens längd när den hänger och hur mycket plats manschetterna tar. De måtten räcker för att planera stängernas placering.",
         "story": "Ett spegel kan dölja en räck från en persons position direkt framför det, samtidigt som samma räck syns från dörren. Placeringen av spegeln är lika viktig som spegelns design. Tänk dig att komma in i rummet, gå förbi spegeln och vända dig mot en garderob. Varje position ger en annan vy av förvaringen. En avvikelse från väggen kan göra det lättare att nå räcken. Genom att vinkla spegeln något kan man ändra vad en besökare ser i spegelbilden.",
@@ -4647,6 +10242,11 @@ export default {
         ]
       },
       "tabletop-brass-bell": {
+        "subtitle": "Måttbeställd D/s-ritualklocka i mässing och BDSM-serviceklocka på aluminiumstativ",
+        "ref_size": "220 × 120 × 260 mm (illustrativ studioreferens; fristående eller samfraktad med rumsbeställningar)",
+        "custom_range": "Stativbredd (A) 180–280 mm · Djup 100–150 mm · Totalhöjd (B) 220–320 mm · Anpassad dragrem",
+        "profile_spec": "Kompakt stativ i EU 2020 / 3030 mörkeloxerad strängpressad 6063-T5-aluminium med svarvad/gjuten mässingsklocka",
+        "workflow": "Bekräftelse av proportioner och ytbehandling → provkontroll av mässingsyta och dragrem → bearbetning av stativ, mässingsfinish och klangkontroll → neutral försändelse med skyddande skuminlägg eller samlastad leverans i trälåda",
         "lead": "För två personer som delar en D/s-ritual kring tjänande kan en klang från klockan vara den överenskomna startsignalen. Mässingen går igen i ringen på halsbandet intill.",
         "overview": "Dragremmen kan ta upp färgen på ett halsband eller en ögonbindel. Berätta vilken detalj som betyder något för er.",
         "story": "Ständernas placering skapar ett öppet utrymme på vardera sidan av ringen. Mot en blekt vägg framträder de mörka pelarna och ger ringen en tydlig form. På en mörk byrå blir ringen själv det mest framträdande elementet. Genom att matcha en viss färg med en handtag eller ett bordens ram kan man integrera möbeln i rummet utan att upprepa alla färger.",
@@ -4828,12 +10428,12 @@ export default {
         "Kan vi jämföra det nedböjda ansiktet, den skurna änden och hörnet under samma ljus?"
       ],
       "anodized_aluminum": [
-        "Elodiserat aluminium",
+        "Anodiserat aluminium",
         "Metallen syns fortfarande under ytan. Jämför riktningen på penslingen och acceptabel variation mellan intilliggande delar.",
         "Kan angränsande delar granskas tillsammans mot en specifik, skriftlig referens?"
       ],
       "powder_coated_aluminum": [
-        "Aluminium med pulverlack",
+        "Pulverlackerat aluminium",
         "Ett belägg kan ge en jämnare färg. Ange glans och ytkvalitet separat, särskilt runt fogar och utskärningar.",
         "Visar provet den slutliga ytan på en kant och en plan yta?"
       ],
@@ -5062,6 +10662,46 @@ export default {
         "summary": "Använd en gästankomst repetition och en praktisk möbeltillverkare lista över krav för att planera en diskret anpassad bänk som fungerar när någon anländer tidigt eller stannar längre.",
         "path": "/blog/discreet-custom-bench-guest-room",
         "cover": "/static/journal/discreet-custom-bench-guest-room.webp"
+      },
+      {
+        "slug": "aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "title": "Extruderad aluminium vs. svetsat stål vs. massivt trä för måttbeställda BDSM-möbler",
+        "group": "materials",
+        "summary": "Jämför extruderade aluminiumprofiler, svetsat konstruktionsstål och massivt lövträ vad gäller vikt, korrosionsbeständighet, modularitet, flatpack-frakt och reparerbarhet innan du beställer måttbeställda BDSM-möbler.",
+        "path": "/blog/aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "cover": "/static/journal/aluminum-vs-steel-vs-wood-bdsm-furniture.webp"
+      },
+      {
+        "slug": "discreet-hidden-bdsm-furniture-apartments",
+        "title": "Diskreta och väl dolda måttbeställda BDSM-möbler för lägenheter",
+        "group": "personal",
+        "summary": "Så planerar du diskreta BDSM-bänkar, stolar, queening-pallar, speglar och himmelssängar för dubbla användningsområden som klarar siktlinjetestet från dörröppningen i moderna lägenheter och delade hem.",
+        "path": "/blog/discreet-hidden-bdsm-furniture-apartments",
+        "cover": "/static/journal/discreet-hidden-bdsm-furniture-apartments.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-shipping-cbm-access-guide",
+        "title": "Guide till frakt, emballering, CBM och leveransåtkomst för måttbeställda BDSM-möbler",
+        "group": "professional",
+        "summary": "Lär dig beräkna fraktvolym (CBM), jämföra flyg- och sjöfrakt, kontrollera frihöjd och bredd i dörröppningar och hissar samt förbereda diskret internationell leverans av måttbeställda aluminiummöbler.",
+        "path": "/blog/custom-bdsm-furniture-shipping-cbm-access-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-shipping-cbm-access-guide.webp"
+      },
+      {
+        "slug": "commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "title": "Kravspecifikation för BDSM-möbler i kommersiella lekrum, studior och boutiquehotell",
+        "group": "professional",
+        "summary": "En teknisk upphandlingsspecifikation för inredningsarkitekter, boutiquehotell, fotostudior och kommersiella lokaler som beställer hållbara, rengöringsvänliga och måttbeställda BDSM-möbler i aluminium.",
+        "path": "/blog/commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "cover": "/static/journal/commercial-dungeon-studio-hotel-furniture-spec-guide.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "title": "Kostnadsuppdelning för specialtillverkade BDSM-möbler: Material, konstruktion, emballering och guide för offertjämförelse",
+        "group": "professional",
+        "summary": "Förstå vad som faktiskt styr priset på specialtillverkade BDSM-möbler i strängpressad aluminium – från 4040- kontra 8080-profiler, anodisering, klädsel och provtagning till ISPM-15-exportemballering, fraktvolym i CBM och rättvisande offertjämförelse.",
+        "path": "/blog/custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-cost-breakdown-quote-guide.webp"
       }
     ],
     "groups": {
@@ -5111,7 +10751,7 @@ export default {
         "title": "Internationell frakt",
         "details": [
           "Internationella försändelser har korrekta tullhandlingar enligt gällande import- och exportkrav.",
-          "Vi deklarerar de faktiska varorna. Du står för tullklarering, tullavgifter och skatter."
+          "Vi deklarerar varorna korrekt. Den skriftliga offerten anger vem som ansvarar för importklarering, tull och skatter."
         ]
       },
       "support": {
@@ -5166,9 +10806,13 @@ export default {
         "Transport och lokal godkännande följer leverans. Rapportera eventuella problem omedelbart med orderreferensen."
       ]
     },
-    "shipping": "Vi ordnar bara transporten. Du ansvarar för tullklarering, tullavgifter, skatter, inbärning och montering.",
+    "shipping": "Vid standardfrakt ansvarar du för importklarering, tull och skatter. På vissa rutter erbjuder vi DDP och tar hand om klarering, tull och importskatter. Lossning, inbärning och montering ingår bara vid skriftlig överenskommelse.",
     "shipping_intro": "Skicka din stad, land, postnummer och kvantitet. Vi kontrollerar transportörernas tillgänglighet, mått på förpackningen, fraktkostnader och överlämningsplats innan beställningen är klar.",
     "shipping_steps": [
+      [
+        "Kan ni leverera med tull och skatter inkluderade?",
+        "DDP-offerten anger leveransplatsen, vem som är importör och vilka kostnader som ingår. Lägg inte till tull eller importskatt igen."
+      ],
       [
         "Skapa en packlista.",
         "Se till att inkludera skyddsvinklar, fyllnadsmaterial och förpackningslådor. Begär varje paketnummer, utsida mått, brutto vikt och antal. Använd uppskattningar för planering och bekräftade packningsantal för bokning."
@@ -5248,11 +10892,1032 @@ export default {
     },
     "blank": "Tom PDF-mall",
     "schedule": "Hämta kalkylblad",
-    "fit_advice": "En läkare i vårt team ger formgivarna råd under designarbetet."
+    "fit_advice": "En läkare i vårt team ger formgivarna råd under designarbetet.",
+    "open_plans": [
+      {
+        "id": "foldable-4040-stealth-bench",
+        "title": "Hopfällbar diskret 4040-bänk",
+        "summary": "Öppen ritning #01: byggspecifikation, 4040-aluminiumstycklista med 26 artiklar, hålkoordinater i millimeter och utskrivbar monteringsmanual i PDF för en hopfällbar diskret bänk (1200 x 560 x 480 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/foldable-4040-stealth-bench",
+        "markdown_path": "/open-plans/foldable-4040-stealth-bench.md",
+        "hero_image": "/static/open-plans/foldable-4040-stealth-bench/01-incline.webp",
+        "dimensions": "1200 x 560 x 480 mm (folded 175 mm)",
+        "backrest_angles": "0 / 15 / 30 / 45 deg",
+        "anchor_points": "8 x DIN 580 M8",
+        "bom_count": 26,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Ladda ner konstruktionsmanual (PDF)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Ladda ner Excel-stycklista (.xlsx)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Ladda ner CSV-kaplista (.csv)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A1",
+            "name": "Längsgående sidobalkar",
+            "spec": "4040 kraftig 6063-T5/T6 svarteloxerad, gods >= 2.2 mm",
+            "size": "1200",
+            "qty": "2",
+            "note": "Förladda 18 st M8 T-spårsmuttrar per skena före ändlock"
+          },
+          {
+            "code": "A2",
+            "name": "Huvudramens tvärbalkar",
+            "spec": "4040 kraftig svarteloxerad",
+            "size": "260",
+            "qty": "3",
+            "note": "Monteras vid X = 60, 430, 1140 mm"
+          },
+          {
+            "code": "A3",
+            "name": "Försänkt central kuggstångsbärare",
+            "spec": "2020 svarteloxerad aluminium",
+            "size": "670",
+            "qty": "1",
+            "note": "Plan med A1 undersida mellan X = 430 och 1140 mm"
+          },
+          {
+            "code": "B1",
+            "name": "Breda tippsäkra golvbasbalkar",
+            "spec": "4040 kraftig svarteloxerad",
+            "size": "560",
+            "qty": "2",
+            "note": "Främre och bakre golvfot för sidostabilitet"
+          },
+          {
+            "code": "B2",
+            "name": "Vertikala benpelare",
+            "spec": "4040 kraftig svarteloxerad",
+            "size": "300",
+            "qty": "4",
+            "note": "Centrumavstånd 300 mm; översida bär under A1"
+          },
+          {
+            "code": "B3",
+            "name": "Benportalens övre tvärstag",
+            "spec": "4040 kraftig svarteloxerad",
+            "size": "260",
+            "qty": "2",
+            "note": "Monteras 40 mm under ovankant på B2-pelare"
+          },
+          {
+            "code": "C1-BAR",
+            "name": "Främre ankelrullestång",
+            "spec": "Ø 25 x 2.0 mm rostfritt eller svartlackerat stålrör",
+            "size": "420",
+            "qty": "1",
+            "note": "Löstagbar främre rulle monterad vid H = 180 mm"
+          },
+          {
+            "code": "C1-FOAM",
+            "name": "Ankelrulledynor i NBR",
+            "spec": "Svart slutencelligt NBR-skum, ID 24 x OD 80 mm",
+            "size": "160",
+            "qty": "2",
+            "note": "Träs på ytterändarna av C1-BAR"
+          },
+          {
+            "code": "C2-RACK",
+            "name": "Försänkt 3-läges kuggstång i stål",
+            "spec": "6 mm pulverlackerat stål, 3 dalar och 4 kammar",
+            "size": "340 x 36 x 6",
+            "qty": "1",
+            "note": "Kammarnas toppar ligger minst 20 mm under A1 ovankant"
+          },
+          {
+            "code": "C2-ARM",
+            "name": "Dubbel plattstålsstötta för ryggstöd",
+            "spec": "Två 20 x 4 mm plattstål med Ø 12 mm rostfri sprint",
+            "size": "260",
+            "qty": "1",
+            "note": "Hopfälld höjd 16 mm med låssprint med dragring"
+          },
+          {
+            "code": "C2-BRKT",
+            "name": "Gaffelbeslag för ryggstödsled",
+            "spec": "4 mm pulverlackerad U-profil i stål",
+            "size": "90 x 50 x 32",
+            "qty": "1",
+            "note": "Skruvas fast i P1 vid u = 360 mm, v = +/-18 mm"
+          },
+          {
+            "code": "D1",
+            "name": "Fällbara diagonala benlåsstag",
+            "spec": "5 mm pulverlackerat plattstål, 240.0 mm hålavstånd",
+            "size": "270 x 25 x 5",
+            "qty": "4",
+            "note": "Nedre led på B2; övre stjärnvred på A1"
+          },
+          {
+            "code": "T1",
+            "name": "Dolt förvaringstråg under sitsen",
+            "spec": "1.5 mm pulverlackerat stål- eller aluminiumtråg",
+            "size": "310 x 250 x 35",
+            "qty": "1",
+            "note": "Hänger i bakre facket under magnetsitsen P2"
+          },
+          {
+            "code": "P1",
+            "name": "Vinklingsbar ryggstödsdyna",
+            "spec": "18 mm björkplywood, 50 mm 45D-skum, svart läder",
+            "size": "720 x 340 x 68",
+            "qty": "1",
+            "note": "Montera M6 islagsmuttrar före klädsel"
+          },
+          {
+            "code": "P2",
+            "name": "Löstagbar magnetisk sittdyna",
+            "spec": "18 mm björkplywood, 50 mm 45D-skum, svart läder",
+            "size": "400 x 340 x 68",
+            "qty": "1",
+            "note": "Monteras vid X = 20 till 420 mm med fyra magneter"
+          },
+          {
+            "code": "HW-CORN40",
+            "name": "4040 kraftiga hörnvinklar",
+            "spec": "Svarteloxerad gjuten aluminium med M8-skruv",
+            "size": "40 x 40",
+            "qty": "24",
+            "note": "12 st för huvudram och 12 st för benportaler"
+          },
+          {
+            "code": "HW-CORN20",
+            "name": "2020 hörnvinklar för A3",
+            "spec": "Svarteloxerade 2020-vinkelfästen med skruvar",
+            "size": "20 x 20",
+            "qty": "4",
+            "note": "Fäster A3-bäraren mot A2-tvärbalkarna"
+          },
+          {
+            "code": "HW-HINGE",
+            "name": "4040 kraftiga fällgångjärn",
+            "spec": "4040 gångjärn i svart zinklegering eller stål",
+            "size": "40 x 40",
+            "qty": "4",
+            "note": "Innerkanter vid X = 120 och X = 1080 mm"
+          },
+          {
+            "code": "HW-BACKH",
+            "name": "3-tums rostfria ryggstödsgångjärn",
+            "spec": "304 rostfritt stål, 3.0 mm blad, mattsvart",
+            "size": "75 x 50 x 3",
+            "qty": "2",
+            "note": "Förenar bakkant på P1 med A2 vid X = 440 mm"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "Förlängda M8 T-spårsmuttrar",
+            "spec": "20 mm glidmutter i kolstål för spår 8",
+            "size": "M8 x 20",
+            "qty": "52",
+            "note": "36 st förladdade i A1-skenor plus 16 st för ben"
+          },
+          {
+            "code": "HW-KNOB",
+            "name": "M8 låsvred med stjärngrepp",
+            "spec": "Svart nylonvred med M8 x 25 rostfri gängstång",
+            "size": "M8 x 25",
+            "qty": "4",
+            "note": "Lossa två varv för verktygslös hopfällning av ben"
+          },
+          {
+            "code": "HW-BOLT",
+            "name": "Skruvsats insex klass 8.8",
+            "spec": "Svartoxiderade ISO 4762 M8- och M6-skruvar med brickor",
+            "size": "M8 / M6",
+            "qty": "1",
+            "note": "Inkluderar fyra M8 låsmuttrar och ledhylsor"
+          },
+          {
+            "code": "HW-EYE",
+            "name": "Smidda M8 öglebultar",
+            "spec": "304 rostfritt DIN 580 med nylonbrickor",
+            "size": "M8",
+            "qty": "8",
+            "note": "Fyra på A1-skenor och fyra i ändarna av B1-fötter"
+          },
+          {
+            "code": "HW-MAG",
+            "name": "Försänkta neodymmagneter",
+            "spec": "N52 Ø 20 x 4 mm magneter med stålbrickor",
+            "size": "20 x 4",
+            "qty": "4",
+            "note": "Håller P2-sittdynan på plats utan synliga lås"
+          },
+          {
+            "code": "HW-FOOT",
+            "name": "Ledbara ställfötter med gummifot",
+            "spec": "M8 gängad spindel med Ø 40 mm gummidyna",
+            "size": "M8 x 40",
+            "qty": "4",
+            "note": "Monteras under B1-ändar vid L = 40 och 520 mm"
+          },
+          {
+            "code": "HW-TRIM",
+            "name": "Spårtäcklister och 4040-ändlock",
+            "spec": "6 m svart 8 mm PVC-spårlist och 10 ändlock",
+            "size": "40 x 40",
+            "qty": "1",
+            "note": "Täck alla hudberörda spår och öppna ändar"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 60, 430, 1140 mm",
+            "detail": "Inre spår: A2-tvärbalkar och hörnvinklar"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 150, 350 mm",
+            "detail": "Inre spår: flänsar för dolt förvaringstråg T1"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 120, 1080 mm",
+            "detail": "Undre spår: 4040 inåtfällbara bengångjärn"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 269.5, 930.5 mm",
+            "detail": "Yttre spår: D1 stjärnvredslås för 240.0 mm stag"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 300, 860 mm",
+            "detail": "Yttre spår: övre DIN 580 M8 öglebultar"
+          },
+          {
+            "component": "A3 + C2",
+            "coords": "X = 640, 740, 840 mm",
+            "detail": "Kuggdalar för 45, 30 och 15 grader; försänkta 20 mm"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 130, 430 mm",
+            "detail": "Övre spår: B2-benpelare med 300 mm centrumavstånd"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 35, 525 / 40, 520 mm",
+            "detail": "Övre spår: nedre M8 öglebultar; undre spår: ställfötter i gummi"
+          },
+          {
+            "component": "B2 (x4)",
+            "coords": "H = 150 / 260 mm",
+            "detail": "Yttre spår: D1 nedre ledpunkt; inre spår: B3 tvärstag"
+          },
+          {
+            "component": "P1-skiva",
+            "coords": "u = 360, v = +/-18 mm",
+            "detail": "Fyra M6 islagsmuttrar för C2-gaffelbeslag"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Förladda 18 st M8 T-spårsmuttrar i varje A1-skena",
+            "details": "Innan du monterar tvärbalkar eller ändlock skjuter du in alla 18 förlängda 20 mm M8 T-spårsmuttrarna i varje A1-skena (8 inre, 4 yttre, 4 undre, 2 övre) och fixerar ungefärligt läge med maskeringstejp."
+          },
+          {
+            "step": 2,
+            "title": "Montera huvudramen och den försänkta A3-kuggstången",
+            "details": "Skruva fast A1-skenorna i de tre A2-tvärbalkarna vid X = 60, 430 och 1140 mm och kontrollmät diagonalerna inom 1.5 mm. Montera 2020-bäraren A3 i jämnhöjd med undersidan av A1 och skruva fast den 6 mm kuggstången i stål."
+          },
+          {
+            "step": 3,
+            "title": "Bygg båda 560 mm benportalerna",
+            "details": "Montera två 300 mm B2-pelare på varje 560 mm B1-fotbalk med 300 mm centrumavstånd, lägg till B3-tvärstag 40 mm under ovankanten och montera ställfötter samt nedre öglebultar."
+          },
+          {
+            "step": 4,
+            "title": "Montera fällgångjärn och 45-graders D1-låsstag",
+            "details": "Fäst fyra 4040-fällgångjärn vid X = 120 och X = 1080 mm, applicera 1 mm silikondynor på B2-topparna, ställ pelarna jämnt under A1 och lås de fyra 240.0 mm D1-stagen med stjärnvred."
+          },
+          {
+            "step": 5,
+            "title": "Montera ryggstödets islagsmuttrar, gångjärn och dubbla stötta",
+            "details": "Pressa in M6 islagsmuttrar i P1-plywoodryggen före klädsel. Skruva fast de två 3-tums gångjärnen i A2 vid X = 440 mm, bulta fast C2-gaffelbeslaget och den dubbla stöttan, lägg i tråget T1 och placera magnetsitsen P2."
+          },
+          {
+            "step": 6,
+            "title": "Slutför med ankelrulle, förankringsbultar och täcklister",
+            "details": "Montera den löstagbara skumrullen C1 vid H = 180 mm, dra åt alla åtta M8 öglebultar minst 10 mm djupt med nylonbrickor, tryck in 8 mm PVC-lister i exponerade spår och snäpp fast alla 10 ändlock."
+          }
+        ]
+      },
+      {
+        "id": "8080-9-ring-portal-gantry",
+        "title": "8080-portalram med 9 ringar",
+        "summary": "Öppen ritning #02: byggspecifikation, 16-postig stycklista för EU 8080-aluminium, kapplan för 2 x 6000 mm stänger, gerings- och spårkoordinater i millimeter samt utskriftsvänlig PDF-monteringsmanual för en portalram med 9 ringar (2080 x 833.1 x 2140 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/8080-9-ring-portal-gantry",
+        "markdown_path": "/open-plans/8080-9-ring-portal-gantry.md",
+        "hero_image": "/static/open-plans/8080-9-ring-portal-gantry/01-living-room.webp",
+        "dimensions": "2080 x 833.1 x 2140 mm (2144 mm w/ 4 mm caps)",
+        "clear_opening": "1920 x 2060 mm",
+        "anchor_points": "9 x DIN 580 M8 (Slot 10 may use M10)",
+        "bom_count": 16,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Ladda ner konstruktionsmanual (PDF)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Ladda ner Excel-stycklista (.xlsx)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Ladda ner CSV-kaplista (.csv)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A",
+            "name": "Överbalk",
+            "spec": "EU 8080 kraftig 6063-T5/T6 svartanodiserad, gods >= 3.0 mm, Slot 8",
+            "size": "1920.0",
+            "qty": "1",
+            "note": "90-graders rätvinkliga kapningar (+/-0.5 mm); förladda 17 T-spårsmuttrar"
+          },
+          {
+            "code": "B",
+            "name": "Vertikala stolpar",
+            "spec": "EU 8080 kraftig 6063-T5/T6 svartanodiserad, Slot 8",
+            "size": "2060.0",
+            "qty": "2",
+            "note": "90-graders rätvinkliga kapningar (+/-0.5 mm); förladda 20 T-spårsmuttrar per stolpe"
+          },
+          {
+            "code": "C",
+            "name": "Fotbalkar",
+            "spec": "EU 8080 kraftig 6063-T5/T6 svartanodiserad, Slot 8",
+            "size": "833.1",
+            "qty": "2",
+            "note": "90-graders rätvinkliga kapningar; i liv med E-spetsar; 12 T-spårsmuttrar per fot"
+          },
+          {
+            "code": "D",
+            "name": "Övre diagonalsträvor",
+            "spec": "EU 8080 kraftig 6063-T5/T6 svartanodiserad, Slot 8",
+            "size": "652.1 L / 492.1 S",
+            "qty": "2",
+            "note": "Spegelvänd 45-graders gering (+/-0.2 deg); katet 348.0 mm; 4 T-spårsmuttrar per st"
+          },
+          {
+            "code": "E",
+            "name": "Nedre diagonalsträvor",
+            "spec": "EU 8080 kraftig 6063-T5/T6 svartanodiserad, Slot 8",
+            "size": "532.5 L / 372.5 S",
+            "qty": "4",
+            "note": "Spegelvänd 45-graders gering (+/-0.2 deg); katet 263.4 mm; 4 T-spårsmuttrar per st"
+          },
+          {
+            "code": "F",
+            "name": "90-graders dubbelspåriga vinkelkonsoler",
+            "spec": "Pressgjuten svart 8-hålskonsol i aluminium, 40 mm delning, Slot 8-styrklackar",
+            "size": "80 x 80 x 78",
+            "qty": "6",
+            "note": "2 upptill + 4 vid fot; 8 skruvar per konsol (48 totalt); 9 till 11 mm fläns"
+          },
+          {
+            "code": "G",
+            "name": "45-graders spetsvinkelkonsoler",
+            "spec": "8080 45-graders 4-hålskonsol (eller 24 x 4040 45-graders 2-hålskonsol monterade i par)",
+            "size": "85 x 85 x 78",
+            "qty": "12",
+            "note": "12 spetsiga hörn; 4 skruvar per hörn (48 totalt); skruv >= 55 mm från spets"
+          },
+          {
+            "code": "H1",
+            "name": "Skruvar för 90-graderskonsol",
+            "spec": "Svart ISO 4762 insexskruv i hållfasthetsklass 10.9/8.8",
+            "size": "M8 x 20",
+            "qty": "48",
+            "note": "För 9 till 11 mm gjutna F-flänsar; utstick <= 11.0 mm"
+          },
+          {
+            "code": "H2",
+            "name": "Skruvar för 45-graderskonsol",
+            "spec": "Svart ISO 4762 insexskruv i hållfasthetsklass 10.9/8.8",
+            "size": "M8 x 16",
+            "qty": "48",
+            "note": "För 6 till 8 mm strängpressade G-flänsar; förhindrar bottning i spårbotten"
+          },
+          {
+            "code": "H3",
+            "name": "Bricksatser för konsoler",
+            "spec": "Svart kolstål DIN 125 planbricka + DIN 127 fjäderbricka",
+            "size": "M8 (OD16 x 1.6)",
+            "qty": "96",
+            "note": "En planbricka plus en fjäderbricka per konsolskruv"
+          },
+          {
+            "code": "N1",
+            "name": "Kraftiga inskjutbara T-spårsmuttrar",
+            "spec": "Förlängd inskjutbar T-spårsmutter i kolstål, 20 till 22 mm, Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "105",
+            "note": "96 konsolmuttrar + 9 ögleskruvsmuttrar = exakt 105 (beställ 115 för reserv)"
+          },
+          {
+            "code": "J1",
+            "name": "Smidda ögleskruvar",
+            "spec": "Smidd sluten ögleskruv DIN 580 i rostfritt stål 304 (Slot 10 kan använda M10)",
+            "size": "M8 x 16-18",
+            "qty": "9",
+            "note": "5 upptill + 4 i stolpar; >= 10 mm gängingrepp; inga bockade trådringar"
+          },
+          {
+            "code": "J2",
+            "name": "Stora karosseribrickor",
+            "spec": "Kraftig karosseribricka DIN 9021 i rostfritt stål 304",
+            "size": "M8 (OD24 x 2.0)",
+            "qty": "9",
+            "note": "Överbryggar 8.2 mm spårläppar för att fördela last och skydda ytbehandlingen"
+          },
+          {
+            "code": "J3",
+            "name": "Injusteringsschims-sats",
+            "spec": "Precisionsschims i rostfritt stål 304 (18 x 0.5 mm + 18 x 1.0 mm)",
+            "size": "M8 (OD18)",
+            "qty": "1 set",
+            "note": "Riktar alla 9 ögleskruvar strikt vertikalt vid fullt åtdragningsmoment"
+          },
+          {
+            "code": "K",
+            "name": "Kvadratiska ändlock 8080",
+            "spec": "Svart intryckbart ändlock i PA66-nylon med 4.0 mm fläns, Slot 8",
+            "size": "80 x 80 x 4",
+            "qty": "6",
+            "note": "2 stolptoppar + 4 fotändar; monteras sist efter alla T-spårsmuttrar"
+          },
+          {
+            "code": "P",
+            "name": "Halkskyddsdynor för fötter",
+            "spec": "70A EPDM/NBR-gummilist med 3M-häftämne",
+            "size": "825 x 76 x 3",
+            "qty": "2",
+            "note": "Undersidan av båda C-fötterna; skyddar golvet och ökar friktionen"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "D · Toppsträva (x2)",
+            "coords": "Kort 492.1 / Lång 652.1 mm",
+            "detail": "Spegelvända 45-graders kapningar; inre katetmått 348.0 mm; lämnar 997.8 mm fri spännvidd på A"
+          },
+          {
+            "component": "E · Bottensträva (x4)",
+            "coords": "Kort 372.5 / Lång 532.5 mm",
+            "detail": "Spegelvända 45-graders kapningar; inre katetmått 263.4 mm; yttre spetsar i liv med C-ändar"
+          },
+          {
+            "component": "Toppringar #1-#5",
+            "coords": "X = 192, 576, 960, 1344, 1728 mm",
+            "detail": "Överbalk A främre övre spår (Z = 2120 mm); jämn 384 mm delning centrerad vid 960.0 mm"
+          },
+          {
+            "component": "Stolpringar (x4)",
+            "coords": "Z = 520, 1695 mm från golv",
+            "detail": "Stolpar B främre inre spår (440 / 1615 mm över C-ovansida); 63.5 mm fritt över E-spets"
+          },
+          {
+            "component": "A · Förladdning T-spårsmuttrar (17)",
+            "coords": "Undre 6+6 / Främre övre 5",
+            "detail": "Undre spår: L-Fx2, L-Gx1, R-Gx1, R-Fx2; främre övre spår: 5 muttrar för ögleskruvar"
+          },
+          {
+            "component": "B · Förladdning T-spårsmuttrar (40)",
+            "coords": "20 per stolpe (6+6+3+5)",
+            "detail": "Främre inre spår nedifrån och upp MÅSTE vara Fx2 -> Gx1 -> Nedre ring -> Övre ring"
+          },
+          {
+            "component": "C · Förladdning T-spårsmuttrar (24)",
+            "coords": "12 per fot (6 per övre spår)",
+            "detail": "Övre spår framifrån och bakåt: Fram Gx1, Fram Fx2, Bak Fx2, Bak Gx1"
+          },
+          {
+            "component": "D & E · Förladdning T-spårsmuttrar (24)",
+            "coords": "4 per sträva (2 per kortsidans spår)",
+            "detail": "En T-spårsmutter vid varje 45-gradersände för spetsvinkelkonsol G; skruv >= 55 mm från spets"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Provkapa spillbit och kontrollera skruvdjup",
+            "details": "Kapa ett 90-gradersblock och en 45-graders provbit från stång #2:s ~938 mm spillbit. Provdra F med M8 x 20 och G med M8 x 16 för att bekräfta noll glapp, inga märken i spårbotten och fri åtkomst för 6 mm insexnyckel före seriekapning av D och E."
+          },
+          {
+            "step": 2,
+            "title": "Förladda alla 105 inskjutbara T-spårsmuttrar",
+            "details": "Skjut in alla 105 kraftiga 20 till 22 mm T-spårsmuttrar i sina angivna spår och fixera med maskeringstejp. Dubbelkontrollera att båda B-stolparnas främre inre spår läses Fx2 -> Gx1 -> Nedre ring -> Övre ring nedifrån och upp."
+          },
+          {
+            "step": 3,
+            "title": "Planmontera övre portal och toppsträvor D",
+            "details": "Stöd båda B-stolparna med framsidan uppåt på fyra plana underlägg med 1920 mm innermått (2080 mm yttermått), passa in balk A i liv och montera 2 x F. Rikta in diagonaler inom 1.5 mm, märk ut 348.0 mm inre katetmått, montera 2 x D med 4 x G, momentdra alla 32 övre skruvar växelvis (18 till 22 N.m) och gör kontrollmärkning."
+          },
+          {
+            "step": 4,
+            "title": "Placera fotbalkar C och genomför kontrollerat tvåmanslyft",
+            "details": "Applicera 3 mm EPDM-dynor under båda C-fötterna, ritsa 80 mm stolpmärken kring mittpunkten (416.55 +/- 40 mm) och rikta in C parallellt med 2000.0 mm centrumavstånd. Lyft med två personer den ~39 kg tunga övre portalen på C, sätt tillfälliga tippstöd och dra åt 4 x F lätt."
+          },
+          {
+            "step": 5,
+            "title": "Montera 4 x bottensträvor E och slutdra fotbasen",
+            "details": "Märk ut 263.4 mm uppåt längs stolparnas fram- och baksida samt längs ovansidan av C. Montera alla 4 x E-strävor (nedre långkantens spetsar i liv med C-ändarna) med 8 x G. Kontrollera lodrätthet inom 1.5 mm/m och noll gungning i fötterna, momentdra alla 64 bottenskruvar växelvis, gör kontrollmärkning och ta sedan bort stöden."
+          },
+          {
+            "step": 6,
+            "title": "Rikta in 9 ögleskruvar och tryck fast 6 ändlock",
+            "details": "Centrera toppring #3 vid X = 960.0 mm, placera #1/#2/#4/#5 med 384 mm delning och sätt stolpringarna vid Z = 520 och 1695 mm. Använd OD24 x 2.0 mm karosseribrickor samt 0.5 och 1.0 mm justeringsschims så att varje ring låser vertikalt vid fullt moment (>= 10 mm gängingrepp). Knacka dit alla 6 ändlock sist."
+          }
+        ]
+      },
+      {
+        "id": "five-piece-aluminum-suite",
+        "title": "Fem möbler i aluminium",
+        "summary": "Knäbänken och den låga ramen står framför X-ramen, vitrinskåpet och läderfåtöljen. De fem möblerna i svart aluminium har en gemensam lista med 47 poster. Bilderna är illustrationer. Låt en fackperson kontrollera väggfästen, stabilitet och laster före tillverkning. Ingen maxlast anges.",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/five-piece-aluminum-suite",
+        "markdown_path": "/open-plans/five-piece-aluminum-suite.md",
+        "hero_image": "/static/open-plans/five-piece-aluminum-suite/01-main-hall.webp",
+        "dimensions": "F01 1240 × 560 × 540 mm / F12 1100 × 840 × 920 mm / F07 1440 × 1760 × 85 mm / F06 900 × 420 × 2100 mm / F08 830 × 820 × 1020 mm",
+        "bom_count": 47,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Ladda ner konstruktionsmanual (PDF)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Ladda ner Excel-stycklista (.xlsx)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Ladda ner CSV-kaplista (.csv)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "F01-A",
+            "name": "Bottenskenor",
+            "spec": "EU 4040 heavy black, wall ≥2.2 mm, Slot 8",
+            "size": "1160.0 mm",
+            "qty": "2",
+            "note": "F01 Continuous from front 40 mm cube to rear (40+1160 = 1200 mm)"
+          },
+          {
+            "code": "F01-B",
+            "name": "Dynskenor",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "640.0 mm",
+            "qty": "4",
+            "note": "F01 Two outer and two inner rails, 140 mm apart, under the 200 mm pads."
+          },
+          {
+            "code": "F01-C",
+            "name": "Ben",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "392.0 mm",
+            "qty": "4",
+            "note": "F01 40 + 392 + 40 = 472 mm. Add 68 mm upholstery for an overall height of 540 mm."
+          },
+          {
+            "code": "F01-D",
+            "name": "Främre stolpar",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "140.0 mm",
+            "qty": "2",
+            "note": "F01 Between front bottom & top 3-way cubes (40+140+40 = 220 mm)"
+          },
+          {
+            "code": "F01-E",
+            "name": "Sidoskenor",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "440.0 mm",
+            "qty": "4",
+            "note": "F01 2 upper saddle side rails + 2 mid-height side tie rails"
+          },
+          {
+            "code": "F01-F",
+            "name": "Tvärbalkar",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "480.0 mm",
+            "qty": "7",
+            "note": "F01 4 floor + 1 front-top + 2 top saddle (40+480+40 = 560.0 mm wide)"
+          },
+          {
+            "code": "F01-K",
+            "name": "Snedstöd",
+            "spec": "EU 4040 black, 45° mitered lower end",
+            "size": "240.0 mm",
+            "qty": "2",
+            "note": "F01 45° risers from mid cross-frame up to angled knee bolsters"
+          },
+          {
+            "code": "CONN-3WAY",
+            "name": "Hörnkuber",
+            "spec": "Die-cast black aluminum 40×40×40 mm + cover cap",
+            "size": "40×40×40 mm",
+            "qty": "8",
+            "note": "F01 4 front corners + 4 top saddle corners (M8 end-tap core bores)"
+          },
+          {
+            "code": "CONN-XPLT",
+            "name": "Kryssplattor",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Outer mid-height 4-way junctions (F01-B × F01-C × F01-E)"
+          },
+          {
+            "code": "CONN-TPLT",
+            "name": "T-plattor",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×80×6 mm",
+            "qty": "4",
+            "note": "F01 2× rear-mid T-joints + 2× lower-mid leg-to-base T-joints"
+          },
+          {
+            "code": "CONN-LPLT",
+            "name": "L-plattor",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Rear-bottom corners locking rear F01-C onto continuous F01-A"
+          },
+          {
+            "code": "CONN-GUS90",
+            "name": "Förstärkningsbeslag",
+            "spec": "Die-cast black aluminum w/ Slot-8 tabs",
+            "size": "40×40×38 mm",
+            "qty": "28",
+            "note": "F01 20 for crossbars/frame + 8 for the 2 inner shin rails F01-B"
+          },
+          {
+            "code": "CONN-GUS45",
+            "name": "Vinkelbeslag",
+            "spec": "Extruded black 4040 45° bracket",
+            "size": "45° · 4040",
+            "qty": "4",
+            "note": "F01 Base of both F01-K knee-bolster struts (2 per strut)"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "T-muttrar",
+            "spec": "20 mm carbon steel slide-in T-nut, EU Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "104 (115)",
+            "note": "F01 10 X-plt + 20 T-plt + 10 L-plt + 56 gussets + 8 45° = 104 exact Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-16",
+            "name": "Insexskruvar",
+            "spec": "ISO 4762 Grade 10.9 black oxide + DIN 125 washers",
+            "size": "M8 × 16",
+            "qty": "104 (115)",
+            "note": "F01 Confirm bolt engagement with the actual plate and slot stack before ordering. Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-CSK",
+            "name": "Försänkta skruvar",
+            "spec": "ISO 10642 black countersunk M8×25",
+            "size": "M8 × 25 CSK",
+            "qty": "24",
+            "note": "F01 3 bolts per 3-way cube (tap profile center bores M8×25 deep)"
+          },
+          {
+            "code": "F01-P1",
+            "name": "Sadeldyna",
+            "spec": "18 mm ply + 50 mm 50D foam + black leather + red piping",
+            "size": "560×540×68 mm",
+            "qty": "1",
+            "note": "F01 Bolts to top saddle rails via 6× M6×25 + M6 pronged T-nuts"
+          },
+          {
+            "code": "F01-P2",
+            "name": "Smalbensdynor",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather + red piping",
+            "size": "640×200×68 mm",
+            "qty": "2",
+            "note": "F01 Dual-rail support (160 mm center gap). 8× M6×25 + pronged nuts"
+          },
+          {
+            "code": "F01-P3",
+            "name": "Knädynor",
+            "spec": "18 mm ply + 45 mm 45D foam + black leather + red piping",
+            "size": "240×180×63 mm",
+            "qty": "2",
+            "note": "F01 Bolts to F01-K top ends via 40×80 L-plates + M6 pronged nuts"
+          },
+          {
+            "code": "F12-A",
+            "name": "Bottenskenor",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1100 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-B",
+            "name": "Tvärbalkar",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "760 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-C",
+            "name": "Stolpar",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "880 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-D",
+            "name": "Dynskenor",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1020 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PLT",
+            "name": "L-plattor",
+            "spec": "Black steel/alu, bolts centered on T-slot",
+            "size": "120×120×6 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-GUS",
+            "name": "Förstärkningsbeslag",
+            "spec": "Die-cast black aluminum, Slot 8",
+            "size": "40×40×38 mm",
+            "qty": "16",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PAD",
+            "name": "Bänkdyna",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather",
+            "size": "920×320×68 mm",
+            "qty": "1",
+            "note": "F12"
+          },
+          {
+            "code": "F12-CUFF",
+            "name": "Lädermanschetter",
+            "spec": "2× Ø110 mm + 2× Ø65 mm + OD24 washers",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F12"
+          },
+          {
+            "code": "F12-HW",
+            "name": "Beslagssats",
+            "spec": "62 exact (order 70) M8 T-nuts, 52 exact (order 60) M8×16, 6× M6×25+pronged nuts, 6× caps, 6× feet",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F12 Confirm the hardware count against the final joint layout before purchase."
+          },
+          {
+            "code": "F07-A",
+            "name": "Diagonalbalk",
+            "spec": "EU 4080 heavy black, Slot 8",
+            "size": "2150.0 mm",
+            "qty": "1",
+            "note": "F07"
+          },
+          {
+            "code": "F07-B",
+            "name": "Delade armar",
+            "spec": "EU 4080 heavy black, Slot 8 (tucked under hub plates)",
+            "size": "1020.0 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HUB",
+            "name": "Mittplattor",
+            "spec": "6 mm black steel (front + back pair)",
+            "size": "220×220×6 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-PLT",
+            "name": "Väggplattor",
+            "spec": "8 mm black steel, 4× Ø11 mm holes",
+            "size": "180×180×8 mm",
+            "qty": "4",
+            "note": "F07"
+          },
+          {
+            "code": "F07-CUFF",
+            "name": "Lädermanschetter",
+            "spec": "4× leather cuffs w/ buckles & D-rings",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HW",
+            "name": "Beslagssats",
+            "spec": "16× M10×80 anchors, 8× M8×65 Gr 10.9 + nyloc nuts, 16× M8×20, 16× M8 T-nuts, 4× 4080 caps",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F07 Reference only. Have the wall, fixings and hub reviewed for the intended loads."
+          },
+          {
+            "code": "F06-A",
+            "name": "Stolpar",
+            "spec": "EU 3030 black, Slot 8",
+            "size": "2040.0 mm",
+            "qty": "4",
+            "note": "F06"
+          },
+          {
+            "code": "F06-B",
+            "name": "Tvärbalkar",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "840.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-C",
+            "name": "Sidoskenor",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "360.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-CONN",
+            "name": "Kopplingssats",
+            "spec": "8× 3030 3-way cubes + 24× M6×20 CSK + 32× 3030 cast 90° gussets + 72× M6 T-nuts & M6×12",
+            "size": "3030 Slot-8",
+            "qty": "1 kit",
+            "note": "F06 Confirm anti-tip fittings separately. The manual also specifies two upper wall brackets."
+          },
+          {
+            "code": "F06-WOOD",
+            "name": "Hyllor och lådor",
+            "spec": "5× 18 mm shelves (838×358), 1× 18 mm divider, 2× drawers (385×340×180) + 350 mm slides, 6 mm back",
+            "size": "Walnut",
+            "qty": "1 set",
+            "note": "F06"
+          },
+          {
+            "code": "F06-LED",
+            "name": "Belysning och stång",
+            "spec": "5× 820 mm black diffuser channels + 24V COB + 60W PSU + Ø16 rod + 8× hooks",
+            "size": "24V 2700K",
+            "qty": "1 kit",
+            "note": "F06"
+          },
+          {
+            "code": "F08-A",
+            "name": "Främre stolpar",
+            "spec": "EU 4040 heavy black, Slot 8 (540+40 cube = 580 arm H)",
+            "size": "540.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-B",
+            "name": "Bakre stolpar",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "940.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-C",
+            "name": "Sidoskenor",
+            "spec": "EU 4040 heavy black, Slot 8 (40+660+40 = 740 frame D)",
+            "size": "660.0 mm",
+            "qty": "4",
+            "note": "F08"
+          },
+          {
+            "code": "F08-D",
+            "name": "Tvärbalkar",
+            "spec": "EU 4040 heavy black (40+680+40 = 760 frame W. 830 w/ pads)",
+            "size": "680.0 mm",
+            "qty": "5",
+            "note": "F08"
+          },
+          {
+            "code": "F08-X",
+            "name": "Diagonalstag",
+            "spec": "2× 760 mm + 4× 340 mm (37.1°/52.9° miters) + 2× 4 mm X-plates",
+            "size": "EU 4040",
+            "qty": "1 set",
+            "note": "F08 Confirm diagonal lengths and end treatment on a full-size template before cutting."
+          },
+          {
+            "code": "F08-CONN",
+            "name": "Kopplingssats",
+            "spec": "4× 3-way cubes + 12× M8×25 CSK, 24× 90° gussets, 8× adjustable angle brackets, 80× M8 T-nuts, 72× M8×16",
+            "size": "4040 Slot-8",
+            "qty": "1 kit",
+            "note": "F08"
+          },
+          {
+            "code": "F08-CUSH",
+            "name": "Klädsel och remmar",
+            "spec": "Seat, backrest, 2× arm pads (black leather + 45D foam) + 4× D-ring plates + harness",
+            "size": "Complete set",
+            "qty": "1 set",
+            "note": "F08"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "F01",
+            "coords": "1240 × 560 × 540 mm",
+            "detail": "Knäbänk med delade dynor"
+          },
+          {
+            "component": "F12",
+            "coords": "1100 × 840 × 920 mm",
+            "detail": "Låg ram med två tvärbalkar"
+          },
+          {
+            "component": "F07",
+            "coords": "1440 × 1760 × 85 mm",
+            "detail": "Väggmonterad X-ram"
+          },
+          {
+            "component": "F06",
+            "coords": "900 × 420 × 2100 mm",
+            "detail": "Belyst vitrinskåp"
+          },
+          {
+            "component": "F08",
+            "coords": "830 × 820 × 1020 mm",
+            "detail": "Läderfåtölj"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "F01 · Hörnkuber",
+            "details": "Kontrollera M8-gängorna i ändarna för de åtta hörnkuberna."
+          },
+          {
+            "step": 2,
+            "title": "F01 · Sidoramar",
+            "details": "Skjut in de 104 T-muttrarna innan sidoramarna stängs."
+          },
+          {
+            "step": 3,
+            "title": "F01 · Tvärbalkar",
+            "details": "Montera sju tvärbalkar och två inre skenor. Jämför diagonalerna."
+          },
+          {
+            "step": 4,
+            "title": "F01 · Dynor",
+            "details": "Montera två snedstöd och fem dynor. Kontrollera mittöppningen på 160 mm."
+          }
+        ]
+      }
+    ],
+    "open_plans_intro": "Gratis öppna konstruktionsritningar, 4040-aluminiumkaplistor, hålkoordinater och utskrivbara monteringsmanualer från Frame & Tether under CC BY-NC-SA 4.0."
   },
   "fi": {
     "products": {
       "sectioned-upholstered-bench": {
+        "subtitle": "Mittatilaustyönä pursotetusta alumiinista tehty bondage-penkki ja modulaarinen BDSM-penkki",
+        "ref_size": "1680 × 480 × 500 mm (suuntaa-antava studioviite; lopulliset mitat vahvistetaan hyväksytyssä piirustuksessa)",
+        "custom_range": "Pituus (A) 1350–2000 mm · Pehmusteen leveys 420–580 mm · Pääpehmusteen korkeus (B) 440–560 mm",
+        "profile_spec": "EU 4040 / 4080 raskas suulakepuristettu 6063-T5/T6-alumiini (seinämä ≥ 2.2 mm), mattamusta eloksoitu tai pulverimaalattu",
+        "workflow": "2D/3D-monipehmusteasettelun piirustuksen hyväksyntä → verhoilu-, hihna- ja helanäytteiden kuittaus → Foshan rungon työstö ja moniosainen verhoilu → sovitus- ja viimeistelytarkastus → neutraali litteäpakkaus- tai puulaatikkolähetys",
         "lead": "Ylhäältä erottuu sidontapenkin tunnusomainen muoto. Mustat hihnat kulkevat poikittain jokaisen pehmusteen yli leveästä keskiosasta kapeisiin sivutukiin asti.",
         "overview": "Haluatko solkien heijastavan valoa vai sulautuvan hihnoihin? Pyydä tarjoukseen erittely hihnoista ja metalliosista.",
         "story": "Tarkastele huonetta kahdesta näkökulmasta. Ovistaulu näyttää penkille rytmin, joka voi seurata seinäpaneelien tai kaappien jakoja. Lähempää tarkasteltaessa näet padien välissä olevan kehän sekä jokaisen padin ympärillä olevan kapean reunuksen. Padien lukumäärän muuttaminen vaikuttaa sekä kokonaisvaikutukseen. Pitkä keskipadi antaa silulle paikan levätä. Useita pienempiä jakoja tuovat enemmän reunoja näkyviin. Kaareva penkki tarjoaa rauhallisemman vaihtoehdon, jos huoneessa on jo vahva kuvio.",
@@ -5284,6 +11949,11 @@ export default {
         ]
       },
       "arched-upholstered-bench": {
+        "subtitle": "Hillitty mittatilaus-alumiininen spanking-penkki ja makuuhuoneen bondage-penkki",
+        "ref_size": "1320 × 440 × 520 mm (suuntaa-antava studioviite; lopulliset mitat vahvistetaan hyväksytyssä piirustuksessa)",
+        "custom_range": "Pituus (A) 1100–1600 mm · Leveys 380–520 mm · Kaaren korkeus (B) 440–580 mm",
+        "profile_spec": "EU 4040 raskas suulakepuristettu 6063-T5/T6-alumiini (seinämä ≥ 2.0 mm), kirkas satiinieloksoitu tai pulverimaalattu",
+        "workflow": "2D/3D-kaaripiirustuksen hyväksyntä → pintakäsittely- ja kaarevan uurretun verhoilunäytteen kuittaus → Foshan CNC-profiilinleikkaus ja verhoilu → mittatarkastus → neutraali vientilähetys",
         "lead": "Piiskauspenkin kaari yhdistyy sängynpäätypenkin mittasuhteisiin. Punainen tikkaus toistaa makuuhuonekuvassa näkyvän sidontaköyden väriä.",
         "overview": "Makuuhuoneeseen voi valita huomaamattoman mustan tikkauksen. Leikkihuoneessa reunaterässä voi toistua köyden tai rannemansettien punainen sävy.",
         "story": "Penkki luo huoneeseen jo valmiosti pystyasennuksen. Toinen suora reuna penkin alaosassa voi saada penkin näyttämään yhtenäisenä kokonaan. Tässä penkin verhoilu irtautuu penkin reunasta ja päättyy hieman ohuen, kirkkaan pohjan yläpuolelle. Pieni varjo niiden välissä antaa jokaiselle materiaalille oman muodon. Hienot putket seuraavat kaarevuutta molemmissa päissä. Tämä on pieni paikka tuoda väriä sängyn päällikannesta tai verhoista, ilman että väri toistuu koko penkissä.",
@@ -5315,6 +11985,11 @@ export default {
         ]
       },
       "burgundy-upholstered-chair": {
+        "subtitle": "Hillitty D/s-valtaistuintuoli ja BDSM-nojatuoli piilotetulla kahlelaatikolla",
+        "ref_size": "720 × 680 × 860 mm · Vapaa istuinleveys (A) 540 mm · Istuinkorkeus (B) 450 mm (suuntaa-antava viite)",
+        "custom_range": "Vapaa istuinleveys (A) 480–620 mm · Syvyys 620–760 mm · Istuinkorkeus (B) 410–490 mm · Mittatilattu laatikon liikevara",
+        "profile_spec": "EU 4040 tarkkuussuulakepuristettu 6063-T5/T6-alumiini (seinämä ≥ 2.0 mm), harjattu hopeaeloksoitu tai mittatilattu tumma viimeistely",
+        "workflow": "2D/3D istuin- ja laatikkovälyspiirustuksen hyväksyntä → päällisen ja rungon mallipalojen kuittaus → Foshan alumiiniliitokset, kiskojen sovitus ja verhoilu → liikeradan ja saumojen laadunvalvonta → neutraali puulaatikkolähetys",
         "lead": "Viininpunainen valtaistuin yhteisesti sovittuun D/s-rituaaliin. Kun matalan laatikon sulkee, pehmustetut rannemansetit jäävät piiloon istuimen alle.",
         "overview": "Kerro mansettien tai kaulapannan mitat solkineen. Voimme suunnitella laatikon vuorauksen ja tarvittavan väljyyden ilman kuvaa kokoelmastasi.",
         "story": "Tuoli alkoi tunnetulla ongelmalla. Pieni esine, joka kuuluu tuolin läheisyyteen, päätyy usein viereiseen pöytään. Tuolin alla oleva vetolaatikko pitää sen tuolin painon sisällä. Etupuolella on ohut alumiinireuna, joka seuraa pehmusteiden alaosaa. Vetilaatikon avaaminen paljastaa sisäverhon, joka on lähes samanvärinen kuin istuin. Kun tämä metallireuna on ohuena, on enemmän tilaa verhoiluun, mutta se rajoittaa myös, kuinka paljon tilaa esineille on. Tämä kompromissi kannattaa pohtia jo varhaisessa vaiheessa.",
@@ -5346,6 +12021,11 @@ export default {
         ]
       },
       "inset-cushion-stool": {
+        "subtitle": "Hillitty mittatilaus-alumiininen queening-jakkara ja pukeutumisjakkara irrotettavalla tyynyllä",
+        "ref_size": "460 × 460 × 470 mm · Keskusosa Ø 240 mm (suuntaa-antava studioviite)",
+        "custom_range": "Neliömäisen kannen leveys (A) 400–540 mm · Sovitettu korkeus (B) 410–510 mm · Aukko Ø 190–280 mm",
+        "profile_spec": "EU 3030 / 4040 suulakepuristettu 6063-T5/T6-alumiini (seinämä ≥ 2.0 mm), satiinihopeaeloksoitu tai mittatilattu pulverimaalattu",
+        "workflow": "2D/3D kannen ja aukon piirustuksen hyväksyntä → taitetun reunan sauma- ja vaahtomuovinäytteen kuittaus → Foshan rungon kokoonpano ja tarkkuusverhoiltu keskusosa → tulppasovituksen toleranssitarkastus → neutraali pahvilaatikkolähetys",
         "lead": "Pyöreä tyyny paikallaan jakkara näyttää peilipöydän istuimelta. Tyynyn alta paljastuu queening-jakkaralle ominainen pehmustettu aukko.",
         "overview": "Samanlainen verhoilu häivyttää irtotyynyn rajan. Vetolenkkiin voi valita tehosteväriksi mieluisan kaulapannan sävyn.",
         "story": "Pyöreen ja neliön välinen ero on selkein, kun tuolia katsotaan ylhäältä. Kaukaa huomioit ensin pehmusteisen päädyn paksuuden ja paljaana olevan alumiinin määrän. Tämä tekee tuolesta hyvän suunnitella kahdessa näkymässä. Yhdenmukainen sisäosa mahdollistaa neliön muodon korostamisen. Eri väri kiinnittää huomion keskelle. Sama koristelu voidaan käyttää sekä pyöreän että neliön kanssa, tuoden yksityiskohdan vaatehuoneesta huomattavasti pienempään tuotteeseen.",
@@ -5375,6 +12055,11 @@ export default {
         ]
       },
       "canopy-bed": {
+        "subtitle": "Mittatilaustyönä valmistettu alumiininen bondage-katosvuode ja nelipylväinen BDSM-sänky",
+        "ref_size": "2160 × 1720 × 2120 mm · Mitoitettu 1600 × 2000 mm patjaviitteen mukaan (havainnollistava mallinnus)",
+        "custom_range": "Ulkoleveys (A) 1520–2160 mm · Pituus 2020–2320 mm · Katoksen korkeus (B) 1950–2350 mm (purettavat palkit hissikuljetusta varten)",
+        "profile_spec": "EU 4080 / 8080 raskas suulakepuristettu 6063-T5/T6-alumiini (seinämä ≥ 2.5–3.0 mm), mattamusta eloksoitu (ei sisällä riippukuormitusluokitusta)",
+        "workflow": "Patjan ja huoneen tilavaran 3D-piirustuksen hyväksyntä → eloksoidun pinnan ja helojen tarkistus → Foshan pitkien palkkien CNC-työstö ja koekokoonpano → liitos- ja merkintätarkastus → neutraali purettuna puulaatikkolähetys",
         "lead": "Ovelta mustia renkaita tuskin huomaa. Tyynyltä katsottuna ne antavat pylvässängylle sidontasängyn ilmeen.",
         "overview": "Pyydä piirros, josta käy ilmi, mitkä renkaat näkyvät ovelle. Havainnekuva ei kerro kantavuutta eikä tarkoita hyväksyntää ihmisen ripustamiseen.",
         "story": "Veransteltu sänky muuttaa huoneen tuntua, vaikka yläkehä olisi täysin avoin. Yläpuolella kulkeva käsijohteella varustettu sänky voi luoda tunteen, että sänky on osana huoneen arkkiteerista. Alarivin käyttö voi antaa sängyn alueelle oman mittasuhteen korkeassa huoneessa. Esillä oleva suunnitelma pitää sängyn lähekkäin alarimoilla ja jättää sivut avoimiksi. Ennen kokonaiskorkeuden valintaa, vertaa näkymää oven ja tyynynäkymän kautta. Sama käsijohte voi näyttää hyvin erilaiselta näissä kahdesta asennuksesta.",
@@ -5403,6 +12088,11 @@ export default {
         ]
       },
       "freestanding-frame": {
+        "subtitle": "Vapaasti seisova alumiininen bondage-kehikko ja modulaarinen BDSM-sling-teline",
+        "ref_size": "2080 × 900 × 2140 mm (suuntaa-antava studioviite; kohde- ja kuormitustarkastelu vaaditaan erikseen)",
+        "custom_range": "Pohjaleveys (A) 1650–2300 mm · Jalan syvyys 800–1100 mm · Kehikon korkeus (B) 1950–2350 mm",
+        "profile_spec": "EU 8080 raskas kaksiurainen suulakepuristettu 6063-T5/T6-alumiini (seinämä ≥ 3.0 mm) kulmatuetuilla jaloilla (pätevä kuormitusarviointi vaaditaan ennen käyttöä)",
+        "workflow": "Huonesuunnittelu ja ammatillinen tekninen tarkastus → pintakäsittely-, sling- ja helamääritysten kuittaus → Foshan raskaiden profiilien työstö ja täysi koekokoonpano → mitta- ja kiinnitintarkastus → neutraali purettuna vientilaatikko",
         "lead": "Kahden soljellisen lenkin välissä riippuu tumma sling-istuin. Avoin runko tekee siitä yksityisen BDSM-huoneen katseenvangitsijan.",
         "overview": "Istuimen, lenkkien ja rungon ominaisuudet on määriteltävä erikseen. Pätevän asiantuntijan on arvioitava suunniteltu käyttö ja kuormitusrajat kirjallisesti.",
         "story": "Avoin runko voi näyttää pieneltä, kun se on tyhjän seinän vastaisesti, mutta suuremmalta, kun se on oven tai sohvan vieressä. Yleisin asia, joka jää huomaamatta etukuvan kautta, on pohja. Sen ulospäin suuntautuvat reunat vaikuttavat ihmisten liikkumiseen sen ympärillä. Aloitamme todellisen huoneen suunnitelmalla ja kuvalla, joka katsoo runkoa. Näiden yhdessä tarkastelu auttaa erottamaan huonekalojen käyttämän tilan siitä tilasta, joka on säilytettävä selkeänä niiden ympärillä. Istuimen sijainti vaikuttaa myös huoneen näkymään.",
@@ -5432,6 +12122,11 @@ export default {
         ]
       },
       "suspended-daybed": {
+        "subtitle": "Mittatilaustyönä tehty riippuva alumiininen BDSM-päivävuode ja arkkitehtoninen bondage-kehikko",
+        "ref_size": "2140 × 1060 × 2180 mm (suuntaa-antava sisätilaviite; ei luokiteltu henkilön riippumiseen)",
+        "custom_range": "Rungon pituus (A) 1850–2300 mm · Leveys 900–1300 mm · Harjakorkeus (B) 1950–2350 mm",
+        "profile_spec": "EU 6060 / 8080 raskas suulakepuristettu 6063-T5/T6-alumiini (seinämä ≥ 2.5–3.0 mm), tumma eloksointi tai arkkitehtoninen pulverimaalaus",
+        "workflow": "Sisätilavaran ja kohdeolosuhteiden piirustuksen hyväksyntä → sisä-/UV-verhoilu- ja ketjuhelanäytteiden kuittaus → Foshan jiiripäätyjen työstö, koekokoonpano ja kaksiosainen pehmusteverhoilu → lähetystä edeltävä laadunvalvonta → neutraali purettu puulaatikko",
         "lead": "Punainen levy riippuu ohuista ketjuista alemman tyynyn yllä. Kireän metallin ja pehmeän verhoilun vastakohta tuo ripustuksen osaksi BDSM-sviitin ilmettä.",
         "overview": "Ketjut voivat erottua tai sulautua rungon väriin. Kuva ei osoita, että kaluste soveltuisi ihmisen ripustamiseen.",
         "story": "Kallistettu muoto antaa daybed:lle selkeän keskipisteen, vaikka se on poissa seinästä. Avoin muoto säilyttää näkymät huoneen halki. Yläosa, joka on peitetty, varjostaa alaosan, joten molempien pintojen värin muuttaminen vaikuttaa niiden visuaaliseen ilmeeseen. Hiljaisempi kangas yläpuolella voi korostaa alaosan ulkonäköä. Tarkastelemme huonetta pääsisäänkäynnistä ja läheisiltä istumapaikoilta, jotta voidaan päättää, kuinka selvä yläosa tulisi olla.",
@@ -5462,6 +12157,11 @@ export default {
         ]
       },
       "red-top-low-table": {
+        "subtitle": "Hillitty bondage-sohvapöytä mittatilaustyönä pursotetusta alumiinista",
+        "ref_size": "1200 × 640 × 380 mm (suuntaa-antava studioviite; renkaat ovat kuormitusluokittelemattomia muotoiluyksityiskohtia)",
+        "custom_range": "Pöytälevyn pituus (A) 900–1500 mm · Syvyys 500–800 mm · Korkeus (B) 330–450 mm",
+        "profile_spec": "EU 4040 raskas mattamustaksi eloksoitu 6063-T5/T6-alumiinirunko upotetuilla palkinalaisilla rengaskiinnikkeillä",
+        "workflow": "Sohvan ulottuvuuden ja kulkuväylän 2D/3D-piirustuksen hyväksyntä → kansipinnan, reunaprofiilin ja rungon pintakäsittelyn mallikuittaus → Foshan rungon valmistus ja kannen liimaus → suoruus- ja viimeistelytarkastus → neutraali litteäpakkaus- tai koottuna puulaatikkolähetys",
         "lead": "Punaisella pöytälevyllä on kahvikuppi. Heti reunan alla metallirenkaista riippuvat mustat lenkit viittaavat hienovaraisesti sidontaan keskellä olohuonetta.",
         "overview": "Kysy, miltä helat näyttäisivät sohvalta katsottuna. Renkaat ja lenkit havainnollistavat muotoilua, eikä niille ole ilmoitettu kuormitusrajaa.",
         "story": "Alusta on usein nähtävissä ylhäältä. Tämä tekee sen pinnalle huomattavasti suuremman värialueen kuin kapealla hyllyllä tai nojatuolin käsinojalla. Tässä suunnittelussa punainen yläosa peittää suurimman osan sohvanäkymästä, kun taas avoin pohja mahdollistaa maton näkymisen huoneen toiselta puolelta. Ohut tumma reuna auttaa kahden värin sulautumaan yhteen. Jotta voit arvioida efektin omassa kodissa, aseta lattialle, sohvan viereen, pala paperia tai kangasta, joka on suunnilleen samanväristä ja kokoista.",
@@ -5491,6 +12191,11 @@ export default {
         ]
       },
       "full-length-storage-mirror": {
+        "subtitle": "Piilotettu BDSM-säilytyspeili ja hillitty kokovartalopeilikaappi valjaille ja kahleille",
+        "ref_size": "620 × 460 × 1780 mm (suuntaa-antava studioviite; lopullinen takakiskokartta vahvistetaan piirustuksessa)",
+        "custom_range": "Leveys 500–780 mm · Jalan syvyys (A) 400–540 mm · Kokonaiskorkeus (B) 1650–1920 mm · Mittatilattu takakiskojen jako",
+        "profile_spec": "EU 4040 tummaksi eloksoitu 6063-T5/T6-alumiinikehys ja kaatumisen estävä jalkarakenne turvakalvotetulla peililasilla",
+        "workflow": "Näkölinjan ja takakiskojen ulottuvuuden piirustuksen hyväksyntä → kehyksen pintakäsittelyn ja turvalasin taustakalvon vahvistus → Foshan kehyksen kokoonpano, kiskojen sovitus ja vakaustarkastus → peilipinnan ja kuljetussuojauksen laadunvalvonta → neutraali puulaatikkolähetys",
         "lead": "Edessä on kokovartalopeili, takana tilaa sidontavaljaille ja niihin sopiville manseteille. Kun peili on ovea kohti, varusteet eivät näy ovelle.",
         "overview": "Kerro valjaiden pituus ripustettuina ja mansettien vaatima tila. Nämä mitat riittävät tankojen sijoitteluun.",
         "story": "Peili voi peittää junan, kun henkilö seisoo suoraan sen edessä, mutta samalla juna on näkyvissä oven kautta. Sen asento on yhtä tärkeä kuin peilin takaosa. Kuvittele, että saavut huoneeseen, kävelet peilin ohi ja käädyt vaatekaappia kohti. Jokainen asento tarjoaa erilaisen näkymän säilytystilaan. Jos peili on hieman poikittain seinästä, säilytystilaan pääsy helpottuu. Jos peili käännetään hieman, vieraalle näkyvä heijastus muuttuu.",
@@ -5522,6 +12227,11 @@ export default {
         ]
       },
       "tabletop-brass-bell": {
+        "subtitle": "Mittatilaustyönä tehty messinkinen D/s-rituaalikello ja BDSM-palvelukello alumiinitelineellä",
+        "ref_size": "220 × 120 × 260 mm (suuntaa-antava studioviite; erillisenä tai huonetilausten mukana)",
+        "custom_range": "Jalustan leveys (A) 180–280 mm · Syvyys 100–150 mm · Kokonaiskorkeus (B) 220–320 mm · Mittatilattu vetohihna",
+        "profile_spec": "Kompakti EU 2020 / 3030 tummaksi eloksoitu suulakepuristettu 6063-T5-alumiinijalusta koneistetulla/valetulla messinkikellolla",
+        "workflow": "Mittasuhteiden ja pintakäsittelyn vahvistus → messinkipinnan ja vetohihnan mallitarkistus → jalustan työstö, messingin viimeistely ja sointitarkastus → suojaavalla vaahtomuovilla vuorattu neutraali paketti tai yhdistetty puulaatikkolähetys",
         "lead": "Yhteisessä D/s-palvelurituaalissa yksi kellon kilahdus voi olla ennalta sovittu aloitusmerkki. Messingissä toistuu viereisen kaulapannan renkaan sävy.",
         "overview": "Vetolenkkiin voi valita kaulapannan tai silmäsiteen värin. Kertokaa, millä yksityiskohdalla on teille merkitystä.",
         "story": "Käytettävä säilyttää avoimen tilan kellon molemmin puolin. Valkoisen seinän taustalla tummat tukirungot antavat kuparille selkeän muodon. Tumman kaapin päällä itse kello muodostaa vahvimman yksityiskohdan. Kun yhden pinnan sävy vastaa vetimiä tai pöydän kehystä, voi huonekalu sulautua huoneeseen ilman, että jokaista väriä tarvitsee toistaa.",
@@ -5703,12 +12413,12 @@ export default {
         "Voimmeko vertailla tätä ilmettä, leikkausreunaa ja nurkkaa samalla valolla?"
       ],
       "anodized_aluminum": [
-        "Kuparoidut alumiinilangat",
+        "Anodisoitu alumiini",
         "Metalli on edelleen näkyvissä pinnan alla. Vertaile harjausohjausten suuntaa ja hyväksyttäviä vaihteluja viereisissä kappaleissa.",
         "Voidaanko viereiset osat tarkistaa yhdessä, käyttäen yhtä allekirjoitettua viittausta?"
       ],
       "powder_coated_aluminum": [
-        "Alumiini, joka on päällystetty jauhemaalilla",
+        "Jauhemaalattu alumiini",
         "Pintakäytössä voidaan saavuttaa tasaisempi väri. Ilmoita kiilto ja pinnan rakenne erikseen, erityisesti liitoskohdissa ja urissa.",
         "Näyttääkö näyte lopullista pintaa reunalla ja tasaisella pinnalla?"
       ],
@@ -5937,6 +12647,46 @@ export default {
         "summary": "Käytä vieras-saapumisharjoitukset ja käytännön huonekalujen valmistaja lista vaatimuksista suunnitella huomaamaton custom penkki, joka toimii, kun joku saapuu ajoissa tai pysyy pidempään.",
         "path": "/blog/discreet-custom-bench-guest-room",
         "cover": "/static/journal/discreet-custom-bench-guest-room.webp"
+      },
+      {
+        "slug": "aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "title": "Suulakepuristettu alumiini vs. hitsattu teräs vs. massiivipuu mittatilaustyönä tehdyissä BDSM-huonekaluissa",
+        "group": "materials",
+        "summary": "Vertaa suulakepuristettuja alumiiniprofiileja, hitsattua rakenneterästä ja massiivilehtipuuta painon, korroosionkestävyyden, modulaarisuuden, litteän pakkausrahdin ja korjattavuuden osalta ennen mittatilaustyönä tehtävien BDSM-huonekalujen tilaamista.",
+        "path": "/blog/aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "cover": "/static/journal/aluminum-vs-steel-vs-wood-bdsm-furniture.webp"
+      },
+      {
+        "slug": "discreet-hidden-bdsm-furniture-apartments",
+        "title": "Huomaamattomat ja arkeen kätkeytyvät mittatilaustyönä tehdyt BDSM-huonekalut kerrostaloasuntoihin",
+        "group": "personal",
+        "summary": "Näin suunnittelet huomaamattomat, kaksikäyttöiset BDSM-penkit, tuolit, queening-jakkarat, peilit ja pylvässängyt, jotka läpäisevät oviaukon näkölinjatestin moderneissa asunnoissa ja jaetuissa kodeissa.",
+        "path": "/blog/discreet-hidden-bdsm-furniture-apartments",
+        "cover": "/static/journal/discreet-hidden-bdsm-furniture-apartments.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-shipping-cbm-access-guide",
+        "title": "Mittatilaustyönä tehtyjen BDSM-huonekalujen rahti-, pakkaus-, CBM- ja kulkureittiopas",
+        "group": "professional",
+        "summary": "Opi laskemaan rahtitilavuus (CBM), vertaamaan lento- ja merirahtia, tarkistamaan oviaukkojen ja hissien vapaa tila sekä valmistautumaan mittatilaustyönä tehtyjen alumiinihuonekalujen huomaamattomaan kansainväliseen toimitukseen.",
+        "path": "/blog/custom-bdsm-furniture-shipping-cbm-access-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-shipping-cbm-access-guide.webp"
+      },
+      {
+        "slug": "commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "title": "Kaupallisten leikkihuoneiden, studioiden ja boutique-hotellien BDSM-huonekalujen tekninen määrittelyopas",
+        "group": "professional",
+        "summary": "Tekninen hankintamäärittelyopas sisustussuunnittelijoille, boutique-hotelleille, valokuvausstudioille ja kaupallisille tiloille, jotka tilaavat kestäviä ja helposti puhdistettavia mittatilaustyönä tehtyjä alumiinisia BDSM-huonekaluja.",
+        "path": "/blog/commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "cover": "/static/journal/commercial-dungeon-studio-hotel-furniture-spec-guide.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "title": "Mittatilaustyönä tehtävien BDSM-huonekalujen kustannuserittely: Materiaalit, suunnittelu, pakkaus ja tarjousvertailuopas",
+        "group": "professional",
+        "summary": "Ymmärrä, mikä todellisuudessa määrittää suulakepuristetusta alumiinista mittatilaustyönä valmistettujen BDSM-huonekalujen hinnan – 4040- ja 8080-profiileista, anodisoinnista, verhoilusta ja näytteistä aina ISPM-15-vientipakkaukseen, rahtikuutioihin (CBM) ja vertailukelpoiseen tarjousvertailuun.",
+        "path": "/blog/custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-cost-breakdown-quote-guide.webp"
       }
     ],
     "groups": {
@@ -5986,7 +12736,7 @@ export default {
         "title": "Kansainväliset toimitukset",
         "details": [
           "Kansainvälisiin lähetyksiin liitetään paikkansapitävät tulliasiakirjat sovellettavien tuonti- ja vientivaatimusten mukaisesti.",
-          "Ilmoitamme lähetyksen todellisen sisällön. Vastaat tullauksesta, tullimaksuista ja veroista."
+          "Ilmoitamme tavarat totuudenmukaisesti. Kirjallisessa tarjouksessa määritellään vastuu tullauksesta, tulleista ja veroista."
         ]
       },
       "support": {
@@ -6041,9 +12791,13 @@ export default {
         "Kuljetus ja paikallinen tarkastus tapahtuvat lähetyksen jälkeen. Ilmoita kaikista ongelmista välittömästi, viitaten tilausnumeroon."
       ]
     },
-    "shipping": "Järjestämme vain kuljetuksen. Vastaat tullauksesta, tullimaksuista ja veroista sekä sisäänkannon ja asennuksen järjestämisestä.",
+    "shipping": "Tavallisessa toimituksessa vastaat tuontitullauksesta, tulleista ja veroista. Tietyille reiteille tarjoamme DDP-toimituksen, jossa hoidamme tullauksen ja maksamme tullit ja tuontiverot. Purku, sisäänkanto ja asennus sovitaan erikseen kirjallisesti.",
     "shipping_intro": "Lähetä kaupunki, maa, postinumero ja määrä. Tarkistamme kuljetusyhtiön saatavuuden, pakkausmitat, kuljetuskustannukset ja toimituspaikan ennen tilauksen vahvistamista.",
     "shipping_steps": [
+      [
+        "Voiko toimitus sisältää tullit ja verot?",
+        "Kirjallisessa DDP-tarjouksessa ilmoitetaan toimituspaikka, maahantuojaa koskevat järjestelyt ja hintaan sisältyvät kulut. Älä lisää tulleja tai tuontiveroja uudelleen."
+      ],
       [
         "Suunnittele matkatavarakuitti.",
         "Huomioi suojakulmat, pehmusteet ja laatikoita. Pyydä jokaisen pakkauksen numero, ulkomitat, kokonaismassa ja määrä. Käytä arvioita suunnittelussa ja vahvistettuja pakkausmääriä varauksissa."
@@ -6123,11 +12877,1032 @@ export default {
     },
     "blank": "Tyhjä PDF",
     "schedule": "Lataa taulukko",
-    "fit_advice": "Tiimimme lääkäri neuvoo muotoilijoita suunnitteluvaiheessa."
+    "fit_advice": "Tiimimme lääkäri neuvoo muotoilijoita suunnitteluvaiheessa.",
+    "open_plans": [
+      {
+        "id": "foldable-4040-stealth-bench",
+        "title": "Kokoontaitettava huomaamaton 4040-penkki",
+        "summary": "Avoin piirustus #01: rakennespesifikaatio, 26-nimikkeinen 4040-alumiinin osaluettelo, millimetritarkat reikien koordinaatit ja tulostettava PDF-kokoamisohje kokoontaitettavalle huomaamattomalle penkille (1200 x 560 x 480 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/foldable-4040-stealth-bench",
+        "markdown_path": "/open-plans/foldable-4040-stealth-bench.md",
+        "hero_image": "/static/open-plans/foldable-4040-stealth-bench/01-incline.webp",
+        "dimensions": "1200 x 560 x 480 mm (folded 175 mm)",
+        "backrest_angles": "0 / 15 / 30 / 45 deg",
+        "anchor_points": "8 x DIN 580 M8",
+        "bom_count": 26,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Lataa suunnitteluohje (PDF)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Lataa Excel-osaluettelo (.xlsx)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Lataa CSV-sahauslista (.csv)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A1",
+            "name": "Pitkittäiset pääsivukiskot",
+            "spec": "4040 vahvistettu 6063-T5/T6 mustaksi anodisoitu, seinämä >= 2.2 mm",
+            "size": "1200",
+            "qty": "2",
+            "note": "Esiaseta 18 kpl M8 T-uramuttereita kiskoa kohden ennen päätytulppia"
+          },
+          {
+            "code": "A2",
+            "name": "Päärungon poikittaispalkit",
+            "spec": "4040 vahvistettu mustaksi anodisoitu",
+            "size": "260",
+            "qty": "3",
+            "note": "Asennetaan kohtiin X = 60, 430, 1140 mm"
+          },
+          {
+            "code": "A3",
+            "name": "Upotettu keskimmäinen säätötangon kannatin",
+            "spec": "2020 mustaksi anodisoitu alumiini",
+            "size": "670",
+            "qty": "1",
+            "note": "Tasan A1:n alareunan kanssa välillä X = 430 ja 1140 mm"
+          },
+          {
+            "code": "B1",
+            "name": "Leveät kaatumattomat jalkapalkit",
+            "spec": "4040 vahvistettu mustaksi anodisoitu",
+            "size": "560",
+            "qty": "2",
+            "note": "Etu- ja takalattiapalkki sivuttaisvakautta varten"
+          },
+          {
+            "code": "B2",
+            "name": "Pystysuorat jalkapilarit",
+            "spec": "4040 vahvistettu mustaksi anodisoitu",
+            "size": "300",
+            "qty": "4",
+            "note": "Keskiöväli 300 mm; yläpää tukeutuu A1:n alle"
+          },
+          {
+            "code": "B3",
+            "name": "Jalkaportaalin ylemmät sidontapalkit",
+            "spec": "4040 vahvistettu mustaksi anodisoitu",
+            "size": "260",
+            "qty": "2",
+            "note": "Asennetaan 40 mm B2-pilarien yläreunan alapuolelle"
+          },
+          {
+            "code": "C1-BAR",
+            "name": "Etummainen nilkkarullatanko",
+            "spec": "Ø 25 x 2.0 mm ruostumaton tai musta teräsputki",
+            "size": "420",
+            "qty": "1",
+            "note": "Irrotettava eturulla asennettuna korkeudelle H = 180 mm"
+          },
+          {
+            "code": "C1-FOAM",
+            "name": "NBR-nilkkarullapehmusteet",
+            "spec": "Musta umpisoluinen NBR-solumuovi, ID 24 x OD 80 mm",
+            "size": "160",
+            "qty": "2",
+            "note": "Liu'utetaan C1-BAR-tangon ulkopäihin"
+          },
+          {
+            "code": "C2-RACK",
+            "name": "Upotettu 3-lovinen teräksinen säätötanko",
+            "spec": "6 mm pulverimaalattu teräs, 3 lovea ja 4 harjaa",
+            "size": "340 x 36 x 6",
+            "qty": "1",
+            "note": "Harjojen huiput jäävät vähintään 20 mm A1:n yläpinnan alapuolelle"
+          },
+          {
+            "code": "C2-ARM",
+            "name": "Kaksihaarainen lattateräksinen selkänojan tukivarsi",
+            "spec": "Kaksi 20 x 4 mm lattaterästä ja Ø 12 mm ruostumaton tappi",
+            "size": "260",
+            "qty": "1",
+            "note": "Korkeus taitettuna 16 mm vetorenkaallisella lukitustapilla"
+          },
+          {
+            "code": "C2-BRKT",
+            "name": "Selkänojan nivelen haarukkakannake",
+            "spec": "4 mm pulverimaalattu teräksinen U-kannake",
+            "size": "90 x 50 x 32",
+            "qty": "1",
+            "note": "Pultataan levyyn P1 kohdassa u = 360 mm, v = +/-18 mm"
+          },
+          {
+            "code": "D1",
+            "name": "Taittuvat vinot jalkojen lukitustuet",
+            "spec": "5 mm pulverimaalattu lattateräs, reikäväli 240.0 mm",
+            "size": "270 x 25 x 5",
+            "qty": "4",
+            "note": "Alempi nivel B2:ssa; ylempi tähtinuppi A1:ssä"
+          },
+          {
+            "code": "T1",
+            "name": "Kätketty istuimenalainen säilytyskaukalo",
+            "spec": "1.5 mm pulverimaalattu teräs- tai alumiinikaukalo",
+            "size": "310 x 250 x 35",
+            "qty": "1",
+            "note": "Ripustetaan takatilaan magneetti-istuimen P2 alle"
+          },
+          {
+            "code": "P1",
+            "name": "Kallistettava selkänojapehmuste",
+            "spec": "18 mm koivuvaneri, 50 mm 45D-vaahtomuovi, musta nahka",
+            "size": "720 x 340 x 68",
+            "qty": "1",
+            "note": "Asenna M6-lyöntimutterit ennen verhoilua"
+          },
+          {
+            "code": "P2",
+            "name": "Irrotettava magneettinen istuinpehmuste",
+            "spec": "18 mm koivuvaneri, 50 mm 45D-vaahtomuovi, musta nahka",
+            "size": "400 x 340 x 68",
+            "qty": "1",
+            "note": "Kiinnittyy välille X = 20 – 420 mm neljällä magneetilla"
+          },
+          {
+            "code": "HW-CORN40",
+            "name": "4040 vahvistetut kulmapalat",
+            "spec": "Mustaksi anodisoitu valualumiini M8-pulteilla",
+            "size": "40 x 40",
+            "qty": "24",
+            "note": "12 kpl päärunkoon ja 12 kpl jalkaportaaleihin"
+          },
+          {
+            "code": "HW-CORN20",
+            "name": "2020-kulmapalat osalle A3",
+            "spec": "Mustaksi anodisoidut 2020-kulmakannakkeet pultteineen",
+            "size": "20 x 20",
+            "qty": "4",
+            "note": "Kiinnittää A3-kannattimen A2-poikittaispalkkeihin"
+          },
+          {
+            "code": "HW-HINGE",
+            "name": "4040 vahvistetut taitosaranat",
+            "spec": "Musta sinkkiseos- tai teräsrakenteinen 4040-saranapari",
+            "size": "40 x 40",
+            "qty": "4",
+            "note": "Sisäpinnat kohdissa X = 120 ja X = 1080 mm"
+          },
+          {
+            "code": "HW-BACKH",
+            "name": "3 tuuman ruostumattomat selkänojan saranat",
+            "spec": "304 ruostumaton teräs, 3.0 mm lehti, mattamusta",
+            "size": "75 x 50 x 3",
+            "qty": "2",
+            "note": "Yhdistää P1:n takareunan palkkiin A2 kohdassa X = 440 mm"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "Pidennetyt M8 T-uramutterit",
+            "spec": "20 mm hiiliteräksinen liukumutteri 8-uralle",
+            "size": "M8 x 20",
+            "qty": "52",
+            "note": "36 esiasennettu A1-kiskoihin sekä 16 jaloille"
+          },
+          {
+            "code": "HW-KNOB",
+            "name": "M8 tähtikahvaiset lukitusnupit",
+            "spec": "Musta nailonnuppi M8 x 25 ruostumattomalla kierteellä",
+            "size": "M8 x 25",
+            "qty": "4",
+            "note": "Löysää kaksi kierrosta jalkojen työkalutonta taittamista varten"
+          },
+          {
+            "code": "HW-BOLT",
+            "name": "Lujuusluokan 8.8 kuusiokolopulttisarja",
+            "spec": "Mustaoksidoidut ISO 4762 M8- ja M6-ruuvit aluslevyineen",
+            "size": "M8 / M6",
+            "qty": "1",
+            "note": "Sisältää neljä M8-lukkomutteria ja nivelholkit"
+          },
+          {
+            "code": "HW-EYE",
+            "name": "Taotut M8-silmukkapultit",
+            "spec": "304 ruostumaton DIN 580 nailonaluslevyillä",
+            "size": "M8",
+            "qty": "8",
+            "note": "Neljä A1-kiskoissa ja neljä B1-jalkapalkkien päissä"
+          },
+          {
+            "code": "HW-MAG",
+            "name": "Upotetut neodyymimagneetit",
+            "spec": "N52 Ø 20 x 4 mm magneetit vastalevyineen",
+            "size": "20 x 4",
+            "qty": "4",
+            "note": "Pitää P2-istuinpehmusteen paikallaan ilman näkyviä salpoja"
+          },
+          {
+            "code": "HW-FOOT",
+            "name": "Nivelletyt kumitassulliset säätöjalat",
+            "spec": "M8-kierteinen kara Ø 40 mm kumitassulla",
+            "size": "M8 x 40",
+            "qty": "4",
+            "note": "Asennetaan B1-palkkien alle kohtiin L = 40 ja 520 mm"
+          },
+          {
+            "code": "HW-TRIM",
+            "name": "Urasuojalistat ja 4040-päätytulpat",
+            "spec": "6 m mustaa 8 mm PVC-urasuojalistaa ja 10 päätytulppaa",
+            "size": "40 x 40",
+            "qty": "1",
+            "note": "Peitä kaikki ihoa koskettavat urat ja avoimet päät"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 60, 430, 1140 mm",
+            "detail": "Sisäura: A2-poikittaispalkit ja kulmapalat"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 150, 350 mm",
+            "detail": "Sisäura: kätketyn T1-säilytyskaukalon laipat"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 120, 1080 mm",
+            "detail": "Alaura: 4040 sisäänpäin taittuvat jalkasaranat"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 269.5, 930.5 mm",
+            "detail": "Ulko-ura: D1-tähtinuppilukot 240.0 mm tuille"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 300, 860 mm",
+            "detail": "Ulko-ura: ylemmät DIN 580 M8 -silmukkapultit"
+          },
+          {
+            "component": "A3 + C2",
+            "coords": "X = 640, 740, 840 mm",
+            "detail": "Lovien pohjat kulmille 45, 30 ja 15 astetta; upotettu 20 mm"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 130, 430 mm",
+            "detail": "Yläura: B2-jalkapilarit 300 mm keskiövälillä"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 35, 525 / 40, 520 mm",
+            "detail": "Yläura: alemmat M8-silmukkapultit; alaura: kumiset säätöjalat"
+          },
+          {
+            "component": "B2 (x4)",
+            "coords": "H = 150 / 260 mm",
+            "detail": "Ulko-ura: D1:n alempi nivel; sisäura: B3-sidontapalkki"
+          },
+          {
+            "component": "P1-levy",
+            "coords": "u = 360, v = +/-18 mm",
+            "detail": "Neljä M6-lyöntimutteria C2-haarukkakannakkeelle"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Esiaseta 18 M8 T-uramutteria kumpaankin A1-kiskoon",
+            "details": "Ennen poikittaispalkkien tai päätytulppien asentamista liu'uta kaikki 18 pidennettyä 20 mm M8 T-uramutteria kumpaankin A1-kiskoon (8 sisä-, 4 ulko-, 4 ala-, 2 yläuraan) ja lukitse alustavat kohdat maalarinteipillä."
+          },
+          {
+            "step": 2,
+            "title": "Kokoa päärunko ja upotettu A3-säätötanko",
+            "details": "Pulttaa A1-kiskot kolmeen A2-poikittaispalkkiin kohdissa X = 60, 430 ja 1140 mm ja tarkista lävistäjät 1.5 mm tarkkuudella. Sovita 2020-kannatin A3 tasan A1:n alapinnan kanssa ja kiinnitä 6 mm teräksinen säätötanko."
+          },
+          {
+            "step": 3,
+            "title": "Kokoa molemmat 560 mm jalkaportaalit",
+            "details": "Kiinnitä kaksi 300 mm B2-pilaria kumpaankin 560 mm B1-jalkapalkkiin 300 mm keskiövälillä, lisää B3-sidontapalkit 40 mm yläreunan alapuolelle ja asenna säätöjalat sekä alemmat silmukkapultit."
+          },
+          {
+            "step": 4,
+            "title": "Asenna taitosaranat ja 45 asteen D1-lukitustuet",
+            "details": "Kiinnitä neljä 4040-taitosaranaa kohtiin X = 120 ja X = 1080 mm, aseta 1 mm silikonityynyt B2-pilarien päihin, sovita pilarit tiiviisti A1:n alle ja lukitse neljä 240.0 mm D1-tukea tähtinupeilla."
+          },
+          {
+            "step": 5,
+            "title": "Asenna selkänojan lyöntimutterit, saranat ja kaksoistukivarsi",
+            "details": "Paina M6-lyöntimutterit P1-vaneriselkänojaan ennen verhoilua. Kiinnitä kaksi 3 tuuman saranaa A2-palkkiin kohdassa X = 440 mm, pulttaa C2-haarukkakannake ja kaksoistukivarsi, aseta kaukalo T1 paikalleen ja laske magneetti-istuin P2."
+          },
+          {
+            "step": 6,
+            "title": "Viimeistele nilkkarullalla, ankkuripulteilla ja turvalistoilla",
+            "details": "Asenna irrotettava C1-pehmusterulla korkeudelle H = 180 mm, kiristä kaikki kahdeksan M8-silmukkapulttia vähintään 10 mm syvyyteen nailonprikoilla, paina 8 mm PVC-listat avoimiin uriin ja napsauta kaikki 10 päätytulppaa paikoilleen."
+          }
+        ]
+      },
+      {
+        "id": "8080-9-ring-portal-gantry",
+        "title": "9-renkainen 8080-portaalirunko",
+        "summary": "Avoin suunnitelma #02: rakennespesifikaatio, 16-kohtainen EU 8080 -alumiiniosaluettelo, 2 x 6000 mm sahaussuunnitelma, millimetritarkat jiiri- ja urakoordinaatit sekä tulostettava PDF-kokoamisopas 9-renkaiselle portaalirungolle (2080 x 833.1 x 2140 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/8080-9-ring-portal-gantry",
+        "markdown_path": "/open-plans/8080-9-ring-portal-gantry.md",
+        "hero_image": "/static/open-plans/8080-9-ring-portal-gantry/01-living-room.webp",
+        "dimensions": "2080 x 833.1 x 2140 mm (2144 mm w/ 4 mm caps)",
+        "clear_opening": "1920 x 2060 mm",
+        "anchor_points": "9 x DIN 580 M8 (Slot 10 may use M10)",
+        "bom_count": 16,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Lataa suunnitteluohje (PDF)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Lataa Excel-osaluettelo (.xlsx)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Lataa CSV-sahauslista (.csv)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A",
+            "name": "Yläpalkki",
+            "spec": "EU 8080 raskas 6063-T5/T6 mustaksi anodisoitu, seinämä >= 3.0 mm, Slot 8",
+            "size": "1920.0",
+            "qty": "1",
+            "note": "90 asteen suorakulmasahaukset (+/-0.5 mm); esiasenna 17 T-uramutteria"
+          },
+          {
+            "code": "B",
+            "name": "Pystypilarit",
+            "spec": "EU 8080 raskas 6063-T5/T6 mustaksi anodisoitu, Slot 8",
+            "size": "2060.0",
+            "qty": "2",
+            "note": "90 asteen suorakulmasahaukset (+/-0.5 mm); esiasenna 20 T-uramutteria per pilari"
+          },
+          {
+            "code": "C",
+            "name": "Jalkapalkit",
+            "spec": "EU 8080 raskas 6063-T5/T6 mustaksi anodisoitu, Slot 8",
+            "size": "833.1",
+            "qty": "2",
+            "note": "90 asteen suorakulmasahaukset; tasan E-kärkien kanssa; 12 T-uramutteria per jalka"
+          },
+          {
+            "code": "D",
+            "name": "Ylävinotuet",
+            "spec": "EU 8080 raskas 6063-T5/T6 mustaksi anodisoitu, Slot 8",
+            "size": "652.1 L / 492.1 S",
+            "qty": "2",
+            "note": "Peilattu 45 asteen jiiri (+/-0.2 deg); kateetti 348.0 mm; 4 T-uramutteria kappale"
+          },
+          {
+            "code": "E",
+            "name": "Alavinotuet",
+            "spec": "EU 8080 raskas 6063-T5/T6 mustaksi anodisoitu, Slot 8",
+            "size": "532.5 L / 372.5 S",
+            "qty": "4",
+            "note": "Peilattu 45 asteen jiiri (+/-0.2 deg); kateetti 263.4 mm; 4 T-uramutteria kappale"
+          },
+          {
+            "code": "F",
+            "name": "90 asteen kaksoisurakulmapalat",
+            "spec": "Painevalettu musta 8-reikäinen alumiinikulmapala, 40 mm jako, Slot 8 -ohjausnystyrät",
+            "size": "80 x 80 x 78",
+            "qty": "6",
+            "note": "2 ylös + 4 alas; 8 pulttia kussakin (48 yhteensä); 9–11 mm laippa"
+          },
+          {
+            "code": "G",
+            "name": "45 asteen teräväkulmaiset kulmapalat",
+            "spec": "8080 45 asteen 4-reikäinen kulmapala (tai 24 x 4040 45 asteen 2-reikäinen parina asennettuna)",
+            "size": "85 x 85 x 78",
+            "qty": "12",
+            "note": "12 terävää kulmaa; 4 pulttia per kulma (48 yhteensä); pultti >= 55 mm kärjestä"
+          },
+          {
+            "code": "H1",
+            "name": "90 asteen kulmapalan pultit",
+            "spec": "Lujuusluokka 10.9/8.8 musta ISO 4762 -kuusiokoloruuvi",
+            "size": "M8 x 20",
+            "qty": "48",
+            "note": "9–11 mm valetuille F-laipoille; ulkonema <= 11.0 mm"
+          },
+          {
+            "code": "H2",
+            "name": "45 asteen kulmapalan pultit",
+            "spec": "Lujuusluokka 10.9/8.8 musta ISO 4762 -kuusiokoloruuvi",
+            "size": "M8 x 16",
+            "qty": "48",
+            "note": "6–8 mm suulakepuristetuille G-laipoille; estää pohjaamisen uran pohjaan"
+          },
+          {
+            "code": "H3",
+            "name": "Kulmapalojen aluslevysarjat",
+            "spec": "Musta hiiliteräs DIN 125 aluslevy + DIN 127 jousialuslevy",
+            "size": "M8 (OD16 x 1.6)",
+            "qty": "96",
+            "note": "Yksi tasainen aluslevy ja yksi jousialuslevy per kulmapalan pultti"
+          },
+          {
+            "code": "N1",
+            "name": "Raskaat liu'utettavat T-uramutterit",
+            "spec": "Pitkänomainen hiiliteräksinen liu'utettava T-uramutteri, 20–22 mm, Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "105",
+            "note": "96 kulmapalaan + 9 silmukkapulttiin = tasan 105 (tilaa 115 varaosineen)"
+          },
+          {
+            "code": "J1",
+            "name": "Taotut silmukkapultit",
+            "spec": "304 ruostumattomasta teräksestä taottu umpinainen DIN 580 -silmukkapultti (Slot 10 voi käyttää M10)",
+            "size": "M8 x 16-18",
+            "qty": "9",
+            "note": "5 ylös + 4 pilareihin; >= 10 mm kierteitys; ei taivutettuja lankarenkaita"
+          },
+          {
+            "code": "J2",
+            "name": "Suuret korialuslevyt",
+            "spec": "304 ruostumattomasta teräksestä valmistettu raskas DIN 9021 -korialuslevy",
+            "size": "M8 (OD24 x 2.0)",
+            "qty": "9",
+            "note": "Silloittaa 8.2 mm uran huulet kuorman jakamiseksi ja pinnan suojaamiseksi"
+          },
+          {
+            "code": "J3",
+            "name": "Suuntaussäätölevysarja",
+            "spec": "304 ruostumattomasta teräksestä valmistetut tarkkuussäätölevyt (18 x 0.5 mm + 18 x 1.0 mm)",
+            "size": "M8 (OD18)",
+            "qty": "1 set",
+            "note": "Suuntaa kaikki 9 silmukkapulttia tarkasti pystysuoraan täydellä kiristysmomentilla"
+          },
+          {
+            "code": "K",
+            "name": "8080-neliöpäätytulpat",
+            "spec": "Musta painettava PA66-nailontulppa 4.0 mm laipalla, Slot 8",
+            "size": "80 x 80 x 4",
+            "qty": "6",
+            "note": "2 pilarin yläpäätä + 4 jalan päätä; asenna viimeisenä kaikkien T-uramutterien jälkeen"
+          },
+          {
+            "code": "P",
+            "name": "Liukuestepohjatyynyt",
+            "spec": "70A EPDM/NBR-kuminauha 3M-tarrataustalla",
+            "size": "825 x 76 x 3",
+            "qty": "2",
+            "note": "Molempien C-jalkojen alapintaan; suojaa lattiaa ja lisää pitoa"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "D · Ylätuki (x2)",
+            "coords": "Lyhyt 492.1 / Pitkä 652.1 mm",
+            "detail": "Peilatut 45 asteen sahaukset; sisäkateetin merkki 348.0 mm; jättää 997.8 mm vapaan välin osaan A"
+          },
+          {
+            "component": "E · Alatuki (x4)",
+            "coords": "Lyhyt 372.5 / Pitkä 532.5 mm",
+            "detail": "Peilatut 45 asteen sahaukset; sisäkateetin merkki 263.4 mm; ulkokärjet tasan C-päiden kanssa"
+          },
+          {
+            "component": "Ylärenkaat #1-#5",
+            "coords": "X = 192, 576, 960, 1344, 1728 mm",
+            "detail": "Palkin A ylempi etu-ura (Z = 2120 mm); tasainen 384 mm jako keskitettynä kohtaan 960.0 mm"
+          },
+          {
+            "component": "Pilarirenkaat (x4)",
+            "coords": "Z = 520, 1695 mm lattiasta",
+            "detail": "Pilarien B etupuolen sisäura (440 / 1615 mm C-yläpinnan yläpuolella); 63.5 mm vapaata E-kärjen yläpuolella"
+          },
+          {
+            "component": "A · T-uramutterien esiasennus (17)",
+            "coords": "Alapuoli 6+6 / Etu-ylä 5",
+            "detail": "Alaurat: L-Fx2, L-Gx1, R-Gx1, R-Fx2; etupuolen yläura: 5 silmukkapultin mutteria"
+          },
+          {
+            "component": "B · T-uramutterien esiasennus (40)",
+            "coords": "20 per pilari (6+6+3+5)",
+            "detail": "Etupuolen sisäuran järjestyksen alhaalta ylös TÄYTYY olla Fx2 -> Gx1 -> Alarengas -> Ylärengas"
+          },
+          {
+            "component": "C · T-uramutterien esiasennus (24)",
+            "coords": "12 per jalka (6 per yläura)",
+            "detail": "Yläurat edestä taakse: Etu Gx1, Etu Fx2, Taka Fx2, Taka Gx1"
+          },
+          {
+            "component": "D & E · T-uramutterien esiasennus (24)",
+            "coords": "4 per tuki (2 per lyhyen sivun ura)",
+            "detail": "Yksi T-uramutteri kumpaankin 45 asteen päähän teräväkulmaiselle kulmapalalle G; pultti >= 55 mm kärjestä"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Koesahaa hukkapala ja varmista pultin syvyys",
+            "details": "Sahaa yksi 90 asteen palikka ja yksi 45 asteen koepala tangon #2 ~938 mm varapäästä. Koekiristä F pultilla M8 x 20 ja G pultilla M8 x 16 varmistaaksesi, ettei osissa ole välystä eikä uran pohjassa jälkiä ja että 6 mm kuusiokoloavain mahtuu vapaasti ennen D- ja E-osien sarjasahausta."
+          },
+          {
+            "step": 2,
+            "title": "Esiasenna kaikki 105 liu'utettavaa T-uramutteria",
+            "details": "Liu'uta kaikki 105 raskasta 20–22 mm T-uramutteria niille osoitettuihin uriin ja kiinnitä maalarinteipillä. Kaksoistarkista, että molempien B-pilarien etupuolen sisäurassa järjestys alhaalta ylös on Fx2 -> Gx1 -> Alarengas -> Ylärengas."
+          },
+          {
+            "step": 3,
+            "title": "Kokoa yläportaali ja ylätuet D tasolla",
+            "details": "Tue molemmat B-pilarit etupinta ylöspäin neljän vaakasuoran tuen päälle 1920 mm sisäleveydelle (2080 mm ulkoleveys), aseta palkki A tasan ja sovita 2 x F. Suorista lävistäjät 1.5 mm sisään, merkitse 348.0 mm sisäkateetit, aseta 2 x D ja 4 x G, kiristä kaikki 32 yläpulttia vuorotellen momenttiin (18–22 N.m) ja tee tarkistusmerkinnät."
+          },
+          {
+            "step": 4,
+            "title": "Aseta jalkapalkit C ja tee kahden henkilön hallittu nosto",
+            "details": "Kiinnitä 3 mm EPDM-tyynyt molempien C-jalkojen alle, piirrä 80 mm pilarin kohdistusmerkit keskipisteeseen (416.55 +/- 40 mm) ja linjaa C-jalat yhdensuuntaisiksi 2000.0 mm keskiövälein. Nostakaa kahdestaan ~39 kg yläportaali C-jalkojen päälle, asettakaa tilapäiset kaatumistuet ja kiristäkää 4 x F kevyesti."
+          },
+          {
+            "step": 5,
+            "title": "Asenna 4 x alatuet E ja loppukiristä jalusta",
+            "details": "Merkitse 263.4 mm ylöspäin pilarien etu- ja takapintoihin sekä pitkin C-jalkojen yläpintoja. Aseta kaikki 4 x E-tuet (alemman pitkän reunan kärjet tasan C-päiden kanssa) 8 x G:llä. Varmista pystysuoruus 1.5 mm/m sisään ja nollakeinunta jaloissa, kiristä kaikki 64 alaosan pulttia vuorotellen momenttiin, tee tarkistusmerkinnät ja poista tuet."
+          },
+          {
+            "step": 6,
+            "title": "Suuntaa 9 silmukkapulttia ja paina 6 päätytulppaa paikalleen",
+            "details": "Keskitä ylärengas #3 kohtaan X = 960.0 mm, jaa #1/#2/#4/#5 384 mm jaolla ja aseta pilarirenkaat korkeuksiin Z = 520 ja 1695 mm. Käytä OD24 x 2.0 mm korialuslevyjä sekä 0.5 ja 1.0 mm säätölevyjä niin, että jokainen rengas lukittuu pystysuoraan täydellä momentilla (>= 10 mm kierteitys). Naputtele lopuksi kaikki 6 päätytulppaa paikoilleen."
+          }
+        ]
+      },
+      {
+        "id": "five-piece-aluminum-suite",
+        "title": "Viiden alumiinikalusteen sarja",
+        "summary": "Polvipenkki ja matala runko ovat X-rungon, vitriinin ja nahkanojatuolin edessä. Viiden mustan alumiinikalusteen yhteisessä osaluettelossa on 47 riviä. Kuvat ovat havainnollistavia. Tarkistuta seinäkiinnitykset, vakaus ja kuormat ennen valmistusta. Kantavuutta ei ole ilmoitettu.",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/five-piece-aluminum-suite",
+        "markdown_path": "/open-plans/five-piece-aluminum-suite.md",
+        "hero_image": "/static/open-plans/five-piece-aluminum-suite/01-main-hall.webp",
+        "dimensions": "F01 1240 × 560 × 540 mm / F12 1100 × 840 × 920 mm / F07 1440 × 1760 × 85 mm / F06 900 × 420 × 2100 mm / F08 830 × 820 × 1020 mm",
+        "bom_count": 47,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Lataa suunnitteluohje (PDF)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Lataa Excel-osaluettelo (.xlsx)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Lataa CSV-sahauslista (.csv)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "F01-A",
+            "name": "Pohjakiskot",
+            "spec": "EU 4040 heavy black, wall ≥2.2 mm, Slot 8",
+            "size": "1160.0 mm",
+            "qty": "2",
+            "note": "F01 Continuous from front 40 mm cube to rear (40+1160 = 1200 mm)"
+          },
+          {
+            "code": "F01-B",
+            "name": "Pehmustekiskot",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "640.0 mm",
+            "qty": "4",
+            "note": "F01 Two outer and two inner rails, 140 mm apart, under the 200 mm pads."
+          },
+          {
+            "code": "F01-C",
+            "name": "Jalat",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "392.0 mm",
+            "qty": "4",
+            "note": "F01 40 + 392 + 40 = 472 mm. Add 68 mm upholstery for an overall height of 540 mm."
+          },
+          {
+            "code": "F01-D",
+            "name": "Etupylväät",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "140.0 mm",
+            "qty": "2",
+            "note": "F01 Between front bottom & top 3-way cubes (40+140+40 = 220 mm)"
+          },
+          {
+            "code": "F01-E",
+            "name": "Sivukiskot",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "440.0 mm",
+            "qty": "4",
+            "note": "F01 2 upper saddle side rails + 2 mid-height side tie rails"
+          },
+          {
+            "code": "F01-F",
+            "name": "Poikkipalkit",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "480.0 mm",
+            "qty": "7",
+            "note": "F01 4 floor + 1 front-top + 2 top saddle (40+480+40 = 560.0 mm wide)"
+          },
+          {
+            "code": "F01-K",
+            "name": "Vinotuet",
+            "spec": "EU 4040 black, 45° mitered lower end",
+            "size": "240.0 mm",
+            "qty": "2",
+            "note": "F01 45° risers from mid cross-frame up to angled knee bolsters"
+          },
+          {
+            "code": "CONN-3WAY",
+            "name": "Kulmakuutiot",
+            "spec": "Die-cast black aluminum 40×40×40 mm + cover cap",
+            "size": "40×40×40 mm",
+            "qty": "8",
+            "note": "F01 4 front corners + 4 top saddle corners (M8 end-tap core bores)"
+          },
+          {
+            "code": "CONN-XPLT",
+            "name": "Ristilevyt",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Outer mid-height 4-way junctions (F01-B × F01-C × F01-E)"
+          },
+          {
+            "code": "CONN-TPLT",
+            "name": "T-levyt",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×80×6 mm",
+            "qty": "4",
+            "note": "F01 2× rear-mid T-joints + 2× lower-mid leg-to-base T-joints"
+          },
+          {
+            "code": "CONN-LPLT",
+            "name": "L-levyt",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Rear-bottom corners locking rear F01-C onto continuous F01-A"
+          },
+          {
+            "code": "CONN-GUS90",
+            "name": "Vahvikkeet",
+            "spec": "Die-cast black aluminum w/ Slot-8 tabs",
+            "size": "40×40×38 mm",
+            "qty": "28",
+            "note": "F01 20 for crossbars/frame + 8 for the 2 inner shin rails F01-B"
+          },
+          {
+            "code": "CONN-GUS45",
+            "name": "Kulmakiinnikkeet",
+            "spec": "Extruded black 4040 45° bracket",
+            "size": "45° · 4040",
+            "qty": "4",
+            "note": "F01 Base of both F01-K knee-bolster struts (2 per strut)"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "T-mutterit",
+            "spec": "20 mm carbon steel slide-in T-nut, EU Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "104 (115)",
+            "note": "F01 10 X-plt + 20 T-plt + 10 L-plt + 56 gussets + 8 45° = 104 exact Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-16",
+            "name": "Kuusiokoloruuvit",
+            "spec": "ISO 4762 Grade 10.9 black oxide + DIN 125 washers",
+            "size": "M8 × 16",
+            "qty": "104 (115)",
+            "note": "F01 Confirm bolt engagement with the actual plate and slot stack before ordering. Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-CSK",
+            "name": "Uppokantaruuvit",
+            "spec": "ISO 10642 black countersunk M8×25",
+            "size": "M8 × 25 CSK",
+            "qty": "24",
+            "note": "F01 3 bolts per 3-way cube (tap profile center bores M8×25 deep)"
+          },
+          {
+            "code": "F01-P1",
+            "name": "Satulapehmuste",
+            "spec": "18 mm ply + 50 mm 50D foam + black leather + red piping",
+            "size": "560×540×68 mm",
+            "qty": "1",
+            "note": "F01 Bolts to top saddle rails via 6× M6×25 + M6 pronged T-nuts"
+          },
+          {
+            "code": "F01-P2",
+            "name": "Sääripehmusteet",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather + red piping",
+            "size": "640×200×68 mm",
+            "qty": "2",
+            "note": "F01 Dual-rail support (160 mm center gap). 8× M6×25 + pronged nuts"
+          },
+          {
+            "code": "F01-P3",
+            "name": "Polvipehmusteet",
+            "spec": "18 mm ply + 45 mm 45D foam + black leather + red piping",
+            "size": "240×180×63 mm",
+            "qty": "2",
+            "note": "F01 Bolts to F01-K top ends via 40×80 L-plates + M6 pronged nuts"
+          },
+          {
+            "code": "F12-A",
+            "name": "Pohjakiskot",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1100 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-B",
+            "name": "Poikkipalkit",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "760 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-C",
+            "name": "Pystytuet",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "880 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-D",
+            "name": "Pehmustekiskot",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1020 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PLT",
+            "name": "L-levyt",
+            "spec": "Black steel/alu, bolts centered on T-slot",
+            "size": "120×120×6 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-GUS",
+            "name": "Vahvikkeet",
+            "spec": "Die-cast black aluminum, Slot 8",
+            "size": "40×40×38 mm",
+            "qty": "16",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PAD",
+            "name": "Penkin pehmuste",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather",
+            "size": "920×320×68 mm",
+            "qty": "1",
+            "note": "F12"
+          },
+          {
+            "code": "F12-CUFF",
+            "name": "Nahkamansetit",
+            "spec": "2× Ø110 mm + 2× Ø65 mm + OD24 washers",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F12"
+          },
+          {
+            "code": "F12-HW",
+            "name": "Helasarja",
+            "spec": "62 exact (order 70) M8 T-nuts, 52 exact (order 60) M8×16, 6× M6×25+pronged nuts, 6× caps, 6× feet",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F12 Confirm the hardware count against the final joint layout before purchase."
+          },
+          {
+            "code": "F07-A",
+            "name": "Vinopalkki",
+            "spec": "EU 4080 heavy black, Slot 8",
+            "size": "2150.0 mm",
+            "qty": "1",
+            "note": "F07"
+          },
+          {
+            "code": "F07-B",
+            "name": "Jaetut varret",
+            "spec": "EU 4080 heavy black, Slot 8 (tucked under hub plates)",
+            "size": "1020.0 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HUB",
+            "name": "Keskilevyt",
+            "spec": "6 mm black steel (front + back pair)",
+            "size": "220×220×6 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-PLT",
+            "name": "Seinälevyt",
+            "spec": "8 mm black steel, 4× Ø11 mm holes",
+            "size": "180×180×8 mm",
+            "qty": "4",
+            "note": "F07"
+          },
+          {
+            "code": "F07-CUFF",
+            "name": "Nahkamansetit",
+            "spec": "4× leather cuffs w/ buckles & D-rings",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HW",
+            "name": "Helasarja",
+            "spec": "16× M10×80 anchors, 8× M8×65 Gr 10.9 + nyloc nuts, 16× M8×20, 16× M8 T-nuts, 4× 4080 caps",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F07 Reference only. Have the wall, fixings and hub reviewed for the intended loads."
+          },
+          {
+            "code": "F06-A",
+            "name": "Pystytuet",
+            "spec": "EU 3030 black, Slot 8",
+            "size": "2040.0 mm",
+            "qty": "4",
+            "note": "F06"
+          },
+          {
+            "code": "F06-B",
+            "name": "Poikkipalkit",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "840.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-C",
+            "name": "Sivukiskot",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "360.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-CONN",
+            "name": "Liitinsarja",
+            "spec": "8× 3030 3-way cubes + 24× M6×20 CSK + 32× 3030 cast 90° gussets + 72× M6 T-nuts & M6×12",
+            "size": "3030 Slot-8",
+            "qty": "1 kit",
+            "note": "F06 Confirm anti-tip fittings separately. The manual also specifies two upper wall brackets."
+          },
+          {
+            "code": "F06-WOOD",
+            "name": "Hyllyt ja laatikot",
+            "spec": "5× 18 mm shelves (838×358), 1× 18 mm divider, 2× drawers (385×340×180) + 350 mm slides, 6 mm back",
+            "size": "Walnut",
+            "qty": "1 set",
+            "note": "F06"
+          },
+          {
+            "code": "F06-LED",
+            "name": "Valaistus ja tanko",
+            "spec": "5× 820 mm black diffuser channels + 24V COB + 60W PSU + Ø16 rod + 8× hooks",
+            "size": "24V 2700K",
+            "qty": "1 kit",
+            "note": "F06"
+          },
+          {
+            "code": "F08-A",
+            "name": "Etupylväät",
+            "spec": "EU 4040 heavy black, Slot 8 (540+40 cube = 580 arm H)",
+            "size": "540.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-B",
+            "name": "Takapylväät",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "940.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-C",
+            "name": "Sivukiskot",
+            "spec": "EU 4040 heavy black, Slot 8 (40+660+40 = 740 frame D)",
+            "size": "660.0 mm",
+            "qty": "4",
+            "note": "F08"
+          },
+          {
+            "code": "F08-D",
+            "name": "Poikkipalkit",
+            "spec": "EU 4040 heavy black (40+680+40 = 760 frame W. 830 w/ pads)",
+            "size": "680.0 mm",
+            "qty": "5",
+            "note": "F08"
+          },
+          {
+            "code": "F08-X",
+            "name": "Vinotuet",
+            "spec": "2× 760 mm + 4× 340 mm (37.1°/52.9° miters) + 2× 4 mm X-plates",
+            "size": "EU 4040",
+            "qty": "1 set",
+            "note": "F08 Confirm diagonal lengths and end treatment on a full-size template before cutting."
+          },
+          {
+            "code": "F08-CONN",
+            "name": "Liitinsarja",
+            "spec": "4× 3-way cubes + 12× M8×25 CSK, 24× 90° gussets, 8× adjustable angle brackets, 80× M8 T-nuts, 72× M8×16",
+            "size": "4040 Slot-8",
+            "qty": "1 kit",
+            "note": "F08"
+          },
+          {
+            "code": "F08-CUSH",
+            "name": "Verhoilu ja hihnat",
+            "spec": "Seat, backrest, 2× arm pads (black leather + 45D foam) + 4× D-ring plates + harness",
+            "size": "Complete set",
+            "qty": "1 set",
+            "note": "F08"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "F01",
+            "coords": "1240 × 560 × 540 mm",
+            "detail": "Polvipenkki erillisillä pehmusteilla"
+          },
+          {
+            "component": "F12",
+            "coords": "1100 × 840 × 920 mm",
+            "detail": "Matala kahden poikkipalkin runko"
+          },
+          {
+            "component": "F07",
+            "coords": "1440 × 1760 × 85 mm",
+            "detail": "Seinään kiinnitettävä X-runko"
+          },
+          {
+            "component": "F06",
+            "coords": "900 × 420 × 2100 mm",
+            "detail": "Valaistu vitriini"
+          },
+          {
+            "component": "F08",
+            "coords": "830 × 820 × 1020 mm",
+            "detail": "Nahkanojatuoli"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "F01 · Kulmakuutiot",
+            "details": "Tarkista kahdeksan kulmakuution M8-päätykierteet."
+          },
+          {
+            "step": 2,
+            "title": "F01 · Sivurungot",
+            "details": "Liu’uta 104 T-mutteria paikoilleen ennen sivurunkojen sulkemista."
+          },
+          {
+            "step": 3,
+            "title": "F01 · Poikkipalkit",
+            "details": "Asenna seitsemän poikkipalkkia ja kaksi sisäkiskoa. Vertaa ristimittoja."
+          },
+          {
+            "step": 4,
+            "title": "F01 · Pehmusteet",
+            "details": "Asenna kaksi vinotukea ja viisi pehmustetta. Tarkista 160 mm:n keskiväli."
+          }
+        ]
+      }
+    ],
+    "open_plans_intro": "Ilmaiset avoimet suunnittelupiirustukset, 4040-alumiinin sahauslistat, reikien koordinaatit ja tulostettavat kokoamisohjeet Frame & Tetheriltä lisenssillä CC BY-NC-SA 4.0."
   },
   "nb": {
     "products": {
       "sectioned-upholstered-bench": {
+        "subtitle": "Spesialtilpasset bondagebenk i ekstrudert aluminium og modulær BDSM-restraintbenk",
+        "ref_size": "1680 × 480 × 500 mm (illustrativ studioreferanse; endelige mål fastsettes på godkjent tegning)",
+        "custom_range": "Lengde (A) 1350–2000 mm · Putebredde 420–580 mm · Hovedputehøyde (B) 440–560 mm",
+        "profile_spec": "EU 4040 / 4080 kraftig ekstrudert 6063-T5/T6-aluminium (veggtykkelse ≥ 2.2 mm), mattsvart eloksert eller pulverlakkert",
+        "workflow": "Godkjenning av 2D/3D-tegning for flerdelt puteoppsett → prøvegodkjenning av trekk, remmer og beslag → rammebearbeiding og flerdelt trekking i Foshan → passforms- og finishkontroll → nøytral forsendelse i flatpakke eller kasse",
         "lead": "Ovenfra ser du bondagebenkens karakteristiske form. Svarte remmer går på tvers av hver pute, fra det brede midtpartiet til de to smale ytterputene.",
         "overview": "Skal spennene fange lyset eller gå i ett med remmene? Be om å få remmer og beslag spesifisert hver for seg i tilbudet.",
         "story": "Vurder rommet fra to forskjellige vinkler. Fra døråpningen, gir en rekke korte puter benken en rytme som kan følge med delingene i veggpaneler eller skap. Fra et nærbilde ser du rammen mellom putene og den smale kanten rundt hver av dem. Å endre antall seksjoner endrer både inntrykket. En lengre sentral pute gir øyet et sted å hvile. Flere kortere delinger viser mer av kanten. Den buede benken tilbyr et roligere alternativ hvis rommet allerede har et sterkt mønster.",
@@ -6159,6 +13934,11 @@ export default {
         ]
       },
       "arched-upholstered-bench": {
+        "subtitle": "Diskret spesialtilpasset spankingbenk i aluminium og bondagebenk for soverom",
+        "ref_size": "1320 × 440 × 520 mm (illustrativ studioreferanse; endelige mål fastsettes på godkjent tegning)",
+        "custom_range": "Lengde (A) 1100–1600 mm · Bredde 380–520 mm · Buehøyde (B) 440–580 mm",
+        "profile_spec": "EU 4040 kraftig ekstrudert 6063-T5/T6-aluminium (veggtykkelse ≥ 2.0 mm), klar satengeloksert eller pulverlakkert",
+        "workflow": "Godkjenning av 2D/3D-kurvetegning → godkjenning av overflate- og buet ribbet møbelstoffprøve → CNC-profilkapping og trekking i Foshan → målkontroll → nøytral eksportforsendelse",
         "lead": "Buen fra en spankingbenk har fått proporsjonene til en benk ved fotenden av sengen. Den røde sømmen henter opp fargen på bondagetauet i soveromsbildet.",
         "overview": "Be om svarte sømmer for et diskret soverom. I et eget lekerom kan kantsnoren hente opp rødfargen fra tau eller mansjetter.",
         "story": "En seng gir allerede et rom en lang, horisontal linje. En ekstra rett linje i bunnen kan få de to delene til å se ut som én hel blokk. Her myknes puten bort fra benken sin topp, og ender rett over en smal, lys base. Den lille skyggen mellom dem gir hvert materiale sin egen form. En fin linje med rør følger kurven i endene. Dette er et lite sted å introdusere fargen fra en veggplater eller et gardin, uten å gjenta den over hele benken.",
@@ -6190,6 +13970,11 @@ export default {
         ]
       },
       "burgundy-upholstered-chair": {
+        "subtitle": "Diskret D/s-tronlenestol og BDSM-lenestol med skjult mansjettskuff",
+        "ref_size": "720 × 680 × 860 mm · Fri setebredde (A) 540 mm · Setehøyde (B) 450 mm (illustrativ referanse)",
+        "custom_range": "Fri setebredde (A) 480–620 mm · Dybde 620–760 mm · Setehøyde (B) 410–490 mm · Tilpasset skuffeklaring",
+        "profile_spec": "EU 4040 presisjonsekstrudert 6063-T5/T6-aluminium (veggtykkelse ≥ 2.0 mm), børstet sølveloksert eller tilpasset mørk finish",
+        "workflow": "Godkjenning av 2D/3D-tegning for sete- og skuffeklaring → prøvegodkjenning av trekk og ramme → aluminiumssammenføyning, skinnetilpasning og trekking i Foshan → kontroll av uttrekk og sømmer → nøytral forsendelse i trekasse",
         "lead": "En vinrød trone for et D/s-ritual begge samtykker til. Når den grunne skuffen lukkes, forsvinner de to polstrede mansjettene under setet.",
         "overview": "Oppgi målene på mansjettene eller halsbåndet, inkludert spennen. Vi kan planlegge fôr og klaring i skuffen uten bilder av samlingen din.",
         "story": "Stolen begynte med et kjent problem. Et lite objekt som vanligvis skal være i nærheten av en stol, ender ofte opp på et bord i nærheten. En skuff under setet holder det innenfor stolens avstand. Fra forfronten følger en smal aluminiumsrekk langs den nedre kanten av puten. Når skuffen åpnes, viser den en fylling som ligner på fargen på setet. Ved å holde denne rekkverken smal, får man mer plass til polstring, men det begrenser også hvor mye som kan oppbevares. Denne avveiingen er verdt å vurdere tidlig.",
@@ -6221,6 +14006,11 @@ export default {
         ]
       },
       "inset-cushion-stool": {
+        "subtitle": "Diskret spesialtilpasset queeningkrakk i aluminium og sminkekrakk med uttakbar pute",
+        "ref_size": "460 × 460 × 470 mm · Senterinnlegg Ø 240 mm (illustrativ studioreferanse)",
+        "custom_range": "Kvadratisk toppbredde (A) 400–540 mm · Tilpasset høyde (B) 410–510 mm · Åpning Ø 190–280 mm",
+        "profile_spec": "EU 3030 / 4040 ekstrudert 6063-T5/T6-aluminium (veggtykkelse ≥ 2.0 mm), satengsølveloksert eller tilpasset pulverlakkert",
+        "workflow": "Godkjenning av 2D/3D-tegning for topp og åpning → prøvegodkjenning av brettet kantsøm og skum → rammemontering og presisjonstrekking av innlegg i Foshan → toleransekontroll av innleggspassform → nøytral kartongforsendelse",
         "lead": "Med puten på plass ser den ut som en krakk ved et sminkebord. Når du løfter av den runde puten, ser du åpningen med polstret kant som kjennetegner en queeningkrakk.",
         "overview": "Lik polstring gjør innlegget mindre synlig. En trekkflik i kontrastfarge kan hente opp fargen fra favoritthalsbåndet.",
         "story": "Kontrasten mellom en sirkel og en firkant er mest tydelig når stolen sees fra over, . Fra den andre siden av rommet, er det tykkelsen på det polstrede overflaten og mengden synlig aluminium du legger merke til. Dette gjør at stolen er et nyttig element å designe i to ulike vinkler. Et tilpasset element kan la den firkantede formen dominere. En annen farge kan trekke oppmerksomheten mot midten. Samme list kan brukes på begge formene, og videreføre en detalj fra en kommode til et mye mindre møbel.",
@@ -6250,6 +14040,11 @@ export default {
         ]
       },
       "canopy-bed": {
+        "subtitle": "Spesialtilpasset bondage-himmelseng i aluminium og BDSM-seng med fire stolper",
+        "ref_size": "2160 × 1720 × 2120 mm · Dimensjonert rundt en 1600 × 2000 mm madrassreferanse (illustrativ visualisering)",
+        "custom_range": "Utvendig bredde (A) 1520–2160 mm · Lengde 2020–2320 mm · Himmelsengshøyde (B) 1950–2350 mm (demonterbare skinner for heistilgang)",
+        "profile_spec": "EU 4080 / 8080 kraftig ekstrudert 6063-T5/T6-aluminium (veggtykkelse ≥ 2.5–3.0 mm), mattsvart eloksert (ingen klassifisering for hengende last er underforstått)",
+        "workflow": "Godkjenning av 3D-tegning for madrass og romklaring → gjennomgang av eloksert overflate og beslag → CNC-bearbeiding av lange skinner og prøvemontering i Foshan → kontroll av sammenføyninger og merking → nøytral demontert forsendelse i trekasse",
         "lead": "Fra døren legger du knapt merke til de svarte ringene. Sett fra hodeputen gir de himmelsengen preg av en bondageseng.",
         "overview": "Be om en tegning som viser hvilke ringer som synes fra døren. Bildet angir ingen belastningsgrense og gir ingen godkjenning for oppheng av personer.",
         "story": "En baldakin-seng kan endre den oppfattede høyden på et rom, selv når det øvre rammet er helt åpent. En rekkverk som følger toppen av et vindu kan få sengen til å føles som en del av arkitekturen. En nedre linje kan gi soveområdet sin egen skala i et høyt rom. Designet som vises, holder madrassen nær de nedre rekkverkene og etterlater sidene åpne. Før du velger en total høyde, sammenlign utsikten fra døren med utsikten fra sengen. Samme rekkverk kan se veldig forskjellig ut fra disse to posisjonene.",
@@ -6278,6 +14073,11 @@ export default {
         ]
       },
       "freestanding-frame": {
+        "subtitle": "Frittstående bondageramme i aluminium og modulært BDSM-slingstativ",
+        "ref_size": "2080 × 900 × 2140 mm (illustrativ studioreferanse; separat steds- og belastningsvurdering kreves)",
+        "custom_range": "Basebredde (A) 1650–2300 mm · Fotdybde 800–1100 mm · Rammehøyde (B) 1950–2350 mm",
+        "profile_spec": "EU 8080 kraftig dobbeltspors ekstrudert 6063-T5/T6-aluminium (veggtykkelse ≥ 3.0 mm) med avstivede føtter (kvalifisert belastningsvurdering kreves før bruk)",
+        "workflow": "Romoppsett og profesjonell teknisk gjennomgang → spesifikasjonsgodkjenning av overflate, sling og beslag → bearbeiding av tunge profiler og full prøvemontering i Foshan → kontroll av mål og festemidler → nøytral demontert eksportkasse",
         "lead": "En mørk slynge henger mellom to løkker med spenner. Den åpne rammen gjør slyngen til et blikkfang i et privat BDSM-rom.",
         "overview": "Slyngen, løkkene og rammen trenger egne spesifikasjoner. En kvalifisert fagperson må vurdere planlagt bruk og belastningsgrenser skriftlig.",
         "story": "Et åpent rammeverk kan virke lite når det står mot en tom vegg, og mye større når det plasseres ved siden av en dør eller sofa. Det elementet som ofte blir oversett i et forfrontperspektiv, er basen. Dens utspring påvirker hvordan folk beveger seg rundt møbelet. Vi begynner med en plan av det faktiske rommet og en visning som viser rammeverket. Å se på dem sammen hjelper med å skille det området møbelet tar opp, fra det området som må forbli fritt rundt det. Plasseringen av sitteområdet påvirker også utsikten over rommet.",
@@ -6307,6 +14107,11 @@ export default {
         ]
       },
       "suspended-daybed": {
+        "subtitle": "Spesialtilpasset hengende BDSM-dagseng i aluminium og arkitektonisk bondageloungeramme",
+        "ref_size": "2140 × 1060 × 2180 mm (illustrativ innendørsreferanse; ikke klassifisert for opphenging av personer)",
+        "custom_range": "Rammelengde (A) 1850–2300 mm · Bredde 900–1300 mm · Mønehøyde (B) 1950–2350 mm",
+        "profile_spec": "EU 6060 / 8080 kraftig ekstrudert 6063-T5/T6-aluminium (veggtykkelse ≥ 2.5–3.0 mm), mørkeloksert eller arkitektonisk pulverlakk",
+        "workflow": "Godkjenning av tegning for innvendig klaring og stedsforhold → godkjenning av innendørs-/UV-trekk og kjettingbeslag → gjæringskåret gavlmaskinering, prøvemontering og todelt putetrekking i Foshan → kvalitetskontroll før utsendelse → nøytral demontert trekasse",
         "lead": "Et rødt panel henger i tynne kjettinger over den nedre puten. Kontrasten mellom stramt metall og mykt trekk gjør oppheng til et visuelt tema i en BDSM-suite.",
         "overview": "La kjettingene skille seg ut eller gå i ett med rammen. Bildet viser ikke at møbelet er egnet for oppheng av en person.",
         "story": "Den formede linjen gir daybeden et tydelig midtpunkt, selv når den står borte fra en vegg. De åpne sidene gir mulighet til å se over hele rommet. Under den høyeste delen, kaster det overpolstrede elementet skygge over det nedre, så å endre fargen på enten overflate endrer hvordan paret ser ut. Et roligere stoff på den ene siden kan få den andre til å skille seg ut. Vi ser på rommet fra hovedinngangen og fra nærliggende sitteplasser før vi bestemmer hvor fremtredende den øvre linjen skal være.",
@@ -6337,6 +14142,11 @@ export default {
         ]
       },
       "red-top-low-table": {
+        "subtitle": "Diskret bondage-salongbord i spesialtilpasset ekstrudert aluminium",
+        "ref_size": "1200 × 640 × 380 mm (illustrativ studioreferanse; ringene er ikke-lastklassifiserte designdetaljer)",
+        "custom_range": "Bordplatens lengde (A) 900–1500 mm · Dybde 500–800 mm · Høyde (B) 330–450 mm",
+        "profile_spec": "EU 4040 kraftig chassis i mattsvart eloksert 6063-T5/T6-aluminium med innfelte ringfester under sargen",
+        "workflow": "Godkjenning av 2D/3D-tegning for sofarekkevidde og gangpassasje → prøvegodkjenning av toppflate, kantprofil og rammefinish → rammeproduksjon og platemontering i Foshan → kontroll av planhet og finish → nøytral forsendelse i flatpakke eller montert kasse",
         "lead": "På den røde bordplaten står en kaffekopp. Like under kanten henger svarte løkker i metallringer, et diskret hint om bondage i stuen.",
         "overview": "Spør hvordan beslagene ser ut fra sofaen. Ringene og løkkene er designforslag uten angitt belastningsgrense.",
         "story": "Et lav bord er ofte synlig fra over, noe som gjør overflaten til et mye større område for farger enn et smalt hyllesystem eller en armlense. I dette designet tar den røde delen mesteparten av utsikten fra sofaen, mens den åpne bunnen gjør at teppet kan sees fra resten av rommet. En tynn, mørk ramme hjelper de to fargene med å møtes. For å vurdere effekten hjemme, kan du legge et stykke papir eller stoff i omtrent samme farge og størrelse på gulvet ved siden av sofaen.",
@@ -6366,6 +14176,11 @@ export default {
         ]
       },
       "full-length-storage-mirror": {
+        "subtitle": "Skjult BDSM-oppbevaringsspeil og diskret helfigurspeilskap for seler og mansjetter",
+        "ref_size": "620 × 460 × 1780 mm (illustrativ studioreferanse; endelig bakre skinneoppsett fastsettes på tegning)",
+        "custom_range": "Bredde 500–780 mm · Fotdybde (A) 400–540 mm · Totalhøyde (B) 1650–1920 mm · Tilpasset avstand mellom bakre skinner",
+        "profile_spec": "EU 4040 mørkeloksert 6063-T5/T6-aluminiumsramme og veltesikker fotbase med sikkerhetsbelagt speilglass",
+        "workflow": "Godkjenning av tegning for siktlinje og rekkevidde til bakre skinner → bekreftelse av rammefinish og sikkerhetsglassbakside → rammemontering, skinnetilpasning og stabilitetstest i Foshan → kontroll av speilflate og kassebeskyttelse → nøytral forsendelse i trekasse",
         "lead": "Et helfigurspeil foran og plass til en bondagesele med tilhørende mansjetter bak. Når speilet vender mot inngangen, er utstyret skjult fra døren.",
         "overview": "Oppgi hvor lang selen er når den henger, og hvor stor plass mansjettene tar. Disse målene er nok til å planlegge plasseringen av stengene.",
         "story": "Et speil kan skjule en rekkverk for noen som står rett foran det, samtidig som det samme rekkverket er synlig fra døren. Plasseringen av speilet er like viktig som designet på baksiden. Tenk deg å komme inn i rommet, gå forbi speilet og vende deg mot et skap. Hver posisjon gir et annet syn på skapet. Å flytte speilet litt fra veggen kan gjøre det lettere å nå rekkverket. Ved å vippe speilet litt, kan man endre hva en besøkende ser i refleksjonen.",
@@ -6397,6 +14212,11 @@ export default {
         ]
       },
       "tabletop-brass-bell": {
+        "subtitle": "Spesialtilpasset D/s-ritualklokke i messing og BDSM-serviceklokke på aluminiumsstativ",
+        "ref_size": "220 × 120 × 260 mm (illustrativ studioreferanse; frittstående eller samlet med rombestillinger)",
+        "custom_range": "Stativbredde (A) 180–280 mm · Dybde 100–150 mm · Totalhøyde (B) 220–320 mm · Tilpasset trekkrem",
+        "profile_spec": "Kompakt stativ i EU 2020 / 3030 mørkeloksert ekstrudert 6063-T5-aluminium med maskinert/støpt messingklokke",
+        "workflow": "Bekreftelse av proporsjoner og overflate → prøvekontroll av messingoverflate og trekkrem → bearbeiding av stativ, messingfinish og klangkontroll → nøytral pakke med beskyttende skuminnlegg eller samlastet forsendelse i trekasse",
         "lead": "For to som deler et D/s-ritual knyttet til tjeneste, kan ett kling med klokken være det avtalte startsignalet. Messingen gjenspeiler ringen på halsbåndet ved siden av.",
         "overview": "Trekkremmen kan hente opp fargen fra et halsbånd eller et øyebind. Fortell hvilken detalj som betyr noe for dere.",
         "story": "Stativet etterlater et åpent rom på hver side av ringen. Når det sees mot en lys vegg, gir de mørke støttene en klar fremstilling av messingen. På et mørkt skap, blir ringen selv det sterkeste detaljen. Ved å matche en finish med en skru eller et bordramme, kan man knytte møbelet til rommet uten å gjenta alle fargene.",
@@ -6578,12 +14398,12 @@ export default {
         "Kan vi sammenligne den lange fasen, den ene enden og hjørnet under samme lys?"
       ],
       "anodized_aluminum": [
-        "Eloksering av aluminium",
+        "Eloksert aluminium",
         "Metallen er fortsatt synlig under overflaten. Sammenlign retningen på pensling og akseptabel variasjon mellom tilstøytende deler.",
         "Kan nabobeleier bli vurdert sammen, mot en godkjent referanse?"
       ],
       "powder_coated_aluminum": [
-        "Aluminium med pulverlakkering",
+        "Pulverlakkert aluminium",
         "Et belegg kan gi en mer jevn farge. Spesifiser glans og overflatetekstur separat, spesielt rundt samlinger og utskjæringer.",
         "Viser prøven den endelige teksturen på en kant og en flat overflate?"
       ],
@@ -6812,6 +14632,46 @@ export default {
         "summary": "Bruk en gjestearrivalprøve og en praktisk møbelprodusentliste over krav til å planlegge en diskret tilpasset benk som fungerer når noen ankommer tidlig eller forblir lengre.",
         "path": "/blog/discreet-custom-bench-guest-room",
         "cover": "/static/journal/discreet-custom-bench-guest-room.webp"
+      },
+      {
+        "slug": "aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "title": "Ekstrudert aluminium vs. sveiset stål vs. heltre for skreddersydde BDSM-møbler",
+        "group": "materials",
+        "summary": "Sammenlign ekstruderte aluminiumsprofiler, sveiset konstruksjonsstål og massivt løvtre på vekt, korrosjonsbestandighet, modularitet, flatpakket frakt og reparerbarhet før du bestiller skreddersydde BDSM-møbler.",
+        "path": "/blog/aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "cover": "/static/journal/aluminum-vs-steel-vs-wood-bdsm-furniture.webp"
+      },
+      {
+        "slug": "discreet-hidden-bdsm-furniture-apartments",
+        "title": "Diskrete og godt skjulte skreddersydde BDSM-møbler for leiligheter",
+        "group": "personal",
+        "summary": "Slik planlegger du diskrete, tosidige BDSM-benker, stoler, queening-krakker, speil og himmelsenger som består siktlinjetesten fra døråpningen i moderne leiligheter og delte hjem.",
+        "path": "/blog/discreet-hidden-bdsm-furniture-apartments",
+        "cover": "/static/journal/discreet-hidden-bdsm-furniture-apartments.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-shipping-cbm-access-guide",
+        "title": "Guide til frakt, emballering, CBM og leveringsadkomst for skreddersydde BDSM-møbler",
+        "group": "professional",
+        "summary": "Lær hvordan du beregner fraktvolum (CBM), sammenligner fly- og sjøfrakt, sjekker klaring i døråpninger og heiser og forbereder diskret internasjonal levering av skreddersydde aluminiumsmøbler.",
+        "path": "/blog/custom-bdsm-furniture-shipping-cbm-access-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-shipping-cbm-access-guide.webp"
+      },
+      {
+        "slug": "commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "title": "Kravspesifikasjon for BDSM-møbler i kommersielle lekerom, studioer og boutiquehoteller",
+        "group": "professional",
+        "summary": "En teknisk anskaffelsesspesifikasjon for interiørarkitekter, boutiquehoteller, fotostudioer og kommersielle lokaler som bestiller slitesterke og rengjøringsvennlige skreddersydde BDSM-møbler i aluminium.",
+        "path": "/blog/commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "cover": "/static/journal/commercial-dungeon-studio-hotel-furniture-spec-guide.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "title": "Kostnadsoversikt for spesialtilpassede BDSM-møbler: Materialer, konstruksjon, emballering og guide til tilbudssammenligning",
+        "group": "professional",
+        "summary": "Forstå hva som faktisk styrer prisen på spesialtilpassede BDSM-møbler i ekstrudert aluminium – fra 4040- kontra 8080-profiler, anodisering, trekk og prøver til ISPM-15-eksportemballasje, fraktvolum i CBM og sammenlignbare tilbud.",
+        "path": "/blog/custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-cost-breakdown-quote-guide.webp"
       }
     ],
     "groups": {
@@ -6861,7 +14721,7 @@ export default {
         "title": "Internasjonal frakt",
         "details": [
           "Internasjonale sendinger har korrekte tolldokumenter i samsvar med gjeldende import- og eksportkrav.",
-          "Vi deklarerer de faktiske varene. Du står for fortolling, toll og avgifter."
+          "Vi deklarerer varene korrekt. Det skriftlige tilbudet angir hvem som håndterer importfortolling, toll og avgifter."
         ]
       },
       "support": {
@@ -6916,9 +14776,13 @@ export default {
         "Transport og lokal godkjenning følger etter utsending. Rapporter eventuelle problemer umiddelbart, med ordrenummer."
       ]
     },
-    "shipping": "Vi ordner bare transporten. Du står for fortolling, toll og avgifter, innbæring og montering.",
+    "shipping": "Ved standardfrakt ordner du importfortolling og betaler toll og avgifter. På aktuelle ruter tilbyr vi DDP, der vi tar oss av fortolling, toll og importavgifter. Lossing, innbæring og montering avtales separat skriftlig.",
     "shipping_intro": "Send din by, ditt land, postnummer og mengde. Vi sjekker tilgjengelighet hos fraktleverandør, mål på emballasje, fraktkostnader og overleveringssted før bestillingen er ferdig.",
     "shipping_steps": [
+      [
+        "Kan dere levere med toll og avgifter inkludert?",
+        "DDP-tilbudet angir leveringsstedet, hvem som står som importør og inkluderte kostnader. Ikke legg til toll eller importavgifter på nytt."
+      ],
       [
         "Lag en pakkeliste.",
         "Vurder beskyttende hjørner, polstring og esker. Be om hvert pakkenummer, ytre mål, brutto vekt og antall. Bruk estimater for planlegging og bekreftede pakke-tall for bestilling."
@@ -6998,11 +14862,1032 @@ export default {
     },
     "blank": "Tom PDF-mal",
     "schedule": "Last ned regneark",
-    "fit_advice": "En lege i teamet gir formgiverne råd under utformingen."
+    "fit_advice": "En lege i teamet gir formgiverne råd under utformingen.",
+    "open_plans": [
+      {
+        "id": "foldable-4040-stealth-bench",
+        "title": "Sammenleggbar diskret 4040-benk",
+        "summary": "Åpen tegning #01: byggespesifikasjon, 4040-stykkliste i aluminium med 26 poster, hullkoordinater i millimeter og utskriftsklar monteringsveiledning i PDF for en sammenleggbar diskret benk (1200 x 560 x 480 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/foldable-4040-stealth-bench",
+        "markdown_path": "/open-plans/foldable-4040-stealth-bench.md",
+        "hero_image": "/static/open-plans/foldable-4040-stealth-bench/01-incline.webp",
+        "dimensions": "1200 x 560 x 480 mm (folded 175 mm)",
+        "backrest_angles": "0 / 15 / 30 / 45 deg",
+        "anchor_points": "8 x DIN 580 M8",
+        "bom_count": 26,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Last ned konstruksjonsveiledning (PDF)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Last ned Excel-stykkliste (.xlsx)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Last ned CSV-kappeliste (.csv)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A1",
+            "name": "Langsgående hovedsideskinner",
+            "spec": "4040 kraftig 6063-T5/T6 svarteloksert, gods >= 2.2 mm",
+            "size": "1200",
+            "qty": "2",
+            "note": "Forhåndslast 18 stk M8 T-spormutre per skinne før endelokk settes på"
+          },
+          {
+            "code": "A2",
+            "name": "Hovedrammens tverrbjelker",
+            "spec": "4040 kraftig svarteloksert",
+            "size": "260",
+            "qty": "3",
+            "note": "Monteres ved X = 60, 430, 1140 mm"
+          },
+          {
+            "code": "A3",
+            "name": "Innfelt sentral bærer for justeringsskinne",
+            "spec": "2020 svarteloksert aluminium",
+            "size": "670",
+            "qty": "1",
+            "note": "I flukt med undersiden av A1 mellom X = 430 og 1140 mm"
+          },
+          {
+            "code": "B1",
+            "name": "Brede veltesikre fotbjelker",
+            "spec": "4040 kraftig svarteloksert",
+            "size": "560",
+            "qty": "2",
+            "note": "Fremre og bakre gulvfot for sidestabilitet"
+          },
+          {
+            "code": "B2",
+            "name": "Vertikale beinsøyler",
+            "spec": "4040 kraftig svarteloksert",
+            "size": "300",
+            "qty": "4",
+            "note": "Senteravstand 300 mm; topp bærer direkte under A1"
+          },
+          {
+            "code": "B3",
+            "name": "Beinportalens øvre tverrstag",
+            "spec": "4040 kraftig svarteloksert",
+            "size": "260",
+            "qty": "2",
+            "note": "Monteres 40 mm under toppen av B2-søylene"
+          },
+          {
+            "code": "C1-BAR",
+            "name": "Fremre ankelrullestang",
+            "spec": "Ø 25 x 2.0 mm rustfritt eller svart stålrør",
+            "size": "420",
+            "qty": "1",
+            "note": "Avtakbar frontrulle montert ved H = 180 mm"
+          },
+          {
+            "code": "C1-FOAM",
+            "name": "Ankelrulleputer i NBR",
+            "spec": "Svart lukket-cellet NBR-skum, ID 24 x OD 80 mm",
+            "size": "160",
+            "qty": "2",
+            "note": "Tres på ytterendene av C1-BAR"
+          },
+          {
+            "code": "C2-RACK",
+            "name": "Innfelt 3-hakks ståljusteringsskinne",
+            "spec": "6 mm pulverlakkert stål, 3 daler og 4 kammer",
+            "size": "340 x 36 x 6",
+            "qty": "1",
+            "note": "Kammene ligger minst 20 mm under toppen av A1"
+          },
+          {
+            "code": "C2-ARM",
+            "name": "Dobbel flatståls støttearm for ryggstøtte",
+            "spec": "To 20 x 4 mm flatstål med Ø 12 mm rustfri bolt",
+            "size": "260",
+            "qty": "1",
+            "note": "Sammenlagt høyde 16 mm med låsebolt med trekkring"
+          },
+          {
+            "code": "C2-BRKT",
+            "name": "Gaffelbrakett for ryggstøtteledd",
+            "spec": "4 mm pulverlakkert U-brakett i stål",
+            "size": "90 x 50 x 32",
+            "qty": "1",
+            "note": "Boltes til P1 ved u = 360 mm, v = +/-18 mm"
+          },
+          {
+            "code": "D1",
+            "name": "Sammenleggbare diagonale beinlåsestag",
+            "spec": "5 mm pulverlakkert flatstål, 240.0 mm senteravstand",
+            "size": "270 x 25 x 5",
+            "qty": "4",
+            "note": "Nedre ledd på B2; øvre stjerneratt på A1"
+          },
+          {
+            "code": "T1",
+            "name": "Skjult oppbevaringsbrett under setet",
+            "spec": "1.5 mm pulverlakkert stål- eller aluminiumsbrett",
+            "size": "310 x 250 x 35",
+            "qty": "1",
+            "note": "Henger i bakre rom under magnetsetet P2"
+          },
+          {
+            "code": "P1",
+            "name": "Vippbar ryggstøttepute",
+            "spec": "18 mm bjørkefinér, 50 mm 45D-skum, svart skinn",
+            "size": "720 x 340 x 68",
+            "qty": "1",
+            "note": "Monter M6 islagsmutre før trekking"
+          },
+          {
+            "code": "P2",
+            "name": "Avtakbar magnetisk setepute",
+            "spec": "18 mm bjørkefinér, 50 mm 45D-skum, svart skinn",
+            "size": "400 x 340 x 68",
+            "qty": "1",
+            "note": "Monteres ved X = 20 til 420 mm med fire magneter"
+          },
+          {
+            "code": "HW-CORN40",
+            "name": "4040 kraftige hjørnevinkler",
+            "spec": "Svarteloksert støpt aluminium med M8-bolter",
+            "size": "40 x 40",
+            "qty": "24",
+            "note": "12 til hovedrammen og 12 til beinportalene"
+          },
+          {
+            "code": "HW-CORN20",
+            "name": "2020 hjørnevinkler for A3",
+            "spec": "Svartelokserte 2020-braketter med bolter",
+            "size": "20 x 20",
+            "qty": "4",
+            "note": "Fester A3-bæreren til A2-tverrbjelkene"
+          },
+          {
+            "code": "HW-HINGE",
+            "name": "4040 kraftige foldehengsler",
+            "spec": "4040 bladhengsler i svart sinklegering eller stål",
+            "size": "40 x 40",
+            "qty": "4",
+            "note": "Indre flater ved X = 120 og X = 1080 mm"
+          },
+          {
+            "code": "HW-BACKH",
+            "name": "3-tommers rustfrie ryggstøttehengsler",
+            "spec": "304 rustfritt stål, 3.0 mm blad, mattsvart",
+            "size": "75 x 50 x 3",
+            "qty": "2",
+            "note": "Kobler bakkanten av P1 til A2 ved X = 440 mm"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "Forlengede M8 T-spormutre",
+            "spec": "20 mm glidemutter i karbonstål for spor 8",
+            "size": "M8 x 20",
+            "qty": "52",
+            "note": "36 forhåndslastet i A1-skinner pluss 16 til bein"
+          },
+          {
+            "code": "HW-KNOB",
+            "name": "M8 låseratt med stjernegrep",
+            "spec": "Svart nylonratt med M8 x 25 rustfri gjengestang",
+            "size": "M8 x 25",
+            "qty": "4",
+            "note": "Løsne to omdreininger for verktøyfri sammenlegging av bein"
+          },
+          {
+            "code": "HW-BOLT",
+            "name": "Sett med unbrakoskruer i kvalitet 8.8",
+            "spec": "Svartoksiderte ISO 4762 M8- og M6-skruer med skiver",
+            "size": "M8 / M6",
+            "qty": "1",
+            "note": "Inkluderer fire M8 låsemutre og dreiehylser"
+          },
+          {
+            "code": "HW-EYE",
+            "name": "Smidde M8 øyebolter",
+            "spec": "304 rustfri DIN 580 med nylonskiver",
+            "size": "M8",
+            "qty": "8",
+            "note": "Fire på A1-skinner og fire på endene av B1-føttene"
+          },
+          {
+            "code": "HW-MAG",
+            "name": "Forsenkede neodymmagneter",
+            "spec": "N52 Ø 20 x 4 mm magneter med motplater",
+            "size": "20 x 4",
+            "qty": "4",
+            "note": "Holder P2-seteputen på plass uten synlige låser"
+          },
+          {
+            "code": "HW-FOOT",
+            "name": "Leddede justeringsføtter i gummi",
+            "spec": "M8 gjenget spindel med Ø 40 mm gummipute",
+            "size": "M8 x 40",
+            "qty": "4",
+            "note": "Monteres under B1-endene ved L = 40 og 520 mm"
+          },
+          {
+            "code": "HW-TRIM",
+            "name": "Spordekklister og 4040-endelokk",
+            "spec": "6 m svart 8 mm PVC-sporlist og 10 endelokk",
+            "size": "40 x 40",
+            "qty": "1",
+            "note": "Dekk alle hudberørte spor og åpne ender"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 60, 430, 1140 mm",
+            "detail": "Indre spor: A2-tverrbjelker og hjørnevinkler"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 150, 350 mm",
+            "detail": "Indre spor: flenser for skjult oppbevaringsbrett T1"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 120, 1080 mm",
+            "detail": "Nedre spor: 4040 innoverfoldende beinhengsler"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 269.5, 930.5 mm",
+            "detail": "Ytre spor: D1 stjernerattlåser for 240.0 mm stag"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 300, 860 mm",
+            "detail": "Ytre spor: øvre DIN 580 M8 øyebolter"
+          },
+          {
+            "component": "A3 + C2",
+            "coords": "X = 640, 740, 840 mm",
+            "detail": "Hakkdaler for 45, 30 og 15 grader; innfelt 20 mm"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 130, 430 mm",
+            "detail": "Øvre spor: B2-beinsøyler med 300 mm senteravstand"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 35, 525 / 40, 520 mm",
+            "detail": "Øvre spor: nedre M8 øyebolter; nedre spor: gummijusteringsføtter"
+          },
+          {
+            "component": "B2 (x4)",
+            "coords": "H = 150 / 260 mm",
+            "detail": "Ytre spor: D1 nedre ledd; indre spor: B3 tverrstag"
+          },
+          {
+            "component": "P1-plate",
+            "coords": "u = 360, v = +/-18 mm",
+            "detail": "Fire M6 islagsmutre for C2 gaffelbrakett"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Forhåndslast 18 M8 T-spormutre i hver A1-skinne",
+            "details": "Før du monterer tverrbjelker eller endelokk, skyver du alle 18 forlengede 20 mm M8 T-spormutre inn i hver A1-skinne (8 indre, 4 ytre, 4 nedre, 2 øvre) og holder omtrentlige posisjoner med maskeringstape."
+          },
+          {
+            "step": 2,
+            "title": "Monter hovedrammen og den innfelte A3-justeringsskinnen",
+            "details": "Bolt A1-skinnene til de tre A2-tverrbjelkene ved X = 60, 430 og 1140 mm og kontroller diagonalene innenfor 1.5 mm. Tilpass 2020-bæreren A3 i flukt med undersiden av A1 og monter den 6 mm justeringsskinnen i stål."
+          },
+          {
+            "step": 3,
+            "title": "Bygg begge 560 mm beinportalene",
+            "details": "Monter to 300 mm B2-søyler på hver 560 mm B1-fotbjelke med 300 mm senteravstand, sett inn B3-tverrstag 40 mm under toppen, og monter justeringsføtter og nedre øyebolter."
+          },
+          {
+            "step": 4,
+            "title": "Monter foldehengsler og 45-graders D1-låsestag",
+            "details": "Fest fire 4040-foldehengsler ved X = 120 og X = 1080 mm, legg 1 mm silikonputer på toppen av B2, plasser søylene tett under A1 og lås de fire 240.0 mm D1-stagene med stjerneratt."
+          },
+          {
+            "step": 5,
+            "title": "Monter ryggstøttens islagsmutre, hengsler og doble støttearm",
+            "details": "Press inn M6 islagsmutre i P1-finérryggen før trekking. Monter de to 3-tommers hengslene på A2 ved X = 440 mm, bolt fast C2-gaffelbraketten og den doble støttearmen, sett inn brettet T1 og legg på magnetsetet P2."
+          },
+          {
+            "step": 6,
+            "title": "Fullfør med ankelrulle, forankringsbolter og dekklister",
+            "details": "Monter den avtakbare skumrullen C1 ved H = 180 mm, stram alle åtte M8 øyebolter minst 10 mm dypt med nylonskiver, trykk 8 mm PVC-deksler inn i eksponerte spor og klikk på alle 10 endelokk."
+          }
+        ]
+      },
+      {
+        "id": "8080-9-ring-portal-gantry",
+        "title": "8080-portalramme med 9 ringer",
+        "summary": "Åpen plan #02: byggespesifikasjon, 16-punkts deleliste i EU 8080-aluminium, kappeplan for 2 x 6000 mm stenger, gjærings- og sporkoordinater i millimeter samt utskriftsklar PDF-monteringsmanual for en portalramme med 9 ringer (2080 x 833.1 x 2140 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/8080-9-ring-portal-gantry",
+        "markdown_path": "/open-plans/8080-9-ring-portal-gantry.md",
+        "hero_image": "/static/open-plans/8080-9-ring-portal-gantry/01-living-room.webp",
+        "dimensions": "2080 x 833.1 x 2140 mm (2144 mm w/ 4 mm caps)",
+        "clear_opening": "1920 x 2060 mm",
+        "anchor_points": "9 x DIN 580 M8 (Slot 10 may use M10)",
+        "bom_count": 16,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Last ned konstruksjonsveiledning (PDF)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Last ned Excel-stykkliste (.xlsx)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Last ned CSV-kappeliste (.csv)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A",
+            "name": "Toppbjelke",
+            "spec": "EU 8080 kraftig 6063-T5/T6 svartanodisert, gods >= 3.0 mm, Slot 8",
+            "size": "1920.0",
+            "qty": "1",
+            "note": "90-graders rettvinklede kutt (+/-0.5 mm); legg inn 17 T-spormuttere på forhånd"
+          },
+          {
+            "code": "B",
+            "name": "Vertikale stolper",
+            "spec": "EU 8080 kraftig 6063-T5/T6 svartanodisert, Slot 8",
+            "size": "2060.0",
+            "qty": "2",
+            "note": "90-graders rettvinklede kutt (+/-0.5 mm); legg inn 20 T-spormuttere per stolpe på forhånd"
+          },
+          {
+            "code": "C",
+            "name": "Fotbjelker",
+            "spec": "EU 8080 kraftig 6063-T5/T6 svartanodisert, Slot 8",
+            "size": "833.1",
+            "qty": "2",
+            "note": "90-graders rettvinklede kutt; i flukt med E-spisser; 12 T-spormuttere per fot"
+          },
+          {
+            "code": "D",
+            "name": "Øvre diagonalstrebere",
+            "spec": "EU 8080 kraftig 6063-T5/T6 svartanodisert, Slot 8",
+            "size": "652.1 L / 492.1 S",
+            "qty": "2",
+            "note": "Speilvendt 45-graders gjæring (+/-0.2 deg); katet 348.0 mm; 4 T-spormuttere hver"
+          },
+          {
+            "code": "E",
+            "name": "Nedre diagonalstrebere",
+            "spec": "EU 8080 kraftig 6063-T5/T6 svartanodisert, Slot 8",
+            "size": "532.5 L / 372.5 S",
+            "qty": "4",
+            "note": "Speilvendt 45-graders gjæring (+/-0.2 deg); katet 263.4 mm; 4 T-spormuttere hver"
+          },
+          {
+            "code": "F",
+            "name": "90-graders dobbeltspors vinkelbraketter",
+            "spec": "Trykkstøpt svart 8-hulls aluminiumsbrakett, 40 mm deling, Slot 8-styreknaster",
+            "size": "80 x 80 x 78",
+            "qty": "6",
+            "note": "2 oppe + 4 ved fot; 8 skruer hver (48 totalt); 9 til 11 mm flens"
+          },
+          {
+            "code": "G",
+            "name": "45-graders spissvinklede braketter",
+            "spec": "8080 45-graders 4-hulls brakett (eller 24 x 4040 45-graders 2-hulls montert parvis)",
+            "size": "85 x 85 x 78",
+            "qty": "12",
+            "note": "12 spisse hjørner; 4 skruer per hjørne (48 totalt); skrue >= 55 mm fra spiss"
+          },
+          {
+            "code": "H1",
+            "name": "Skruer for 90-graders brakett",
+            "spec": "Svart ISO 4762 unbrakoskrue i fasthetsklasse 10.9/8.8",
+            "size": "M8 x 20",
+            "qty": "48",
+            "note": "For 9 til 11 mm støpte F-flenser; utstikk <= 11.0 mm"
+          },
+          {
+            "code": "H2",
+            "name": "Skruer for 45-graders brakett",
+            "spec": "Svart ISO 4762 unbrakoskrue i fasthetsklasse 10.9/8.8",
+            "size": "M8 x 16",
+            "qty": "48",
+            "note": "For 6 til 8 mm ekstruderte G-flenser; forhindrer bunning mot sporbunnen"
+          },
+          {
+            "code": "H3",
+            "name": "Skivesett for braketter",
+            "spec": "Svart karbonstål DIN 125 planskive + DIN 127 fjærskive",
+            "size": "M8 (OD16 x 1.6)",
+            "qty": "96",
+            "note": "Én planskive pluss én fjærskive per brakettskrue"
+          },
+          {
+            "code": "N1",
+            "name": "Kraftige innskyvbare T-spormuttere",
+            "spec": "Forlenget innskyvbar T-spormutter i karbonstål, 20 til 22 mm, Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "105",
+            "note": "96 til braketter + 9 til øyebolter = nøyaktig 105 (bestill 115 for reserve)"
+          },
+          {
+            "code": "J1",
+            "name": "Smidd øyebolt",
+            "spec": "Smidd lukket øyebolt DIN 580 i 304 rustfritt stål (Slot 10 kan bruke M10)",
+            "size": "M8 x 16-18",
+            "qty": "9",
+            "note": "5 oppe + 4 i stolper; >= 10 mm gjengeinngrep; ingen bøyde trådringer"
+          },
+          {
+            "code": "J2",
+            "name": "Store karosseriskiver",
+            "spec": "Kraftig karosseriskive DIN 9021 i 304 rustfritt stål",
+            "size": "M8 (OD24 x 2.0)",
+            "qty": "9",
+            "note": "Bygger bro over 8.2 mm sporlepper for å fordele last og beskytte overflaten"
+          },
+          {
+            "code": "J3",
+            "name": "Justeringsshims-sett",
+            "spec": "Presisjonsshims i 304 rustfritt stål (18 x 0.5 mm + 18 x 1.0 mm)",
+            "size": "M8 (OD18)",
+            "qty": "1 set",
+            "note": "Justerer alle 9 øyebolter strengt vertikalt ved fullt tiltrekkingsmoment"
+          },
+          {
+            "code": "K",
+            "name": "Kvadratiske 8080-endehetter",
+            "spec": "Svart innskyvbar PA66-nylonhette med 4.0 mm flens, Slot 8",
+            "size": "80 x 80 x 4",
+            "qty": "6",
+            "note": "2 stolpetopper + 4 fotender; monteres til slutt etter alle T-spormuttere"
+          },
+          {
+            "code": "P",
+            "name": "Antiskli-fotputer",
+            "spec": "70A EPDM/NBR-gummilist med 3M-klebeflate",
+            "size": "825 x 76 x 3",
+            "qty": "2",
+            "note": "Undersiden av begge C-føttene; beskytter gulvet og øker friksjonen"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "D · Toppstreber (x2)",
+            "coords": "Kort 492.1 / Lang 652.1 mm",
+            "detail": "Speilvendte 45-graders kutt; indre katetmerke 348.0 mm; gir 997.8 mm fritt spenn på A"
+          },
+          {
+            "component": "E · Bunnstreber (x4)",
+            "coords": "Kort 372.5 / Lang 532.5 mm",
+            "detail": "Speilvendte 45-graders kutt; indre katetmerke 263.4 mm; ytre spisser i flukt med C-ender"
+          },
+          {
+            "component": "Toppringer #1-#5",
+            "coords": "X = 192, 576, 960, 1344, 1728 mm",
+            "detail": "Bjelke A øvre frontspor (Z = 2120 mm); jevn 384 mm deling sentrert ved 960.0 mm"
+          },
+          {
+            "component": "Stolperinger (x4)",
+            "coords": "Z = 520, 1695 mm fra gulv",
+            "detail": "Stolper B fremre indre spor (440 / 1615 mm over C-topp); 63.5 mm klaring over E-spiss"
+          },
+          {
+            "component": "A · Forhåndsinnlegg T-spormuttere (17)",
+            "coords": "Under 6+6 / Front øvre 5",
+            "detail": "Underspor: L-Fx2, L-Gx1, R-Gx1, R-Fx2; fremre øvre spor: 5 muttere for øyebolter"
+          },
+          {
+            "component": "B · Forhåndsinnlegg T-spormuttere (40)",
+            "coords": "20 per stolpe (6+6+3+5)",
+            "detail": "Fremre indre spor nedenfra og opp MÅ være Fx2 -> Gx1 -> Nedre ring -> Øvre ring"
+          },
+          {
+            "component": "C · Forhåndsinnlegg T-spormuttere (24)",
+            "coords": "12 per fot (6 per toppspor)",
+            "detail": "Toppspor forfra og bakover: Foran Gx1, Foran Fx2, Bak Fx2, Bak Gx1"
+          },
+          {
+            "component": "D & E · Forhåndsinnlegg T-spormuttere (24)",
+            "coords": "4 per streber (2 per kortsidespor)",
+            "detail": "Én T-spormutter i hver 45-graders ende for spissvinklet brakett G; skrue >= 55 mm fra spiss"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Prøvekutt avkapp og kontroller skruedybde",
+            "details": "Kutt én 90-graders blokk og én 45-graders prøvebit fra stang #2s ~938 mm reststykke. Prøvetrekk F med M8 x 20 og G med M8 x 16 for å bekrefte null slark, ingen merker i sporbunnen og fri tilgang for 6 mm unbrakonøkkel før seriekapping av D og E."
+          },
+          {
+            "step": 2,
+            "title": "Forhåndsinnlegg alle 105 innskyvbare T-spormuttere",
+            "details": "Skyv alle 105 kraftige 20 til 22 mm T-spormuttere inn i sine angitte spor og fest med maskeringstape. Dobbeltsjekk at begge B-stolpenes fremre indre spor leses Fx2 -> Gx1 -> Nedre ring -> Øvre ring nedenfra og opp."
+          },
+          {
+            "step": 3,
+            "title": "Planmonter øvre portal og toppstrebere D",
+            "details": "Støtt begge B-stolpene med forsiden opp på fire plane klosser med 1920 mm innvendig bredde (2080 mm utvendig), sett inn bjelke A i flukt og monter 2 x F. Rett inn diagonaler innen 1.5 mm, merk av 348.0 mm indre kateter, sett inn 2 x D med 4 x G, trekk til alle 32 øvre skruer vekselvis med moment (18 til 22 N.m) og påfør kontrollmerke."
+          },
+          {
+            "step": 4,
+            "title": "Plasser fotbjelker C og gjennomfør kontrollert tomannsløft",
+            "details": "Påfør 3 mm EPDM-puter under begge C-føttene, riss inn 80 mm stolpemerker ved midtpunktet (416.55 +/- 40 mm) og rett inn C parallelt med 2000.0 mm senteravstand. Med to personer løftes den ~39 kg øvre portalen opp på C, sett inn midlertidige veltestøtter og trekk til 4 x F lett."
+          },
+          {
+            "step": 5,
+            "title": "Monter 4 x bunnstrebere E og slutt-trekk fotbasen",
+            "details": "Merk av 263.4 mm oppover stolpenes front- og bakflater samt langs oversiden av C. Sett inn alle 4 x E-strebere (nedre langkants spisser i flukt med C-endene) med 8 x G. Kontroller lodd innen 1.5 mm/m og null gynging i føttene, momenttrekk alle 64 bunnskruer vekselvis, påfør kontrollmerke og fjern støttene."
+          },
+          {
+            "step": 6,
+            "title": "Juster 9 øyebolter vertikalt og trykk på 6 endehetter",
+            "details": "Sentrer toppring #3 ved X = 960.0 mm, fordel #1/#2/#4/#5 med 384 mm deling og sett stolperingene ved Z = 520 og 1695 mm. Bruk OD24 x 2.0 mm karosseriskiver samt 0.5 og 1.0 mm justeringsshims slik at hver ring låser vertikalt ved fullt moment (>= 10 mm gjengeinngrep). Bank på alle 6 endehetter til slutt."
+          }
+        ]
+      },
+      {
+        "id": "five-piece-aluminum-suite",
+        "title": "Fem møbler i aluminium",
+        "summary": "Knebenken og den lave rammen står foran X-rammen, vitrineskapet og skinnstolen. De fem møblene i svart aluminium har en felles deleliste med 47 poster. Bildene er illustrasjoner. Få en fagperson til å kontrollere veggfester, stabilitet og laster før produksjon. Ingen tillatt belastning er angitt.",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/five-piece-aluminum-suite",
+        "markdown_path": "/open-plans/five-piece-aluminum-suite.md",
+        "hero_image": "/static/open-plans/five-piece-aluminum-suite/01-main-hall.webp",
+        "dimensions": "F01 1240 × 560 × 540 mm / F12 1100 × 840 × 920 mm / F07 1440 × 1760 × 85 mm / F06 900 × 420 × 2100 mm / F08 830 × 820 × 1020 mm",
+        "bom_count": 47,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Last ned konstruksjonsveiledning (PDF)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Last ned Excel-stykkliste (.xlsx)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Last ned CSV-kappeliste (.csv)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "F01-A",
+            "name": "Bunnskinner",
+            "spec": "EU 4040 heavy black, wall ≥2.2 mm, Slot 8",
+            "size": "1160.0 mm",
+            "qty": "2",
+            "note": "F01 Continuous from front 40 mm cube to rear (40+1160 = 1200 mm)"
+          },
+          {
+            "code": "F01-B",
+            "name": "Puteskinner",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "640.0 mm",
+            "qty": "4",
+            "note": "F01 Two outer and two inner rails, 140 mm apart, under the 200 mm pads."
+          },
+          {
+            "code": "F01-C",
+            "name": "Ben",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "392.0 mm",
+            "qty": "4",
+            "note": "F01 40 + 392 + 40 = 472 mm. Add 68 mm upholstery for an overall height of 540 mm."
+          },
+          {
+            "code": "F01-D",
+            "name": "Fremre stolper",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "140.0 mm",
+            "qty": "2",
+            "note": "F01 Between front bottom & top 3-way cubes (40+140+40 = 220 mm)"
+          },
+          {
+            "code": "F01-E",
+            "name": "Sideskinner",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "440.0 mm",
+            "qty": "4",
+            "note": "F01 2 upper saddle side rails + 2 mid-height side tie rails"
+          },
+          {
+            "code": "F01-F",
+            "name": "Tverrbjelker",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "480.0 mm",
+            "qty": "7",
+            "note": "F01 4 floor + 1 front-top + 2 top saddle (40+480+40 = 560.0 mm wide)"
+          },
+          {
+            "code": "F01-K",
+            "name": "Skråstøtter",
+            "spec": "EU 4040 black, 45° mitered lower end",
+            "size": "240.0 mm",
+            "qty": "2",
+            "note": "F01 45° risers from mid cross-frame up to angled knee bolsters"
+          },
+          {
+            "code": "CONN-3WAY",
+            "name": "Hjørnekuber",
+            "spec": "Die-cast black aluminum 40×40×40 mm + cover cap",
+            "size": "40×40×40 mm",
+            "qty": "8",
+            "note": "F01 4 front corners + 4 top saddle corners (M8 end-tap core bores)"
+          },
+          {
+            "code": "CONN-XPLT",
+            "name": "Kryssplater",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Outer mid-height 4-way junctions (F01-B × F01-C × F01-E)"
+          },
+          {
+            "code": "CONN-TPLT",
+            "name": "T-plater",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×80×6 mm",
+            "qty": "4",
+            "note": "F01 2× rear-mid T-joints + 2× lower-mid leg-to-base T-joints"
+          },
+          {
+            "code": "CONN-LPLT",
+            "name": "L-plater",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Rear-bottom corners locking rear F01-C onto continuous F01-A"
+          },
+          {
+            "code": "CONN-GUS90",
+            "name": "Forsterkningsbeslag",
+            "spec": "Die-cast black aluminum w/ Slot-8 tabs",
+            "size": "40×40×38 mm",
+            "qty": "28",
+            "note": "F01 20 for crossbars/frame + 8 for the 2 inner shin rails F01-B"
+          },
+          {
+            "code": "CONN-GUS45",
+            "name": "Vinkelbeslag",
+            "spec": "Extruded black 4040 45° bracket",
+            "size": "45° · 4040",
+            "qty": "4",
+            "note": "F01 Base of both F01-K knee-bolster struts (2 per strut)"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "T-muttere",
+            "spec": "20 mm carbon steel slide-in T-nut, EU Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "104 (115)",
+            "note": "F01 10 X-plt + 20 T-plt + 10 L-plt + 56 gussets + 8 45° = 104 exact Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-16",
+            "name": "Unbrakoskruer",
+            "spec": "ISO 4762 Grade 10.9 black oxide + DIN 125 washers",
+            "size": "M8 × 16",
+            "qty": "104 (115)",
+            "note": "F01 Confirm bolt engagement with the actual plate and slot stack before ordering. Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-CSK",
+            "name": "Forsenkede skruer",
+            "spec": "ISO 10642 black countersunk M8×25",
+            "size": "M8 × 25 CSK",
+            "qty": "24",
+            "note": "F01 3 bolts per 3-way cube (tap profile center bores M8×25 deep)"
+          },
+          {
+            "code": "F01-P1",
+            "name": "Salpute",
+            "spec": "18 mm ply + 50 mm 50D foam + black leather + red piping",
+            "size": "560×540×68 mm",
+            "qty": "1",
+            "note": "F01 Bolts to top saddle rails via 6× M6×25 + M6 pronged T-nuts"
+          },
+          {
+            "code": "F01-P2",
+            "name": "Leggputer",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather + red piping",
+            "size": "640×200×68 mm",
+            "qty": "2",
+            "note": "F01 Dual-rail support (160 mm center gap). 8× M6×25 + pronged nuts"
+          },
+          {
+            "code": "F01-P3",
+            "name": "Kneputer",
+            "spec": "18 mm ply + 45 mm 45D foam + black leather + red piping",
+            "size": "240×180×63 mm",
+            "qty": "2",
+            "note": "F01 Bolts to F01-K top ends via 40×80 L-plates + M6 pronged nuts"
+          },
+          {
+            "code": "F12-A",
+            "name": "Bunnskinner",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1100 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-B",
+            "name": "Tverrbjelker",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "760 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-C",
+            "name": "Stolper",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "880 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-D",
+            "name": "Puteskinner",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1020 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PLT",
+            "name": "L-plater",
+            "spec": "Black steel/alu, bolts centered on T-slot",
+            "size": "120×120×6 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-GUS",
+            "name": "Forsterkningsbeslag",
+            "spec": "Die-cast black aluminum, Slot 8",
+            "size": "40×40×38 mm",
+            "qty": "16",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PAD",
+            "name": "Benkpute",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather",
+            "size": "920×320×68 mm",
+            "qty": "1",
+            "note": "F12"
+          },
+          {
+            "code": "F12-CUFF",
+            "name": "Skinnmansjetter",
+            "spec": "2× Ø110 mm + 2× Ø65 mm + OD24 washers",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F12"
+          },
+          {
+            "code": "F12-HW",
+            "name": "Beslagsett",
+            "spec": "62 exact (order 70) M8 T-nuts, 52 exact (order 60) M8×16, 6× M6×25+pronged nuts, 6× caps, 6× feet",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F12 Confirm the hardware count against the final joint layout before purchase."
+          },
+          {
+            "code": "F07-A",
+            "name": "Diagonalbjelke",
+            "spec": "EU 4080 heavy black, Slot 8",
+            "size": "2150.0 mm",
+            "qty": "1",
+            "note": "F07"
+          },
+          {
+            "code": "F07-B",
+            "name": "Delte armer",
+            "spec": "EU 4080 heavy black, Slot 8 (tucked under hub plates)",
+            "size": "1020.0 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HUB",
+            "name": "Midtplater",
+            "spec": "6 mm black steel (front + back pair)",
+            "size": "220×220×6 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-PLT",
+            "name": "Veggplater",
+            "spec": "8 mm black steel, 4× Ø11 mm holes",
+            "size": "180×180×8 mm",
+            "qty": "4",
+            "note": "F07"
+          },
+          {
+            "code": "F07-CUFF",
+            "name": "Skinnmansjetter",
+            "spec": "4× leather cuffs w/ buckles & D-rings",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HW",
+            "name": "Beslagsett",
+            "spec": "16× M10×80 anchors, 8× M8×65 Gr 10.9 + nyloc nuts, 16× M8×20, 16× M8 T-nuts, 4× 4080 caps",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F07 Reference only. Have the wall, fixings and hub reviewed for the intended loads."
+          },
+          {
+            "code": "F06-A",
+            "name": "Stolper",
+            "spec": "EU 3030 black, Slot 8",
+            "size": "2040.0 mm",
+            "qty": "4",
+            "note": "F06"
+          },
+          {
+            "code": "F06-B",
+            "name": "Tverrbjelker",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "840.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-C",
+            "name": "Sideskinner",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "360.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-CONN",
+            "name": "Koblingssett",
+            "spec": "8× 3030 3-way cubes + 24× M6×20 CSK + 32× 3030 cast 90° gussets + 72× M6 T-nuts & M6×12",
+            "size": "3030 Slot-8",
+            "qty": "1 kit",
+            "note": "F06 Confirm anti-tip fittings separately. The manual also specifies two upper wall brackets."
+          },
+          {
+            "code": "F06-WOOD",
+            "name": "Hyller og skuffer",
+            "spec": "5× 18 mm shelves (838×358), 1× 18 mm divider, 2× drawers (385×340×180) + 350 mm slides, 6 mm back",
+            "size": "Walnut",
+            "qty": "1 set",
+            "note": "F06"
+          },
+          {
+            "code": "F06-LED",
+            "name": "Belysning og stang",
+            "spec": "5× 820 mm black diffuser channels + 24V COB + 60W PSU + Ø16 rod + 8× hooks",
+            "size": "24V 2700K",
+            "qty": "1 kit",
+            "note": "F06"
+          },
+          {
+            "code": "F08-A",
+            "name": "Fremre stolper",
+            "spec": "EU 4040 heavy black, Slot 8 (540+40 cube = 580 arm H)",
+            "size": "540.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-B",
+            "name": "Bakre stolper",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "940.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-C",
+            "name": "Sideskinner",
+            "spec": "EU 4040 heavy black, Slot 8 (40+660+40 = 740 frame D)",
+            "size": "660.0 mm",
+            "qty": "4",
+            "note": "F08"
+          },
+          {
+            "code": "F08-D",
+            "name": "Tverrbjelker",
+            "spec": "EU 4040 heavy black (40+680+40 = 760 frame W. 830 w/ pads)",
+            "size": "680.0 mm",
+            "qty": "5",
+            "note": "F08"
+          },
+          {
+            "code": "F08-X",
+            "name": "Diagonalstag",
+            "spec": "2× 760 mm + 4× 340 mm (37.1°/52.9° miters) + 2× 4 mm X-plates",
+            "size": "EU 4040",
+            "qty": "1 set",
+            "note": "F08 Confirm diagonal lengths and end treatment on a full-size template before cutting."
+          },
+          {
+            "code": "F08-CONN",
+            "name": "Koblingssett",
+            "spec": "4× 3-way cubes + 12× M8×25 CSK, 24× 90° gussets, 8× adjustable angle brackets, 80× M8 T-nuts, 72× M8×16",
+            "size": "4040 Slot-8",
+            "qty": "1 kit",
+            "note": "F08"
+          },
+          {
+            "code": "F08-CUSH",
+            "name": "Trekk og stropper",
+            "spec": "Seat, backrest, 2× arm pads (black leather + 45D foam) + 4× D-ring plates + harness",
+            "size": "Complete set",
+            "qty": "1 set",
+            "note": "F08"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "F01",
+            "coords": "1240 × 560 × 540 mm",
+            "detail": "Knebenk med delte puter"
+          },
+          {
+            "component": "F12",
+            "coords": "1100 × 840 × 920 mm",
+            "detail": "Lav ramme med to tverrbjelker"
+          },
+          {
+            "component": "F07",
+            "coords": "1440 × 1760 × 85 mm",
+            "detail": "Veggmontert X-ramme"
+          },
+          {
+            "component": "F06",
+            "coords": "900 × 420 × 2100 mm",
+            "detail": "Belyst vitrineskap"
+          },
+          {
+            "component": "F08",
+            "coords": "830 × 820 × 1020 mm",
+            "detail": "Lenestol i skinn"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "F01 · Hjørnekuber",
+            "details": "Kontroller M8-gjengene i endene for de åtte hjørnekubene."
+          },
+          {
+            "step": 2,
+            "title": "F01 · Siderammer",
+            "details": "Skyv inn 104 T-muttere før siderammene lukkes."
+          },
+          {
+            "step": 3,
+            "title": "F01 · Tverrbjelker",
+            "details": "Monter sju tverrbjelker og to indre skinner. Sammenlign diagonalene."
+          },
+          {
+            "step": 4,
+            "title": "F01 · Puter",
+            "details": "Monter to skråstøtter og fem puter. Kontroller åpningen på 160 mm i midten."
+          }
+        ]
+      }
+    ],
+    "open_plans_intro": "Gratis åpne konstruksjonstegninger, 4040-kappelister i aluminium, hullkoordinater og utskriftsklare monteringsveiledninger fra Frame & Tether under CC BY-NC-SA 4.0."
   },
   "it": {
     "products": {
       "sectioned-upholstered-bench": {
+        "subtitle": "Panca da bondage in alluminio estruso su misura e panca modulare di contenzione BDSM",
+        "ref_size": "1680 × 480 × 500 mm (riferimento illustrativo di studio; dimensioni definitive stabilite sul disegno approvato)",
+        "custom_range": "Lunghezza (A) 1350–2000 mm · Larghezza cuscino 420–580 mm · Altezza cuscino principale (B) 440–560 mm",
+        "profile_spec": "Alluminio estruso pesante EU 4040 / 4080 6063-T5/T6 (spessore ≥ 2.2 mm), anodizzato nero opaco o verniciato a polvere",
+        "workflow": "Approvazione del disegno 2D/3D di layout multicuscino → conferma campioni di rivestimento, cinghie e ferramenta → lavorazione telaio e tappezzeria multicuscino a Foshan → controllo di accoppiamento e finitura → spedizione neutra smontata o in cassa",
         "lead": "Dall’alto si riconosce la disposizione tipica di una panca da bondage. Le cinghie nere attraversano le imbottiture, dalla larga sezione centrale ai due appoggi laterali più stretti.",
         "overview": "Preferisci fibbie che catturino la luce o che si confondano con le cinghie? Chiedi di indicare separatamente nel preventivo cinghie e componenti metallici.",
         "story": "Considera la stanza da due prospettive. Dal cornicione, una fila di imbottiture corte conferisce al bancone un ritmo che può seguire le divisioni dei pannelli murali o dell'arredamento. Da vicino, si vede il confine tra le imbottiture e il sottile bordo che le circonda. Modificando il numero di sezioni, si alterano entrambe le impressioni. Un'imbottitura centrale più lunga offre un punto di appoggio per l'occhio. Diverse sezioni più corte rivelano maggiormente i bordi. Il bancone a forma di arco offre un'alternativa più sobria se la stanza presenta già un motivo dominante.",
@@ -7034,6 +15919,11 @@ export default {
         ]
       },
       "arched-upholstered-bench": {
+        "subtitle": "Panca da spanking discreta in alluminio su misura e panca da bondage da camera",
+        "ref_size": "1320 × 440 × 520 mm (riferimento illustrativo di studio; dimensioni definitive stabilite sul disegno approvato)",
+        "custom_range": "Lunghezza (A) 1100–1600 mm · Larghezza 380–520 mm · Altezza arco (B) 440–580 mm",
+        "profile_spec": "Alluminio estruso pesante EU 4040 6063-T5/T6 (spessore ≥ 2.0 mm), anodizzato satinato naturale o verniciato a polvere",
+        "workflow": "Approvazione del disegno di curvatura 2D/3D → conferma campioni di finitura e rivestimento curvo a coste → taglio CNC dei profili e tappezzeria a Foshan → controllo dimensionale → spedizione export neutra",
         "lead": "La curva di una panca da spanking incontra le proporzioni di una panca da fondo letto. Le cuciture rosse riprendono il colore della corda da bondage nell’immagine della camera.",
         "overview": "Per una camera discreta, valuta cuciture nere. In una stanza dedicata al gioco, il bordino può riprendere il rosso delle corde o dei polsini.",
         "story": "Un letto stesso conferisce alla stanza un’impronta orizzontale significativa. Una seconda linea orizzontale alla base può far sembrare i due elementi un unico blocco. Qui, l'imbottitura si allontana dalla sommità del banchetto e termina appena sopra una base sottile e luminosa. L'ombra piccola tra i due elementi permette a ciascun materiale di avere la propria definizione. Una sottile linea di imbottitura segue la curva ad entrambe le estremità. È un piccolo spazio per introdurre il colore di un testiera o di una tenda, senza ripeterlo sull'intero banchetto.",
@@ -7065,6 +15955,11 @@ export default {
         ]
       },
       "burgundy-upholstered-chair": {
+        "subtitle": "Poltrona trono D/s discreta e poltrona BDSM con cassetto nascosto per polsini",
+        "ref_size": "720 × 680 × 860 mm · Larghezza utile seduta (A) 540 mm · Altezza seduta (B) 450 mm (riferimento illustrativo)",
+        "custom_range": "Larghezza utile seduta (A) 480–620 mm · Profondità 620–760 mm · Altezza seduta (B) 410–490 mm · Luce utile cassetto su misura",
+        "profile_spec": "Alluminio estruso di precisione EU 4040 6063-T5/T6 (spessore ≥ 2.0 mm), anodizzato argento spazzolato o finitura scura su misura",
+        "workflow": "Approvazione del disegno 2D/3D delle tolleranze di seduta e cassetto → conferma campioni di rivestimento e telaio → carpenteria in alluminio, montaggio guide e tappezzeria a Foshan → controllo scorrimento e cuciture → spedizione neutra in cassa",
         "lead": "Un trono bordeaux per un rituale consensuale di dominazione e sottomissione. Chiuso il cassetto, la coppia di polsini imbottiti scompare sotto la seduta.",
         "overview": "Indicaci le dimensioni dei polsini o del collare, fibbia compresa. Possiamo definire il rivestimento interno e i margini del cassetto senza foto della tua collezione.",
         "story": "Lo sgabello ha iniziato con un problema familiare: un piccolo oggetto che normalmente si trova vicino a uno sgabello tende spesso ad appoggiarsi a un tavolo nelle vicinanze. Un vano sotto il sedile lo mantiene all'interno delle dimensioni dello sgabello. Dal davanti, una sottile barra in alluminio segue il bordo inferiore del cuscino. Aprire il vano rivela un rivestimento dal colore simile a quello del sedile. Mantenere questa striscia di metallo stretta permette di avere più spazio per l'imbottitura, ma allo stesso tempo limita l'altezza di ciò che può essere conservato. Questo compromesso merita di essere valutato fin dall'inizio.",
@@ -7096,6 +15991,11 @@ export default {
         ]
       },
       "inset-cushion-stool": {
+        "subtitle": "Sgabello da queening discreto in alluminio su misura e sgabello da toeletta con inserto estraibile",
+        "ref_size": "460 × 460 × 470 mm · Inserto centrale Ø 240 mm (riferimento illustrativo di studio)",
+        "custom_range": "Larghezza piano quadrato (A) 400–540 mm · Altezza su misura (B) 410–510 mm · Apertura Ø 190–280 mm",
+        "profile_spec": "Alluminio estruso EU 3030 / 4040 6063-T5/T6 (spessore ≥ 2.0 mm), anodizzato argento satinato o verniciato a polvere su misura",
+        "workflow": "Approvazione del disegno 2D/3D di piano e apertura → conferma campioni di cucitura a bordo ripiegato e imbottitura → assemblaggio telaio e tappezzeria inserto di precisione a Foshan → controllo tolleranza d’incastro → spedizione neutra in cartone",
         "lead": "Con il cuscino inserito sembra uno sgabello da toeletta. Sollevando il cuscino rotondo appare l’apertura dal bordo imbottito tipica di uno sgabello da queening.",
         "overview": "Un rivestimento uniforme rende l’inserto meno evidente. La linguetta a contrasto può richiamare il colore del tuo collare preferito.",
         "story": "Il contrasto tra un cerchio e un quadrato è più evidente quando lo sgabello viene visto dall'alto. Da lontano nella stanza, si notano lo spessore del rivestimento e la quantità di alluminio a vista. Questo lo rende un pezzo particolarmente adatto per essere progettato in due prospetti. Un inserto coordinato permette al quadrato di dominare. Un colore diverso attira l'attenzione al centro. Lo stesso profilo può essere utilizzato sia per il cerchio che per il quadrato, portando un dettaglio da una poltrona da dressing in un pezzo molto più piccolo.",
@@ -7125,6 +16025,11 @@ export default {
         ]
       },
       "canopy-bed": {
+        "subtitle": "Letto a baldacchino bondage in alluminio su misura e letto BDSM a quattro colonne",
+        "ref_size": "2160 × 1720 × 2120 mm · Dimensionato su materasso di riferimento 1600 × 2000 mm (rendering illustrativo)",
+        "custom_range": "Larghezza esterna (A) 1520–2160 mm · Lunghezza 2020–2320 mm · Altezza baldacchino (B) 1950–2350 mm (correnti smontabili per accesso in ascensore)",
+        "profile_spec": "Alluminio estruso pesante EU 4080 / 8080 6063-T5/T6 (spessore ≥ 2.5–3.0 mm), anodizzato nero opaco (nessuna portata certificata per sospensione implicita)",
+        "workflow": "Approvazione del disegno 3D materasso e ingombri stanza → verifica finitura anodizzata e ferramenta → lavorazione CNC dei correnti lunghi e preassemblaggio di prova a Foshan → controllo giunzioni ed etichettatura → spedizione neutra smontata in cassa",
         "lead": "Dalla porta gli anelli neri si notano appena. Visti dal cuscino, danno a questo baldacchino il carattere di un letto da bondage.",
         "overview": "Chiedi un disegno che mostri quali anelli si vedono dalla porta. Il rendering non indica la portata e non autorizza la sospensione di persone.",
         "story": "Un letto con baldacchino modifica l'altezza percepita di una stanza, anche quando la struttura superiore è completamente aperta. Una ringhiera che segue il bordo di una finestra può far sentire il letto integrato nell'architettura. Una linea inferiore può dare al letto la propria dimensione in una stanza alta. Il design presentato mantiene il materasso vicino alle ringhiere inferiori e lascia i lati aperti. Prima di scegliere l'altezza complessiva, confrontare la vista dalla porta con la vista dal letto. La stessa traversa può apparire molto diversa da queste due prospettive.",
@@ -7153,6 +16058,11 @@ export default {
         ]
       },
       "freestanding-frame": {
+        "subtitle": "Telaio autoportante da bondage in alluminio e struttura modulare per sling BDSM",
+        "ref_size": "2080 × 900 × 2140 mm (riferimento illustrativo di studio; verifica del sito e dei carichi richiesta separatamente)",
+        "custom_range": "Larghezza base (A) 1650–2300 mm · Profondità piedi 800–1100 mm · Altezza telaio (B) 1950–2350 mm",
+        "profile_spec": "Alluminio estruso pesante a doppia cava EU 8080 6063-T5/T6 (spessore ≥ 3.0 mm) con piedi dotati di fazzoletti di rinforzo (valutazione qualificata del carico richiesta prima dell’uso)",
+        "workflow": "Layout ambiente e verifica tecnica professionale → conferma specifiche di finitura, sling e ferramenta → lavorazione dei profili pesanti e preassemblaggio completo di prova a Foshan → controllo dimensionale e della bulloneria → cassa export neutra smontata",
         "lead": "Una seduta sling scura è sospesa tra due asole con fibbie. La struttura aperta ne fa il punto focale di una stanza privata dedicata al BDSM.",
         "overview": "Seduta, asole e telaio richiedono specifiche distinte. Un professionista qualificato deve valutare per iscritto l’uso previsto e i limiti di carico.",
         "story": "Un telaio aperto può apparire piccolo di fronte a un muro vuoto, e molto più grande se posizionato accanto a una porta o un divano. L'elemento più facilmente trascurato nella vista frontale è la base. I suoi bordi sporgenti influenzano il modo in cui le persone si muovono intorno al mobile. Iniziamo con un progetto della stanza reale e una visuale che mostra il telaio. Osservare questi due elementi insieme aiuta a distinguere lo spazio occupato dal mobile da quello che deve rimanere libero intorno ad esso. Anche la posizione del sedile influisce sulla visuale nella stanza.",
@@ -7182,6 +16092,11 @@ export default {
         ]
       },
       "suspended-daybed": {
+        "subtitle": "Daybed sospeso BDSM in alluminio su misura e telaio lounge architettonico da bondage",
+        "ref_size": "2140 × 1060 × 2180 mm (riferimento illustrativo da interno; non certificato per la sospensione di persone)",
+        "custom_range": "Lunghezza telaio (A) 1850–2300 mm · Larghezza 900–1300 mm · Altezza al colmo (B) 1950–2350 mm",
+        "profile_spec": "Alluminio estruso pesante EU 6060 / 8080 6063-T5/T6 (spessore ≥ 2.5–3.0 mm), anodizzato scuro o verniciato a polvere architettonica",
+        "workflow": "Approvazione del disegno degli ingombri interni e delle condizioni del sito → conferma rivestimento interni/UV e catene → lavorazione dei timpani a ugnatura, preassemblaggio di prova e tappezzeria a doppio cuscino a Foshan → controllo pre-spedizione → cassa neutra smontata",
         "lead": "Un pannello rosso è sospeso su sottili catene sopra il cuscino inferiore. Il contrasto tra metallo in tensione e morbida imbottitura evoca il tema della sospensione in una suite BDSM.",
         "overview": "Puoi mettere in risalto le catene o armonizzarle con il telaio. L’immagine non dimostra che il mobile sia adatto a sospendere una persona.",
         "story": "La forma inclinata conferisce al daybed un punto focale chiaro, anche quando è lontano da una parete. I lati aperti permettono di godere della vista su tutta la stanza. Sotto la parte più alta, l'elemento imbottito superiore proietta un'ombra sulla parte inferiore, quindi cambiare il colore di una delle due superfici modifica l'aspetto complessivo della coppia. Utilizzare un tessuto più sobrio su un livello può far risaltare l'altro. Valutiamo la stanza sia dall'ingresso principale che da eventuali sedute circostanti, per decidere quanto far risaltare la parte superiore.",
@@ -7212,6 +16127,11 @@ export default {
         ]
       },
       "red-top-low-table": {
+        "subtitle": "Tavolino da caffè bondage discreto in alluminio estruso su misura",
+        "ref_size": "1200 × 640 × 380 mm (riferimento illustrativo di studio; gli anelli sono dettagli di design privi di portata certificata)",
+        "custom_range": "Lunghezza piano (A) 900–1500 mm · Profondità 500–800 mm · Altezza (B) 330–450 mm",
+        "profile_spec": "Telaio in alluminio pesante EU 4040 6063-T5/T6 anodizzato nero opaco con attacchi ad anello incassati sotto il traverso",
+        "workflow": "Approvazione del disegno 2D/3D di raggiungibilità dal divano e passaggio → conferma campioni di piano, profilo bordo e finitura telaio → fabbricazione telaio e accoppiamento piano a Foshan → controllo planarità e finitura → spedizione neutra smontata o assemblata in cassa",
         "lead": "Sul piano rosso c’è una tazza di caffè. Sotto il bordo, le asole nere appese agli anelli metallici portano nel soggiorno un discreto richiamo al bondage.",
         "overview": "Chiedi come apparirebbero i dettagli metallici dal divano. Gli anelli e le asole sono riferimenti estetici senza portata dichiarata.",
         "story": "Un tavolo basso è spesso visibile da sopra, il che rende la sua superficie un’area di colore molto più ampia rispetto a uno scaffale stretto o a un bracciolo. In questo progetto, il top rosso occupa la maggior parte della visuale dal divano, mentre la base aperta permette al tappeto di rimanere visibile dall'altra parte della stanza. Un bordo scuro sottile aiuta a far incontrare i due colori. Per valutare l'effetto a casa, posizionare un pezzo di carta o tessuto dello stesso colore e dimensione sul pavimento accanto al divano.",
@@ -7241,6 +16161,11 @@ export default {
         ]
       },
       "full-length-storage-mirror": {
+        "subtitle": "Specchio contenitore BDSM nascosto e mobile specchiera discreto per imbracature e polsini",
+        "ref_size": "620 × 460 × 1780 mm (riferimento illustrativo di studio; configurazione finale dei binari posteriori definita a disegno)",
+        "custom_range": "Larghezza 500–780 mm · Profondità base (A) 400–540 mm · Altezza totale (B) 1650–1920 mm · Passo binari posteriori su misura",
+        "profile_spec": "Cornice perimetrale e base antiribaltamento in alluminio EU 4040 6063-T5/T6 anodizzato scuro con vetro a specchio con pellicola di sicurezza",
+        "workflow": "Approvazione del disegno di visuale e accessibilità ai binari posteriori → conferma finitura cornice e supporto vetro di sicurezza → assemblaggio cornice, montaggio binari e verifica stabilità a Foshan → controllo superficie specchio e protezione imballo → spedizione neutra in cassa di legno",
         "lead": "Davanti, uno specchio a figura intera. Dietro, lo spazio per un’imbracatura da bondage e i polsini coordinati. Con lo specchio rivolto verso l’ingresso, gli accessori restano fuori vista.",
         "overview": "Indicaci la lunghezza dell’imbracatura appesa e lo spazio necessario per i polsini. Per disporre le barre bastano queste misure.",
         "story": "Uno specchio può nascondere un corrimano per una persona in piedi di fronte, pur lasciando il corrimano visibile dalla porta. La posizione del specchio è importante quanto il design della parte posteriore. Immagina di entrare nella stanza, passare davanti allo specchio e voltare verso un armadio. Ogni posizione offre una diversa prospettiva sull'armadio. Uno spostamento del specchio rispetto alla parete può rendere il corrimano più facile da raggiungere. Una leggera rotazione dello specchio può quindi modificare ciò che un visitatore vede nel riflesso.",
@@ -7272,6 +16197,11 @@ export default {
         ]
       },
       "tabletop-brass-bell": {
+        "subtitle": "Campana rituale D/s in ottone su misura e campanello di servizio BDSM su supporto in alluminio",
+        "ref_size": "220 × 120 × 260 mm (riferimento illustrativo di studio; pezzo singolo o abbinato a ordini d’ambiente)",
+        "custom_range": "Larghezza supporto (A) 180–280 mm · Profondità 100–150 mm · Altezza totale (B) 220–320 mm · Cinghia di tiro su misura",
+        "profile_spec": "Supporto compatto in alluminio estruso EU 2020 / 3030 6063-T5 anodizzato scuro con campana in ottone lavorato/fuso",
+        "workflow": "Conferma di proporzioni e finitura → verifica campioni di superficie in ottone e cinghia di tiro → lavorazione del supporto, finitura dell’ottone e verifica del rintocco → spedizione neutra in pacco protetto con schiuma o cassa consolidata",
         "lead": "Per chi condivide un rituale di servizio D/s, un rintocco può segnarne l’inizio concordato. L’ottone della campanella richiama l’anello del collare accanto.",
         "overview": "Il tirante può riprendere il colore di un collare o di una mascherina. Raccontaci quale dettaglio ha un significato particolare per te.",
         "story": "Lo stand lascia uno spazio aperto su entrambi i lati del campanello. Osservato su una parete pallida, i sostegni scuri delineano chiaramente il campanello di ottone. Su un mobile scuro, il campanello stesso diventa il dettaglio più evidente. Coordinare un determinato finitura con una maniglia o con la struttura di un tavolo può integrare l'oggetto nello spazio, senza ripetere ogni colore.",
@@ -7687,6 +16617,46 @@ export default {
         "summary": "Utilizzare una prova guest-arrival e un pratico elenco di requisiti del produttore di mobili per pianificare una panca personalizzata discreta che funziona quando qualcuno arriva presto o rimane più a lungo.",
         "path": "/blog/discreet-custom-bench-guest-room",
         "cover": "/static/journal/discreet-custom-bench-guest-room.webp"
+      },
+      {
+        "slug": "aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "title": "Alluminio estruso vs. acciaio saldato vs. legno massello per mobili BDSM su misura",
+        "group": "materials",
+        "summary": "Confronta profili in alluminio estruso, acciaio strutturale saldato e legno duro massello per peso, resistenza alla corrosione, modularità, spedizione smontata e riparabilità prima di commissionare mobili BDSM su misura.",
+        "path": "/blog/aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "cover": "/static/journal/aluminum-vs-steel-vs-wood-bdsm-furniture.webp"
+      },
+      {
+        "slug": "discreet-hidden-bdsm-furniture-apartments",
+        "title": "Mobili BDSM su misura discreti e nascosti in piena vista per appartamenti",
+        "group": "personal",
+        "summary": "Come progettare panche BDSM, sedie, sgabelli queening, specchi e letti a baldacchino discreti e a doppio uso che superino la prova della linea visiva dalla porta in appartamenti moderni e case condivise.",
+        "path": "/blog/discreet-hidden-bdsm-furniture-apartments",
+        "cover": "/static/journal/discreet-hidden-bdsm-furniture-apartments.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-shipping-cbm-access-guide",
+        "title": "Guida alla spedizione, imballaggio in cassa, CBM e accesso per la consegna di mobili BDSM su misura",
+        "group": "professional",
+        "summary": "Scopri come calcolare il volume di spedizione (CBM), confrontare il trasporto aereo e marittimo, verificare gli ingombri di porte e ascensori e preparare una consegna internazionale discreta di mobili in alluminio su misura.",
+        "path": "/blog/custom-bdsm-furniture-shipping-cbm-access-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-shipping-cbm-access-guide.webp"
+      },
+      {
+        "slug": "commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "title": "Guida alle specifiche di mobili BDSM per playroom commerciali, studi fotografici e boutique hotel",
+        "group": "professional",
+        "summary": "Una guida tecnica alle specifiche di fornitura per interior designer, boutique hotel, studi fotografici e locali commerciali che commissionano mobili BDSM in alluminio su misura durevoli e facili da igienizzare.",
+        "path": "/blog/commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "cover": "/static/journal/commercial-dungeon-studio-hotel-furniture-spec-guide.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "title": "Analisi dei costi dell'arredamento BDSM su misura: materiali, ingegneria, imballaggio e guida al confronto dei preventivi",
+        "group": "professional",
+        "summary": "Scoprite cosa determina davvero il prezzo dell'arredamento BDSM su misura in alluminio estruso: dai profili 4040 vs 8080, anodizzazione, tappezzeria e campionatura fino alle casse da esportazione ISPM-15, al volume di trasporto CBM e al confronto omogeneo tra preventivi.",
+        "path": "/blog/custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-cost-breakdown-quote-guide.webp"
       }
     ],
     "groups": {
@@ -7736,7 +16706,7 @@ export default {
         "title": "Spedizioni internazionali",
         "details": [
           "Le spedizioni internazionali sono accompagnate da documenti doganali accurati secondo i requisiti di importazione ed esportazione applicabili.",
-          "Dichiariamo la merce effettiva. Sdoganamento, dazi e imposte sono a tuo carico."
+          "Dichiariamo la merce effettiva. Il preventivo scritto indica chi si occupa di sdoganamento, dazi e imposte."
         ]
       },
       "support": {
@@ -7791,9 +16761,13 @@ export default {
         "Le operazioni di trasporto e la verifica locale avvengono dopo l'invio. Segnalare qualsiasi problema immediatamente, indicando il riferimento dell'ordine."
       ]
     },
-    "shipping": "Organizziamo solo il trasporto. Spettano a te lo sdoganamento, il pagamento di dazi e imposte, il trasporto all’interno e l’installazione.",
+    "shipping": "Con la spedizione standard gestisci lo sdoganamento e paghi dazi e imposte. Sulle tratte disponibili offriamo la resa DDP e ci occupiamo noi di sdoganamento, dazi e imposte di importazione. Scarico, trasporto all’interno e montaggio sono esclusi salvo accordo scritto.",
     "shipping_intro": "Inviate la vostra città, paese, codice postale e quantità. Verifichiamo la disponibilità del corriere, le dimensioni del pacco, i costi di spedizione e il punto di consegna prima di confermare l'ordine.",
     "shipping_steps": [
+      [
+        "Potete consegnare con dazi e imposte inclusi?",
+        "Il preventivo DDP specifica il punto di consegna, gli accordi sull’importatore e i costi inclusi. Non aggiungere di nuovo dazi o imposte di importazione."
+      ],
       [
         "Elabora la lista di imballaggio.",
         "Si preghino di includere angoli protettivi, imbottiture e scatole di cartone. Richiedano il numero di ogni pacco, le dimensioni esterne, il peso lordo e la quantità. Utilizzino stime per la pianificazione e dati di imballaggio confermati per la prenotazione."
@@ -7873,11 +16847,1032 @@ export default {
     },
     "blank": "PDF vuoto",
     "schedule": "Scarica foglio di calcolo",
-    "fit_advice": "Un medico del nostro team affianca i designer durante la progettazione."
+    "fit_advice": "Un medico del nostro team affianca i designer durante la progettazione.",
+    "open_plans": [
+      {
+        "id": "foldable-4040-stealth-bench",
+        "title": "Panca discreta pieghevole 4040",
+        "summary": "Progetto aperto #01: specifica costruttiva, BOM da 26 voci in alluminio 4040, coordinate millimetriche di foratura e manuale di montaggio PDF stampabile per una panca discreta pieghevole (1200 x 560 x 480 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/foldable-4040-stealth-bench",
+        "markdown_path": "/open-plans/foldable-4040-stealth-bench.md",
+        "hero_image": "/static/open-plans/foldable-4040-stealth-bench/01-incline.webp",
+        "dimensions": "1200 x 560 x 480 mm (folded 175 mm)",
+        "backrest_angles": "0 / 15 / 30 / 45 deg",
+        "anchor_points": "8 x DIN 580 M8",
+        "bom_count": 26,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Scarica il manuale tecnico PDF",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Scarica la BOM Excel (.xlsx)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Scarica la distinta di taglio CSV (.csv)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A1",
+            "name": "Longheroni longitudinali principali",
+            "spec": "Alluminio 4040 rinforzato 6063-T5/T6 anodizzato nero, parete >= 2.2 mm",
+            "size": "1200",
+            "qty": "2",
+            "note": "Precaricare 18 dadi a T M8 per longherone prima di applicare i tappi"
+          },
+          {
+            "code": "A2",
+            "name": "Traverse trasversali del telaio principale",
+            "spec": "Alluminio 4040 rinforzato anodizzato nero",
+            "size": "260",
+            "qty": "3",
+            "note": "Montare a X = 60, 430, 1140 mm"
+          },
+          {
+            "code": "A3",
+            "name": "Supporto centrale incassato per cremagliera",
+            "spec": "Alluminio 2020 anodizzato nero",
+            "size": "670",
+            "qty": "1",
+            "note": "A filo con il fondo di A1 tra X = 430 e 1140 mm"
+          },
+          {
+            "code": "B1",
+            "name": "Barre larghe di base antiribaltamento",
+            "spec": "Alluminio 4040 rinforzato anodizzato nero",
+            "size": "560",
+            "qty": "2",
+            "note": "Base a pavimento anteriore e posteriore per la stabilità laterale"
+          },
+          {
+            "code": "B2",
+            "name": "Colonne verticali delle gambe",
+            "spec": "Alluminio 4040 rinforzato anodizzato nero",
+            "size": "300",
+            "qty": "4",
+            "note": "Interasse 300 mm; la sommità appoggia sotto A1"
+          },
+          {
+            "code": "B3",
+            "name": "Traverse superiori di collegamento portale gambe",
+            "spec": "Alluminio 4040 rinforzato anodizzato nero",
+            "size": "260",
+            "qty": "2",
+            "note": "Montare 40 mm sotto la sommità delle colonne B2"
+          },
+          {
+            "code": "C1-BAR",
+            "name": "Barra anteriore per rullo caviglie",
+            "spec": "Tubo in acciaio inox o acciaio nero Ø 25 x 2.0 mm",
+            "size": "420",
+            "qty": "1",
+            "note": "Rullo anteriore rimovibile montato a H = 180 mm"
+          },
+          {
+            "code": "C1-FOAM",
+            "name": "Imbottiture in NBR per rullo caviglie",
+            "spec": "Schiuma NBR nera a cellule chiuse, DI 24 x DE 80 mm",
+            "size": "160",
+            "qty": "2",
+            "note": "Infilare sulle estremità esterne di C1-BAR"
+          },
+          {
+            "code": "C2-RACK",
+            "name": "Cremagliera incassata in acciaio a 3 tacche",
+            "spec": "Acciaio verniciato a polvere da 6 mm, 3 gole e 4 creste",
+            "size": "340 x 36 x 6",
+            "qty": "1",
+            "note": "Le creste restano almeno 20 mm sotto il bordo superiore di A1"
+          },
+          {
+            "code": "C2-ARM",
+            "name": "Braccio puntone a doppia piattina per schienale",
+            "spec": "Due piattine piatte in acciaio 20 x 4 mm con perno inox Ø 12 mm",
+            "size": "260",
+            "qty": "1",
+            "note": "Altezza ripiegata 16 mm con spina di bloccaggio ad anello"
+          },
+          {
+            "code": "C2-BRKT",
+            "name": "Staffa a forcella oscillante per schienale",
+            "spec": "Staffa a U in acciaio verniciato a polvere da 4 mm",
+            "size": "90 x 50 x 32",
+            "qty": "1",
+            "note": "Si imbullona su P1 a u = 360 mm, v = +/-18 mm"
+          },
+          {
+            "code": "D1",
+            "name": "Controventi diagonali pieghevoli di blocco gambe",
+            "spec": "Piatto in acciaio verniciato a polvere da 5 mm, interasse 240.0 mm",
+            "size": "270 x 25 x 5",
+            "qty": "4",
+            "note": "Perno inferiore su B2; volantino a stella superiore su A1"
+          },
+          {
+            "code": "T1",
+            "name": "Vassoio portaoggetti nascosto sottoseduta",
+            "spec": "Vaschetta in acciaio verniciato a polvere o alluminio da 1.5 mm",
+            "size": "310 x 250 x 35",
+            "qty": "1",
+            "note": "Appeso nel vano posteriore sotto la seduta magnetica P2"
+          },
+          {
+            "code": "P1",
+            "name": "Cuscino schienale reclinabile",
+            "spec": "Multistrato di betulla da 18 mm, schiuma 45D da 50 mm, pelle nera",
+            "size": "720 x 340 x 68",
+            "qty": "1",
+            "note": "Installare le boccole a griffe M6 prima della tappezzeria"
+          },
+          {
+            "code": "P2",
+            "name": "Cuscino seduta magnetico rimovibile",
+            "spec": "Multistrato di betulla da 18 mm, schiuma 45D da 50 mm, pelle nera",
+            "size": "400 x 340 x 68",
+            "qty": "1",
+            "note": "Si monta da X = 20 a 420 mm con quattro magneti"
+          },
+          {
+            "code": "HW-CORN40",
+            "name": "Squadrette angolari rinforzate 4040",
+            "spec": "Alluminio pressofuso anodizzato nero con viti M8",
+            "size": "40 x 40",
+            "qty": "24",
+            "note": "12 per il telaio principale e 12 per i portali delle gambe"
+          },
+          {
+            "code": "HW-CORN20",
+            "name": "Squadrette angolari 2020 per A3",
+            "spec": "Squadrette 2020 anodizzate nere con viti",
+            "size": "20 x 20",
+            "qty": "4",
+            "note": "Fissa il supporto A3 alle traverse A2"
+          },
+          {
+            "code": "HW-HINGE",
+            "name": "Cerniere pieghevoli rinforzate 4040",
+            "spec": "Cerniere piane 4040 in lega di zinco nera o acciaio",
+            "size": "40 x 40",
+            "qty": "4",
+            "note": "Facce interne a X = 120 e X = 1080 mm"
+          },
+          {
+            "code": "HW-BACKH",
+            "name": "Cerniere inox da 3 pollici per schienale",
+            "spec": "Acciaio inox 304, ala da 3.0 mm, nero opaco",
+            "size": "75 x 50 x 3",
+            "qty": "2",
+            "note": "Collega il bordo posteriore di P1 ad A2 a X = 440 mm"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "Dadi a T allungati M8",
+            "spec": "Dadi scorrevoli in acciaio al carbonio da 20 mm per cava 8",
+            "size": "M8 x 20",
+            "qty": "52",
+            "note": "36 precaricati nei longheroni A1 più 16 per le gambe"
+          },
+          {
+            "code": "HW-KNOB",
+            "name": "Volantini a stella di bloccaggio M8",
+            "spec": "Volantino in nylon nero con prigioniero inox M8 x 25",
+            "size": "M8 x 25",
+            "qty": "4",
+            "note": "Allentare di due giri per piegare le gambe senza utensili"
+          },
+          {
+            "code": "HW-BOLT",
+            "name": "Kit viti a testa esagonale incassata classe 8.8",
+            "spec": "Viti ISO 4762 M8 e M6 brunite nere con rondelle",
+            "size": "M8 / M6",
+            "qty": "1",
+            "note": "Include quattro dadi autobloccanti M8 e boccole di perno"
+          },
+          {
+            "code": "HW-EYE",
+            "name": "Golfari maschi forgiati M8",
+            "spec": "Acciaio inox 304 DIN 580 con rondelle in nylon",
+            "size": "M8",
+            "qty": "8",
+            "note": "Quattro sui longheroni A1 e quattro alle estremità dei piedi B1"
+          },
+          {
+            "code": "HW-MAG",
+            "name": "Magneti al neodimio svasati",
+            "spec": "Magneti N52 Ø 20 x 4 mm con rondelle di riscontro",
+            "size": "20 x 4",
+            "qty": "4",
+            "note": "Trattiene il cuscino seduta P2 senza fermi visibili"
+          },
+          {
+            "code": "HW-FOOT",
+            "name": "Piedini livellatori articolati in gomma",
+            "spec": "Stelo filettato M8 con base in gomma Ø 40 mm",
+            "size": "M8 x 40",
+            "qty": "4",
+            "note": "Montare sotto le estremità di B1 a L = 40 e 520 mm"
+          },
+          {
+            "code": "HW-TRIM",
+            "name": "Copricava e tappi terminali 4040",
+            "spec": "6 m di profilo copricava PVC nero da 8 mm e 10 tappi terminali",
+            "size": "40 x 40",
+            "qty": "1",
+            "note": "Coprire tutte le cave a contatto con la pelle e le estremità aperte"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 60, 430, 1140 mm",
+            "detail": "Cava interna: traverse A2 e squadrette angolari"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 150, 350 mm",
+            "detail": "Cava interna: flange del vassoio portaoggetti nascosto T1"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 120, 1080 mm",
+            "detail": "Cava inferiore: cerniere 4040 per chiusura interna delle gambe"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 269.5, 930.5 mm",
+            "detail": "Cava esterna: blocchi a volantino D1 per controventi da 240.0 mm"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 300, 860 mm",
+            "detail": "Cava esterna: golfari superiori DIN 580 M8"
+          },
+          {
+            "component": "A3 + C2",
+            "coords": "X = 640, 740, 840 mm",
+            "detail": "Gole delle tacche per 45, 30 e 15 gradi; incassate di 20 mm"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 130, 430 mm",
+            "detail": "Cava superiore: colonne gambe B2 con interasse 300 mm"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 35, 525 / 40, 520 mm",
+            "detail": "Cava superiore: golfari bassi M8; cava inferiore: piedini livellatori in gomma"
+          },
+          {
+            "component": "B2 (x4)",
+            "coords": "H = 150 / 260 mm",
+            "detail": "Cava esterna: perno inferiore D1; cava interna: traversa B3"
+          },
+          {
+            "component": "Pannello P1",
+            "coords": "u = 360, v = +/-18 mm",
+            "detail": "Quattro boccole a griffe M6 per la staffa a forcella C2"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Precaricare 18 dadi a T M8 in ciascun longherone A1",
+            "details": "Prima di fissare traverse o tappi, inserisci tutti i 18 dadi a T allungati da 20 mm M8 in ciascun longherone A1 (8 interna, 4 esterna, 4 inferiore, 2 superiore) e fermane le posizioni indicative con nastro carta."
+          },
+          {
+            "step": 2,
+            "title": "Assemblare il telaio perimetrale principale e la cremagliera incassata A3",
+            "details": "Imbullona i longheroni A1 alle tre traverse A2 a X = 60, 430 e 1140 mm e verifica le diagonali entro 1.5 mm. Posiziona il supporto 2020 A3 a filo con il fondo di A1 e monta la cremagliera in acciaio da 6 mm."
+          },
+          {
+            "step": 3,
+            "title": "Costruire entrambi i portali gambe da 560 mm",
+            "details": "Monta due colonne B2 da 300 mm su ciascuna barra di base B1 da 560 mm a interasse 300 mm, aggiungi le traverse B3 a 40 mm sotto la sommità e installa i piedini livellatori e i golfari bassi."
+          },
+          {
+            "step": 4,
+            "title": "Montare cerniere pieghevoli e controventi di blocco D1 a 45 gradi",
+            "details": "Fissa quattro cerniere pieghevoli 4040 a X = 120 e X = 1080 mm, applica spessori in silicone da 1 mm sulla sommità di B2, porta le colonne a battuta a filo sotto A1 e blocca i quattro controventi D1 da 240.0 mm con i volantini a stella."
+          },
+          {
+            "step": 5,
+            "title": "Installare dadi dello schienale, cerniere e puntone a doppia piattina",
+            "details": "Inserisci a pressione le boccole a griffe M6 nel multistrato P1 prima della tappezzeria. Monta le due cerniere da 3 pollici su A2 a X = 440 mm, imbullona la forcella C2 e il braccio a doppia piattina, inserisci il vassoio T1 e posiziona la seduta magnetica P2."
+          },
+          {
+            "step": 6,
+            "title": "Completare con rullo caviglie, golfari di ancoraggio e finiture di sicurezza",
+            "details": "Fissa il rullo in schiuma rimovibile C1 a H = 180 mm, serra tutti gli otto golfari M8 per almeno 10 mm di filetto con rondelle in nylon, premi i profili copricava in PVC da 8 mm nelle cave esposte e incastra tutti i 10 tappi terminali."
+          }
+        ]
+      },
+      {
+        "id": "8080-9-ring-portal-gantry",
+        "title": "Portale 8080 a 9 anelli",
+        "summary": "Progetto Aperto #02: specifica costruttiva, distinta materiali a 16 voci in alluminio EU 8080, piano di taglio su 2 x 6000 mm, coordinate millimetriche di tagli inclinati e cave, e manuale di montaggio PDF stampabile per un portale a 9 anelli (2080 x 833.1 x 2140 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/8080-9-ring-portal-gantry",
+        "markdown_path": "/open-plans/8080-9-ring-portal-gantry.md",
+        "hero_image": "/static/open-plans/8080-9-ring-portal-gantry/01-living-room.webp",
+        "dimensions": "2080 x 833.1 x 2140 mm (2144 mm w/ 4 mm caps)",
+        "clear_opening": "1920 x 2060 mm",
+        "anchor_points": "9 x DIN 580 M8 (Slot 10 may use M10)",
+        "bom_count": 16,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Scarica il manuale tecnico PDF",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Scarica la BOM Excel (.xlsx)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Scarica la distinta di taglio CSV (.csv)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A",
+            "name": "Trave superiore",
+            "spec": "EU 8080 pesante 6063-T5/T6 anodizzato nero, parete >= 3.0 mm, Cava 8",
+            "size": "1920.0",
+            "qty": "1",
+            "note": "Tagli ortogonali a 90 gradi (+/-0.5 mm); precaricare 17 dadi a T"
+          },
+          {
+            "code": "B",
+            "name": "Montanti verticali",
+            "spec": "EU 8080 pesante 6063-T5/T6 anodizzato nero, Cava 8",
+            "size": "2060.0",
+            "qty": "2",
+            "note": "Tagli ortogonali a 90 gradi (+/-0.5 mm); precaricare 20 dadi a T per montante"
+          },
+          {
+            "code": "C",
+            "name": "Barre di base",
+            "spec": "EU 8080 pesante 6063-T5/T6 anodizzato nero, Cava 8",
+            "size": "833.1",
+            "qty": "2",
+            "note": "Tagli ortogonali a 90 gradi; a filo con le punte di E; 12 dadi a T per piede"
+          },
+          {
+            "code": "D",
+            "name": "Puntoni diagonali superiori",
+            "spec": "EU 8080 pesante 6063-T5/T6 anodizzato nero, Cava 8",
+            "size": "652.1 L / 492.1 S",
+            "qty": "2",
+            "note": "Tagli a 45 gradi simmetrici (+/-0.2 gradi); cateto 348.0 mm; 4 dadi a T cad."
+          },
+          {
+            "code": "E",
+            "name": "Puntoni diagonali inferiori",
+            "spec": "EU 8080 pesante 6063-T5/T6 anodizzato nero, Cava 8",
+            "size": "532.5 L / 372.5 S",
+            "qty": "4",
+            "note": "Tagli a 45 gradi simmetrici (+/-0.2 gradi); cateto 263.4 mm; 4 dadi a T cad."
+          },
+          {
+            "code": "F",
+            "name": "Squadrette a doppia cava a 90 gradi",
+            "spec": "Squadretta in alluminio pressofuso nero a 8 fori, passo 40 mm, alette Cava 8",
+            "size": "80 x 80 x 78",
+            "qty": "6",
+            "note": "2 sup. + 4 base; 8 viti cad. (48 totali); flangia da 9 a 11 mm"
+          },
+          {
+            "code": "G",
+            "name": "Squadrette acute a 45 gradi",
+            "spec": "Squadretta 8080 a 45 gradi a 4 fori (o 24 x 4040 a 45 gradi a 2 fori montate in coppia)",
+            "size": "85 x 85 x 78",
+            "qty": "12",
+            "note": "12 angoli acuti; 4 viti per angolo (48 totali); vite >= 55 mm dalla punta"
+          },
+          {
+            "code": "H1",
+            "name": "Viti per squadrette a 90 gradi",
+            "spec": "Vite TCEI nera ISO 4762 classe 10.9/8.8",
+            "size": "M8 x 20",
+            "qty": "48",
+            "note": "Per flange pressofuse F da 9 a 11 mm; sporgenza <= 11.0 mm"
+          },
+          {
+            "code": "H2",
+            "name": "Viti per squadrette a 45 gradi",
+            "spec": "Vite TCEI nera ISO 4762 classe 10.9/8.8",
+            "size": "M8 x 16",
+            "qty": "48",
+            "note": "Per flange estruse G da 6 a 8 mm; impedisce la battuta sul fondo cava"
+          },
+          {
+            "code": "H3",
+            "name": "Set di rondelle per squadrette",
+            "spec": "Acciaio al carbonio nero: rondella piana DIN 125 + rondella elastica DIN 127",
+            "size": "M8 (OD16 x 1.6)",
+            "qty": "96",
+            "note": "Una rondella piana più una rondella elastica per ogni vite di squadretta"
+          },
+          {
+            "code": "N1",
+            "name": "Dadi a T scorrevoli pesanti",
+            "spec": "Dado a T scorrevole allungato in acciaio al carbonio, 20-22 mm, Cava 8",
+            "size": "M8 · Cava 8",
+            "qty": "105",
+            "note": "96 per squadrette + 9 per golfari = 105 esatti (ordinarne 115 con scorta)"
+          },
+          {
+            "code": "J1",
+            "name": "Golfari forgiati",
+            "spec": "Golfare chiuso forgiato DIN 580 in acciaio inox 304 (Cava 10 ammette M10)",
+            "size": "M8 x 16-18",
+            "qty": "9",
+            "note": "5 superiori + 4 su montanti; presa >= 10 mm; nessun anello in filo piegato"
+          },
+          {
+            "code": "J2",
+            "name": "Rondelle maggiorate a fascia larga",
+            "spec": "Rondella piana larga pesante DIN 9021 in acciaio inox 304",
+            "size": "M8 (OD24 x 2.0)",
+            "qty": "9",
+            "note": "Scavalca i labbri della cava da 8.2 mm per ripartire il carico e proteggere la finitura"
+          },
+          {
+            "code": "J3",
+            "name": "Kit spessori di fasatura",
+            "spec": "Spessori di precisione in acciaio inox 304 (18 x 0.5 mm + 18 x 1.0 mm)",
+            "size": "M8 (OD18)",
+            "qty": "1 set",
+            "note": "Orienta tutti i 9 golfari rigorosamente in verticale alla coppia finale"
+          },
+          {
+            "code": "K",
+            "name": "Tappi terminali quadri 8080",
+            "spec": "Tappo a pressione in nylon PA66 nero con flangia da 4.0 mm, Cava 8",
+            "size": "80 x 80 x 4",
+            "qty": "6",
+            "note": "2 teste montanti + 4 estremità piedi; installare per ultimi dopo tutti i dadi a T"
+          },
+          {
+            "code": "P",
+            "name": "Strisce di base antiscivolo",
+            "spec": "Striscia in gomma EPDM/NBR 70A con retro adesivo 3M",
+            "size": "825 x 76 x 3",
+            "qty": "2",
+            "note": "Lato inferiore di entrambi i piedi C; protegge il pavimento e aumenta l'aderenza"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "D · Puntone superiore (x2)",
+            "coords": "Corto 492.1 / Lungo 652.1 mm",
+            "detail": "Tagli simmetrici a 45 gradi; quota cateto interno 348.0 mm; lascia 997.8 mm di luce libera su A"
+          },
+          {
+            "component": "E · Puntone di base (x4)",
+            "coords": "Corto 372.5 / Lungo 532.5 mm",
+            "detail": "Tagli simmetrici a 45 gradi; quota cateto interno 263.4 mm; punte esterne a filo con le estremità di C"
+          },
+          {
+            "component": "Anelli superiori #1-#5",
+            "coords": "X = 192, 576, 960, 1344, 1728 mm",
+            "detail": "Cava frontale superiore della trave A (Z = 2120 mm); passo uniforme 384 mm centrato a 960.0 mm"
+          },
+          {
+            "component": "Anelli su montanti (x4)",
+            "coords": "Z = 520, 1695 mm dal pavimento",
+            "detail": "Cava frontale interna dei montanti B (440 / 1615 mm sopra faccia sup. di C); 63.5 mm liberi sopra la punta di E"
+          },
+          {
+            "component": "A · Precarico dadi a T (17)",
+            "coords": "Inferiore 6+6 / Frontale superiore 5",
+            "detail": "Cave inferiori: Sx-Fx2, Sx-Gx1, Dx-Gx1, Dx-Fx2; cava frontale superiore: 5 dadi per golfari"
+          },
+          {
+            "component": "B · Precarico dadi a T (40)",
+            "coords": "20 per montante (6+6+3+5)",
+            "detail": "La cava frontale interna dal basso verso l'alto DEVE essere Fx2 -> Gx1 -> Anello basso -> Anello alto"
+          },
+          {
+            "component": "C · Precarico dadi a T (24)",
+            "coords": "12 per piede (6 per cava superiore)",
+            "detail": "Cave superiori da davanti a dietro: Anteriore Gx1, Anteriore Fx2, Posteriore Fx2, Posteriore Gx1"
+          },
+          {
+            "component": "D & E · Precarico dadi a T (24)",
+            "coords": "4 per puntone (2 per cava sul lato corto)",
+            "detail": "Un dado a T a ciascuna estremità a 45 gradi per squadretta acuta G; vite >= 55 mm dal vertice"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Taglio di prova su sfrido e verifica profondità vite",
+            "details": "Tagliare un blocchetto a 90 gradi e un campione a 45 gradi dallo sfrido di ~938 mm della Barra #2. Eseguire una prova di serraggio di F con M8 x 20 e di G con M8 x 16 per confermare assenza di oscillazioni, nessun segno sul fondo cava e accesso libero alla chiave esagonale da 6 mm prima di tagliare in serie D ed E."
+          },
+          {
+            "step": 2,
+            "title": "Precaricare tutti i 105 dadi a T scorrevoli",
+            "details": "Inserire tutti i 105 dadi a T pesanti da 20-22 mm nelle rispettive cave e fissarli con nastro da carrozziere. Ricontrollare che la cava frontale interna di entrambi i montanti B segua l'ordine Fx2 -> Gx1 -> Anello basso -> Anello alto dal basso verso l'alto."
+          },
+          {
+            "step": 3,
+            "title": "Assemblare in piano il portale superiore e i puntoni D",
+            "details": "Appoggiare entrambi i montanti B rivolti verso l'alto su quattro spessori in bolla a 1920 mm di luce interna (2080 mm esterna), inserire la trave A a filo e montare 2 x F. Mettere in squadra le diagonali entro 1.5 mm, tracciare i cateti interni a 348.0 mm, posizionare 2 x D con 4 x G, serrare in modo alternato tutte le 32 viti superiori (18-22 N·m) e apporre i segni di riscontro."
+          },
+          {
+            "step": 4,
+            "title": "Posizionare i piedi di base C e sollevamento controllato in due persone",
+            "details": "Applicare le strisce in EPDM da 3 mm sotto entrambi i piedi C, tracciare i riferimenti di appoggio da 80 mm al punto medio (416.55 +/- 40 mm) e allineare i piedi C paralleli con interasse 2000.0 mm. In due persone, sollevare il portale superiore da ~39 kg su C, aggiungere puntelli provvisori antiribaltamento e accostare 4 x F."
+          },
+          {
+            "step": 5,
+            "title": "Installare i 4 puntoni di base E e completare il serraggio della base",
+            "details": "Tracciare 263.4 mm in verticale sulle facce anteriore e posteriore dei montanti e lungo le facce superiori di C. Posizionare tutti i 4 puntoni E (punte inferiori del lato lungo a filo con le estremità di C) con 8 x G. Verificare il piombo entro 1.5 mm/m e assenza di dondolamento dei piedi, serrare in modo alternato tutte le 64 viti di base, apporre i segni di riscontro e rimuovere i puntelli."
+          },
+          {
+            "step": 6,
+            "title": "Fasare i 9 golfari e inserire a pressione i 6 tappi terminali",
+            "details": "Centrare l'Anello Superiore #3 a X = 960.0 mm, distanziare #1/#2/#4/#5 con passo 384 mm e posizionare gli anelli sui montanti a Z = 520 e 1695 mm. Usare rondelle larghe OD24 x 2.0 mm più spessori di fasatura da 0.5 e 1.0 mm affinché ogni anello si blocchi in verticale alla coppia finale (presa >= 10 mm). Inserire al termine i 6 tappi terminali."
+          }
+        ]
+      },
+      {
+        "id": "five-piece-aluminum-suite",
+        "title": "Cinque arredi in alluminio",
+        "summary": "La panca e il telaio basso sono di fronte al telaio a X, alla vetrina e alla poltrona in pelle. I cinque arredi in alluminio nero condividono una distinta di 47 voci. Immagini illustrative. Prima della fabbricazione far verificare fissaggi a parete, stabilità e carichi. La portata non è dichiarata.",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/five-piece-aluminum-suite",
+        "markdown_path": "/open-plans/five-piece-aluminum-suite.md",
+        "hero_image": "/static/open-plans/five-piece-aluminum-suite/01-main-hall.webp",
+        "dimensions": "F01 1240 × 560 × 540 mm / F12 1100 × 840 × 920 mm / F07 1440 × 1760 × 85 mm / F06 900 × 420 × 2100 mm / F08 830 × 820 × 1020 mm",
+        "bom_count": 47,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Scarica il manuale tecnico PDF",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Scarica la BOM Excel (.xlsx)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Scarica la distinta di taglio CSV (.csv)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "F01-A",
+            "name": "Longheroni di base",
+            "spec": "EU 4040 heavy black, wall ≥2.2 mm, Slot 8",
+            "size": "1160.0 mm",
+            "qty": "2",
+            "note": "F01 Continuous from front 40 mm cube to rear (40+1160 = 1200 mm)"
+          },
+          {
+            "code": "F01-B",
+            "name": "Guide imbottiture",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "640.0 mm",
+            "qty": "4",
+            "note": "F01 Two outer and two inner rails, 140 mm apart, under the 200 mm pads."
+          },
+          {
+            "code": "F01-C",
+            "name": "Gambe",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "392.0 mm",
+            "qty": "4",
+            "note": "F01 40 + 392 + 40 = 472 mm. Add 68 mm upholstery for an overall height of 540 mm."
+          },
+          {
+            "code": "F01-D",
+            "name": "Montanti anteriori",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "140.0 mm",
+            "qty": "2",
+            "note": "F01 Between front bottom & top 3-way cubes (40+140+40 = 220 mm)"
+          },
+          {
+            "code": "F01-E",
+            "name": "Longheroni laterali",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "440.0 mm",
+            "qty": "4",
+            "note": "F01 2 upper saddle side rails + 2 mid-height side tie rails"
+          },
+          {
+            "code": "F01-F",
+            "name": "Traverse",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "480.0 mm",
+            "qty": "7",
+            "note": "F01 4 floor + 1 front-top + 2 top saddle (40+480+40 = 560.0 mm wide)"
+          },
+          {
+            "code": "F01-K",
+            "name": "Supporti inclinati",
+            "spec": "EU 4040 black, 45° mitered lower end",
+            "size": "240.0 mm",
+            "qty": "2",
+            "note": "F01 45° risers from mid cross-frame up to angled knee bolsters"
+          },
+          {
+            "code": "CONN-3WAY",
+            "name": "Cubi angolari",
+            "spec": "Die-cast black aluminum 40×40×40 mm + cover cap",
+            "size": "40×40×40 mm",
+            "qty": "8",
+            "note": "F01 4 front corners + 4 top saddle corners (M8 end-tap core bores)"
+          },
+          {
+            "code": "CONN-XPLT",
+            "name": "Piastre a croce",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Outer mid-height 4-way junctions (F01-B × F01-C × F01-E)"
+          },
+          {
+            "code": "CONN-TPLT",
+            "name": "Piastre a T",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×80×6 mm",
+            "qty": "4",
+            "note": "F01 2× rear-mid T-joints + 2× lower-mid leg-to-base T-joints"
+          },
+          {
+            "code": "CONN-LPLT",
+            "name": "Piastre a L",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Rear-bottom corners locking rear F01-C onto continuous F01-A"
+          },
+          {
+            "code": "CONN-GUS90",
+            "name": "Fazzoletti di rinforzo",
+            "spec": "Die-cast black aluminum w/ Slot-8 tabs",
+            "size": "40×40×38 mm",
+            "qty": "28",
+            "note": "F01 20 for crossbars/frame + 8 for the 2 inner shin rails F01-B"
+          },
+          {
+            "code": "CONN-GUS45",
+            "name": "Staffe angolari",
+            "spec": "Extruded black 4040 45° bracket",
+            "size": "45° · 4040",
+            "qty": "4",
+            "note": "F01 Base of both F01-K knee-bolster struts (2 per strut)"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "Dadi a T",
+            "spec": "20 mm carbon steel slide-in T-nut, EU Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "104 (115)",
+            "note": "F01 10 X-plt + 20 T-plt + 10 L-plt + 56 gussets + 8 45° = 104 exact Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-16",
+            "name": "Viti a brugola",
+            "spec": "ISO 4762 Grade 10.9 black oxide + DIN 125 washers",
+            "size": "M8 × 16",
+            "qty": "104 (115)",
+            "note": "F01 Confirm bolt engagement with the actual plate and slot stack before ordering. Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-CSK",
+            "name": "Viti svasate",
+            "spec": "ISO 10642 black countersunk M8×25",
+            "size": "M8 × 25 CSK",
+            "qty": "24",
+            "note": "F01 3 bolts per 3-way cube (tap profile center bores M8×25 deep)"
+          },
+          {
+            "code": "F01-P1",
+            "name": "Cuscino a sella",
+            "spec": "18 mm ply + 50 mm 50D foam + black leather + red piping",
+            "size": "560×540×68 mm",
+            "qty": "1",
+            "note": "F01 Bolts to top saddle rails via 6× M6×25 + M6 pronged T-nuts"
+          },
+          {
+            "code": "F01-P2",
+            "name": "Appoggi tibiali",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather + red piping",
+            "size": "640×200×68 mm",
+            "qty": "2",
+            "note": "F01 Dual-rail support (160 mm center gap). 8× M6×25 + pronged nuts"
+          },
+          {
+            "code": "F01-P3",
+            "name": "Appoggi per ginocchia",
+            "spec": "18 mm ply + 45 mm 45D foam + black leather + red piping",
+            "size": "240×180×63 mm",
+            "qty": "2",
+            "note": "F01 Bolts to F01-K top ends via 40×80 L-plates + M6 pronged nuts"
+          },
+          {
+            "code": "F12-A",
+            "name": "Longheroni di base",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1100 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-B",
+            "name": "Traverse",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "760 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-C",
+            "name": "Montanti",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "880 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-D",
+            "name": "Guide imbottiture",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1020 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PLT",
+            "name": "Piastre a L",
+            "spec": "Black steel/alu, bolts centered on T-slot",
+            "size": "120×120×6 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-GUS",
+            "name": "Fazzoletti di rinforzo",
+            "spec": "Die-cast black aluminum, Slot 8",
+            "size": "40×40×38 mm",
+            "qty": "16",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PAD",
+            "name": "Cuscino panca",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather",
+            "size": "920×320×68 mm",
+            "qty": "1",
+            "note": "F12"
+          },
+          {
+            "code": "F12-CUFF",
+            "name": "Polsini in pelle",
+            "spec": "2× Ø110 mm + 2× Ø65 mm + OD24 washers",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F12"
+          },
+          {
+            "code": "F12-HW",
+            "name": "Kit ferramenta",
+            "spec": "62 exact (order 70) M8 T-nuts, 52 exact (order 60) M8×16, 6× M6×25+pronged nuts, 6× caps, 6× feet",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F12 Confirm the hardware count against the final joint layout before purchase."
+          },
+          {
+            "code": "F07-A",
+            "name": "Trave diagonale",
+            "spec": "EU 4080 heavy black, Slot 8",
+            "size": "2150.0 mm",
+            "qty": "1",
+            "note": "F07"
+          },
+          {
+            "code": "F07-B",
+            "name": "Bracci divisi",
+            "spec": "EU 4080 heavy black, Slot 8 (tucked under hub plates)",
+            "size": "1020.0 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HUB",
+            "name": "Piastre centrali",
+            "spec": "6 mm black steel (front + back pair)",
+            "size": "220×220×6 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-PLT",
+            "name": "Piastre a parete",
+            "spec": "8 mm black steel, 4× Ø11 mm holes",
+            "size": "180×180×8 mm",
+            "qty": "4",
+            "note": "F07"
+          },
+          {
+            "code": "F07-CUFF",
+            "name": "Polsini in pelle",
+            "spec": "4× leather cuffs w/ buckles & D-rings",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HW",
+            "name": "Kit ferramenta",
+            "spec": "16× M10×80 anchors, 8× M8×65 Gr 10.9 + nyloc nuts, 16× M8×20, 16× M8 T-nuts, 4× 4080 caps",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F07 Reference only. Have the wall, fixings and hub reviewed for the intended loads."
+          },
+          {
+            "code": "F06-A",
+            "name": "Montanti",
+            "spec": "EU 3030 black, Slot 8",
+            "size": "2040.0 mm",
+            "qty": "4",
+            "note": "F06"
+          },
+          {
+            "code": "F06-B",
+            "name": "Traverse",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "840.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-C",
+            "name": "Longheroni laterali",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "360.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-CONN",
+            "name": "Kit connettori",
+            "spec": "8× 3030 3-way cubes + 24× M6×20 CSK + 32× 3030 cast 90° gussets + 72× M6 T-nuts & M6×12",
+            "size": "3030 Slot-8",
+            "qty": "1 kit",
+            "note": "F06 Confirm anti-tip fittings separately. The manual also specifies two upper wall brackets."
+          },
+          {
+            "code": "F06-WOOD",
+            "name": "Ripiani e cassetti",
+            "spec": "5× 18 mm shelves (838×358), 1× 18 mm divider, 2× drawers (385×340×180) + 350 mm slides, 6 mm back",
+            "size": "Walnut",
+            "qty": "1 set",
+            "note": "F06"
+          },
+          {
+            "code": "F06-LED",
+            "name": "Illuminazione e asta",
+            "spec": "5× 820 mm black diffuser channels + 24V COB + 60W PSU + Ø16 rod + 8× hooks",
+            "size": "24V 2700K",
+            "qty": "1 kit",
+            "note": "F06"
+          },
+          {
+            "code": "F08-A",
+            "name": "Montanti anteriori",
+            "spec": "EU 4040 heavy black, Slot 8 (540+40 cube = 580 arm H)",
+            "size": "540.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-B",
+            "name": "Montanti posteriori",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "940.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-C",
+            "name": "Longheroni laterali",
+            "spec": "EU 4040 heavy black, Slot 8 (40+660+40 = 740 frame D)",
+            "size": "660.0 mm",
+            "qty": "4",
+            "note": "F08"
+          },
+          {
+            "code": "F08-D",
+            "name": "Traverse",
+            "spec": "EU 4040 heavy black (40+680+40 = 760 frame W. 830 w/ pads)",
+            "size": "680.0 mm",
+            "qty": "5",
+            "note": "F08"
+          },
+          {
+            "code": "F08-X",
+            "name": "Controventi diagonali",
+            "spec": "2× 760 mm + 4× 340 mm (37.1°/52.9° miters) + 2× 4 mm X-plates",
+            "size": "EU 4040",
+            "qty": "1 set",
+            "note": "F08 Confirm diagonal lengths and end treatment on a full-size template before cutting."
+          },
+          {
+            "code": "F08-CONN",
+            "name": "Kit connettori",
+            "spec": "4× 3-way cubes + 12× M8×25 CSK, 24× 90° gussets, 8× adjustable angle brackets, 80× M8 T-nuts, 72× M8×16",
+            "size": "4040 Slot-8",
+            "qty": "1 kit",
+            "note": "F08"
+          },
+          {
+            "code": "F08-CUSH",
+            "name": "Rivestimento e cinghie",
+            "spec": "Seat, backrest, 2× arm pads (black leather + 45D foam) + 4× D-ring plates + harness",
+            "size": "Complete set",
+            "qty": "1 set",
+            "note": "F08"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "F01",
+            "coords": "1240 × 560 × 540 mm",
+            "detail": "Panca inginocchiatoio con appoggi separati"
+          },
+          {
+            "component": "F12",
+            "coords": "1100 × 840 × 920 mm",
+            "detail": "Telaio basso con due traverse"
+          },
+          {
+            "component": "F07",
+            "coords": "1440 × 1760 × 85 mm",
+            "detail": "Telaio a X da parete"
+          },
+          {
+            "component": "F06",
+            "coords": "900 × 420 × 2100 mm",
+            "detail": "Vetrina illuminata"
+          },
+          {
+            "component": "F08",
+            "coords": "830 × 820 × 1020 mm",
+            "detail": "Poltrona in pelle"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "F01 · Cubi angolari",
+            "details": "Verificare le filettature M8 di testa per gli otto cubi angolari."
+          },
+          {
+            "step": 2,
+            "title": "F01 · Telai laterali",
+            "details": "Inserire i 104 dadi a T prima di chiudere i telai laterali."
+          },
+          {
+            "step": 3,
+            "title": "F01 · Traverse",
+            "details": "Montare le sette traverse e le due guide interne. Confrontare le diagonali."
+          },
+          {
+            "step": 4,
+            "title": "F01 · Cuscini",
+            "details": "Montare i due supporti inclinati e i cinque cuscini. Verificare il vano centrale di 160 mm."
+          }
+        ]
+      }
+    ],
+    "open_plans_intro": "Progetti ingegneristici aperti gratuiti, distinte di taglio per alluminio 4040, coordinate di foratura e manuali di montaggio stampabili di Frame & Tether con licenza CC BY-NC-SA 4.0."
   },
   "pt": {
     "products": {
       "sectioned-upholstered-bench": {
+        "subtitle": "Banco de bondage em alumínio extrudido por medida e banco modular de contenção BDSM",
+        "ref_size": "1680 × 480 × 500 mm (referência ilustrativa de estúdio; dimensões finais definidas no desenho aprovado)",
+        "custom_range": "Comprimento (A) 1350–2000 mm · Largura do estofo 420–580 mm · Altura do estofo principal (B) 440–560 mm",
+        "profile_spec": "Alumínio extrudido reforçado EU 4040 / 4080 6063-T5/T6 (parede ≥ 2.2 mm), anodizado preto mate ou termolacado",
+        "workflow": "Aprovação do desenho 2D/3D de disposição multipainel → aprovação de amostras de estofos, correias e ferragens → maquinagem da estrutura e estofamento multipainel em Foshan → controlo de ajuste e acabamento → expedição neutra desmontada ou em engradado",
         "lead": "Vista de cima, a disposição dos apoios revela um banco de bondage. As correias pretas atravessam cada almofada, desde o centro largo aos dois apoios laterais estreitos.",
         "overview": "Prefere fivelas que reflitam a luz ou que se confundam com as correias? Peça a discriminação das correias e das ferragens no orçamento.",
         "story": "Considere o banco a partir de duas perspetivas. A partir da entrada, uma fileira de almofadas curtas confere ao banco um ritmo que pode acompanhar as divisões das paredes ou dos armários. Ao observar de perto, vê-se o espaço entre as almofadas e a fina borda que as circunda. Alterar o número de seções modifica a impressão geral. Um apoio central mais longo oferece um ponto de descanso para o olhar. Várias divisões menores revelam mais a borda. O banco arqueado oferece uma alternativa mais discreta, caso a sala já apresente um padrão forte.",
@@ -7909,6 +17904,11 @@ export default {
         ]
       },
       "arched-upholstered-bench": {
+        "subtitle": "Banco de spanking discreto em alumínio por medida e banco de bondage para quarto",
+        "ref_size": "1320 × 440 × 520 mm (referência ilustrativa de estúdio; dimensões finais definidas no desenho aprovado)",
+        "custom_range": "Comprimento (A) 1100–1600 mm · Largura 380–520 mm · Altura do arco (B) 440–580 mm",
+        "profile_spec": "Alumínio extrudido reforçado EU 4040 6063-T5/T6 (parede ≥ 2.0 mm), anodizado acetinado natural ou termolacado",
+        "workflow": "Aprovação do desenho 2D/3D da curvatura → aprovação de amostras de acabamento e estofos estriados curvos → corte CNC de perfis e estofamento em Foshan → controlo dimensional → expedição de exportação em embalagem neutra",
         "lead": "A curva de um banco de spanking adapta-se às proporções de um banco aos pés da cama. A costura vermelha retoma a cor da corda de bondage na imagem do quarto.",
         "overview": "Para um quarto discreto, peça costuras pretas. Numa sala de jogos privada, o vivo pode repetir o vermelho das cordas ou das algemas.",
         "story": "Um colchão já confere a um quarto uma dimensão horizontal marcante. Uma segunda linha horizontal, na base, pode fazer com que as duas peças pareçam um único bloco. Neste caso, o revestimento se afasta do topo do banco e termina logo acima de uma base fina e colorida. A pequena sombra entre elas permite que cada material tenha a sua própria definição. Uma linha fina de tubos segue a curva em ambas as extremidades. É um pequeno espaço para introduzir a cor de um cabeceira ou de uma cortina, sem repetir a cor em todo o banco.",
@@ -7940,6 +17940,11 @@ export default {
         ]
       },
       "burgundy-upholstered-chair": {
+        "subtitle": "Poltrona trono D/s discreta e cadeirão BDSM com gaveta oculta para algemas",
+        "ref_size": "720 × 680 × 860 mm · Largura útil do assento (A) 540 mm · Altura do assento (B) 450 mm (referência ilustrativa)",
+        "custom_range": "Largura útil do assento (A) 480–620 mm · Profundidade 620–760 mm · Altura do assento (B) 410–490 mm · Folga da gaveta por medida",
+        "profile_spec": "Alumínio extrudido de precisão EU 4040 6063-T5/T6 (parede ≥ 2.0 mm), anodizado prateado escovado ou acabamento escuro personalizado",
+        "workflow": "Aprovação do desenho 2D/3D de folgas do assento e da gaveta → aprovação de amostras de revestimento e estrutura → ensamblagem em alumínio, montagem de corrediças e estofamento em Foshan → controlo de curso e costuras → expedição neutra em engradado",
         "lead": "Um trono bordô para um ritual consensual de dominação e submissão. Ao fechar a gaveta, o par de algemas almofadadas desaparece sob o assento.",
         "overview": "Indique as dimensões das algemas ou da coleira, incluindo a fivela. Podemos prever o forro e a folga da gaveta sem fotografias da sua coleção.",
         "story": "A cadeira começou com um problema familiar. Um pequeno objeto que normalmente pertence perto de uma cadeira acaba frequentemente numa mesa próxima. Um gaveta sob o assento ajuda a mantê-lo dentro do espaço da cadeira. Ao abrir a gaveta, revela-se um revestimento da mesma cor que o assento. Manter essa tira de metal estreita permite mais espaço para o revestimento, mas também limita a altura do que pode ser armazenado. Essa compensação deve ser analisada desde o início.",
@@ -7971,6 +17976,11 @@ export default {
         ]
       },
       "inset-cushion-stool": {
+        "subtitle": "Banco de queening discreto em alumínio por medida e banco de toucador com almofada amovível",
+        "ref_size": "460 × 460 × 470 mm · Encaixe central Ø 240 mm (referência ilustrativa de estúdio)",
+        "custom_range": "Largura do tampo quadrado (A) 400–540 mm · Altura ajustada (B) 410–510 mm · Abertura Ø 190–280 mm",
+        "profile_spec": "Alumínio extrudido EU 3030 / 4040 6063-T5/T6 (parede ≥ 2.0 mm), anodizado prateado acetinado ou termolacado personalizado",
+        "workflow": "Aprovação do desenho 2D/3D do tampo e da abertura → aprovação de amostras de costura de rebordo dobrado e espuma → montagem da estrutura e estofamento de precisão do encaixe em Foshan → controlo de tolerância de ajuste da tampa → expedição neutra em caixa de cartão",
         "lead": "Com a almofada no lugar, parece um banco de toucador. Ao levantar a almofada redonda, surge a abertura com rebordo almofadado típica de um banco de queening.",
         "overview": "Um revestimento a condizer torna a peça amovível mais discreta. A presilha de cor contrastante pode retomar a cor da sua coleira preferida.",
         "story": "O contraste entre um círculo e um quadrado é mais evidente quando a cadeira é vista de cima. Do outro lado do quarto, é a espessura do revestimento superior e a quantidade de alumínio exposto que se nota. Isso torna esta uma peça útil para ser projetada em duas vistas. Um inserto correspondente permite que o contorno quadrado domine. Uma cor diferente chama a atenção para o centro. O mesmo acabamento pode ser aplicado tanto à forma circular quanto quadrada, incorporando um detalhe de uma cadeira de roupa para uma peça muito menor.",
@@ -8000,6 +18010,11 @@ export default {
         ]
       },
       "canopy-bed": {
+        "subtitle": "Cama de dossel de bondage em alumínio por medida e cama BDSM de quatro colunas",
+        "ref_size": "2160 × 1720 × 2120 mm · Dimensionada para um colchão de referência de 1600 × 2000 mm (visualização ilustrativa)",
+        "custom_range": "Largura exterior (A) 1520–2160 mm · Comprimento 2020–2320 mm · Altura do dossel (B) 1950–2350 mm (longarinas desmontáveis para acesso por elevador)",
+        "profile_spec": "Alumínio extrudido reforçado EU 4080 / 8080 6063-T5/T6 (parede ≥ 2.5–3.0 mm), anodizado preto mate (sem classificação de carga para suspensão implícita)",
+        "workflow": "Aprovação do desenho 3D de colchão e folgas da divisão → revisão do acabamento anodizado e ferragens → maquinagem CNC de perfis longos e pré-montagem a seco em Foshan → controlo de uniões e etiquetagem → expedição neutra desmontada em engradado",
         "lead": "Da porta, as argolas pretas mal se veem. Vistas da almofada, dão a esta cama de dossel o caráter de uma cama de bondage.",
         "overview": "Peça um desenho que mostre quais as argolas visíveis da porta. A imagem não indica uma capacidade de carga nem autoriza a suspensão de pessoas.",
         "story": "Um dossel cria uma mudança na percepção da altura de um quarto, mesmo quando a estrutura superior está totalmente aberta. Uma barra de proteção que acompanha a parte superior de uma janela pode integrar o quarto ao design arquitetónico. Uma linha inferior pode conferir à área de dormir a sua própria escala num quarto alto. O design apresentado mantém o colchão próximo das barras inferiores e deixa as laterais abertas. Antes de escolher a altura total, compare a vista a partir da porta com a vista a partir do colchão. A mesma barra pode parecer muito diferente nestas duas posições.",
@@ -8028,6 +18043,11 @@ export default {
         ]
       },
       "freestanding-frame": {
+        "subtitle": "Estrutura autoportante de bondage em alumínio e pórtico modular para sling BDSM",
+        "ref_size": "2080 × 900 × 2140 mm (referência ilustrativa de estúdio; avaliação do local e de carga necessária em separado)",
+        "custom_range": "Largura da base (A) 1650–2300 mm · Profundidade dos pés 800–1100 mm · Altura da estrutura (B) 1950–2350 mm",
+        "profile_spec": "Alumínio extrudido reforçado de dupla ranhura EU 8080 6063-T5/T6 (parede ≥ 3.0 mm) com pés reforçados com esquadros (avaliação qualificada de carga obrigatória antes da utilização)",
+        "workflow": "Implantação na divisão e revisão técnica profissional → aprovação das especificações de acabamento, sling e ferragens → maquinagem de perfis pesados e pré-montagem completa a seco em Foshan → controlo dimensional e de fixadores → engradado neutro de exportação desmontado",
         "lead": "Um assento escuro do tipo sling fica suspenso entre duas presilhas com fivelas. A estrutura aberta torna-o o centro das atenções numa sala privada de BDSM.",
         "overview": "O assento, as presilhas e a estrutura exigem especificações próprias. Um profissional qualificado deve avaliar por escrito a utilização prevista e os limites de carga.",
         "story": "Um frame aberto pode parecer pequeno quando confrontado com uma parede vazia, e muito maior quando posicionado ao lado de uma porta ou sofá. O elemento mais facilmente negligenciado numa vista frontal é a base. As suas extremidades projetadas influenciam a forma como as pessoas se movem em torno da peça. Começamos com um plano do espaço real e uma visualização voltada para o frame. Observar estes dois elementos em conjunto ajuda a distinguir o espaço ocupado pelo mobiliário do espaço que deve permanecer livre à sua volta. A posição do assento também afeta a visão do espaço.",
@@ -8057,6 +18077,11 @@ export default {
         ]
       },
       "suspended-daybed": {
+        "subtitle": "Daybed suspenso BDSM em alumínio por medida e estrutura lounge arquitetónica de bondage",
+        "ref_size": "2140 × 1060 × 2180 mm (referência ilustrativa de interior; não certificado para suspensão humana)",
+        "custom_range": "Comprimento da estrutura (A) 1850–2300 mm · Largura 900–1300 mm · Altura ao cume (B) 1950–2350 mm",
+        "profile_spec": "Alumínio extrudido reforçado EU 6060 / 8080 6063-T5/T6 (parede ≥ 2.5–3.0 mm), anodizado escuro ou termolacagem arquitetónica",
+        "workflow": "Aprovação do desenho de folga interior e condições do local → aprovação de estofos de interior/UV e ferragens de corrente → maquinagem das empenas em esquadria, pré-montagem a seco e estofamento de colchão duplo em Foshan → controlo pré-expedição → engradado neutro desmontado",
         "lead": "Um painel vermelho pende de correntes finas sobre a almofada inferior. O contraste entre o metal esticado e o estofo macio evoca a suspensão numa suite BDSM.",
         "overview": "Pode destacar as correntes ou integrá-las na cor da estrutura. A imagem não comprova que a peça seja adequada à suspensão de uma pessoa.",
         "story": "A estrutura inclinada confere ao daybed um centro definido, mesmo quando está afastado de uma parede. As laterais abertas preservam a visão do espaço. Abaixo do topo, o elemento superior estofado cria uma sombra sobre o inferior, de forma que alterar a cor de qualquer superfície altera a aparência do conjunto. Utilizar um tecido mais discreto em um nível pode fazer com que o outro se destaque. Avaliamos o espaço a partir da entrada principal e de assentos próximos, para determinar o quão proeminente deve ser o topo.",
@@ -8087,6 +18112,11 @@ export default {
         ]
       },
       "red-top-low-table": {
+        "subtitle": "Mesa de centro de bondage discreta em alumínio extrudido por medida",
+        "ref_size": "1200 × 640 × 380 mm (referência ilustrativa de estúdio; as argolas são pormenores estéticos sem classificação de carga)",
+        "custom_range": "Comprimento do tampo (A) 900–1500 mm · Profundidade 500–800 mm · Altura (B) 330–450 mm",
+        "profile_spec": "Estrutura em alumínio anodizado preto mate reforçado EU 4040 6063-T5/T6 com suportes de argola embutidos sob a travessa",
+        "workflow": "Aprovação do desenho 2D/3D de alcance ao sofá e circulação → aprovação de amostras de superfície do tampo, perfil de bordo e acabamento da estrutura → fabrico da estrutura e colagem do tampo em Foshan → controlo de nivelamento e acabamento → expedição neutra desmontada ou montada em engradado",
         "lead": "Sobre o tampo vermelho, uma chávena de café. Por baixo do rebordo, presilhas pretas pendem de argolas metálicas, uma alusão discreta ao bondage na sala de estar.",
         "overview": "Pergunte como se veem as ferragens a partir do sofá. As argolas e as presilhas são referências de design sem capacidade de carga indicada.",
         "story": "Uma mesa baixa é frequentemente vista de cima. Isso torna a sua superfície um campo de cor muito maior do que uma prateleira estreita ou um apoio de braço. Neste design, a parte superior vermelha ocupa a maior parte da visão a partir do sofá, enquanto a base aberta permite que o tapete seja visível a partir de todo o espaço. Uma borda escura fina ajuda a integrar as duas cores. Para avaliar o efeito em casa, coloque um pedaço de papel ou tecido na cor e tamanho aproximados no chão, ao lado do sofá.",
@@ -8116,6 +18146,11 @@ export default {
         ]
       },
       "full-length-storage-mirror": {
+        "subtitle": "Espelho com arrumação BDSM oculta e armário discreto para arneses e contenções",
+        "ref_size": "620 × 460 × 1780 mm (referência ilustrativa de estúdio; mapa final das barras traseiras definido no desenho)",
+        "custom_range": "Largura 500–780 mm · Profundidade da base (A) 400–540 mm · Altura total (B) 1650–1920 mm · Espaçamento das barras traseiras por medida",
+        "profile_spec": "Moldura perimetral e base antiqueda em alumínio anodizado escuro EU 4040 6063-T5/T6 com espelho de vidro com película de segurança",
+        "workflow": "Aprovação do desenho de linha de vista e alcance das barras traseiras → confirmação do acabamento da moldura e da proteção do vidro de segurança → montagem da moldura, fixação das barras e ensaio de estabilidade em Foshan → controlo da superfície do espelho e proteção do engradado → expedição neutra em engradado de madeira",
         "lead": "À frente, um espelho de corpo inteiro. Atrás, espaço para um arnês de bondage e as respetivas algemas. Com o espelho virado para a entrada, os acessórios ficam fora de vista.",
         "overview": "Indique o comprimento do arnês pendurado e o espaço que as algemas ocupam. Estas medidas bastam para planear os varões.",
         "story": "Um espelho pode ocultar uma ripa de alguém que está parado diretamente à frente dele, ao mesmo tempo em que deixa a mesma ripa visível a partir da porta. A posição da peça é tão importante quanto o design de trás. Imagine chegar ao quarto, passar pelo espelho e virar em direção a um armário. Cada posição oferece uma visão diferente do armário. Um desvio em relação à parede pode tornar as ripas mais fáceis de alcançar. Ao inclinar ligeiramente o espelho, é possível alterar o que um visitante vê no reflexo.",
@@ -8147,6 +18182,11 @@ export default {
         ]
       },
       "tabletop-brass-bell": {
+        "subtitle": "Sino ritual D/s em latão por medida e campainha de serviço BDSM em suporte de alumínio",
+        "ref_size": "220 × 120 × 260 mm (referência ilustrativa de estúdio; peça avulsa ou incluída em encomendas de divisão)",
+        "custom_range": "Largura do suporte (A) 180–280 mm · Profundidade 100–150 mm · Altura total (B) 220–320 mm · Alça de tração por medida",
+        "profile_spec": "Suporte compacto em alumínio extrudido anodizado escuro EU 2020 / 3030 6063-T5 com sino em latão maquinado ou fundido",
+        "workflow": "Confirmação das proporções e do acabamento → verificação das amostras de superfície em latão e alça de tração → maquinagem do suporte, acabamento do latão e inspeção sonora do sino → expedição em encomenda neutra com interior em espuma protetora ou em engradado consolidado",
         "lead": "Para quem partilha um ritual de serviço D/s, um toque da campainha pode assinalar o início acordado. O latão faz eco da argola da coleira ao lado.",
         "overview": "A fita da campainha pode retomar a cor de uma coleira ou de uma venda. Diga-nos que pormenor tem significado para si.",
         "story": "O suporte deixa um espaço livre em ambos os lados do sino. Visualizado contra uma parede clara, as estruturas escuras realçam o brilho do sino. Sobre um armário escuro, o próprio sino torna-se o elemento mais proeminente. Combinar um acabamento com uma maçaneta ou a estrutura de uma mesa pode integrar a peça ao espaço, sem repetir todas as cores.",
@@ -8333,7 +18373,7 @@ export default {
         "É possível rever as partes adjacentes em conjunto, com base num referencial assinado?"
       ],
       "powder_coated_aluminum": [
-        "Alumínio com revestimento em pó",
+        "Alumínio com pintura a pó",
         "Um revestimento pode proporcionar uma cor mais uniforme. Especifique o brilho e a textura da superfície separadamente, especialmente nas juntas e áreas de recessos.",
         "A amostra demonstra a textura final em uma borda e uma superfície plana?"
       ],
@@ -8562,6 +18602,46 @@ export default {
         "summary": "Use um ensaio de chegada e uma lista prática de requisitos do fabricante de móveis para planejar um banco personalizado discreto que funciona quando alguém chega cedo ou fica mais tempo.",
         "path": "/blog/discreet-custom-bench-guest-room",
         "cover": "/static/journal/discreet-custom-bench-guest-room.webp"
+      },
+      {
+        "slug": "aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "title": "Alumínio extrudido vs. aço soldado vs. madeira maciça para mobiliário BDSM por medida",
+        "group": "materials",
+        "summary": "Compare perfis de alumínio extrudido, aço estrutural soldado e madeira maciça de folhosas em termos de peso, resistência à corrosão, modularidade, envio em embalagem plana e reparabilidade antes de encomendar mobiliário BDSM por medida.",
+        "path": "/blog/aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "cover": "/static/journal/aluminum-vs-steel-vs-wood-bdsm-furniture.webp"
+      },
+      {
+        "slug": "discreet-hidden-bdsm-furniture-apartments",
+        "title": "Mobiliário BDSM por medida discreto e camuflado à vista para apartamentos",
+        "group": "personal",
+        "summary": "Como planear bancos, cadeiras, bancos de queening, espelhos e camas de dossel BDSM discretos e de dupla utilização que passam no teste da linha de visão da porta em apartamentos modernos e habitações partilhadas.",
+        "path": "/blog/discreet-hidden-bdsm-furniture-apartments",
+        "cover": "/static/journal/discreet-hidden-bdsm-furniture-apartments.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-shipping-cbm-access-guide",
+        "title": "Guia de envio, encaixotamento, CBM e acesso na entrega para mobiliário BDSM por medida",
+        "group": "professional",
+        "summary": "Aprenda a calcular o volume de envio (CBM), a comparar o frete aéreo e marítimo, a verificar a folga de portas e elevadores e a preparar a entrega internacional discreta de mobiliário em alumínio por medida.",
+        "path": "/blog/custom-bdsm-furniture-shipping-cbm-access-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-shipping-cbm-access-guide.webp"
+      },
+      {
+        "slug": "commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "title": "Guia de especificação de mobiliário BDSM para espaços comerciais, estúdios e hotéis boutique",
+        "group": "professional",
+        "summary": "Um guia técnico de especificação e aquisição para designers de interiores, hotéis boutique, estúdios fotográficos e espaços comerciais que encomendam mobiliário BDSM em alumínio por medida, durável e fácil de higienizar.",
+        "path": "/blog/commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "cover": "/static/journal/commercial-dungeon-studio-hotel-furniture-spec-guide.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "title": "Estrutura de Custos do Mobiliário BDSM por Medida: Materiais, Engenharia, Embalagem de Exportação e Guia de Comparação de Orçamentos",
+        "group": "professional",
+        "summary": "Compreenda o que determina realmente o preço do mobiliário BDSM por medida em alumínio extrudido — desde perfis 4040 vs. 8080, anodização, estofos e amostragem até ao encaixotamento de exportação ISPM-15, volume de frete em CBM e comparação de orçamentos em pé de igualdade.",
+        "path": "/blog/custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-cost-breakdown-quote-guide.webp"
       }
     ],
     "groups": {
@@ -8611,7 +18691,7 @@ export default {
         "title": "Envios internacionais",
         "details": [
           "Os envios internacionais incluem documentação aduaneira exata em conformidade com os requisitos de importação e exportação aplicáveis.",
-          "Declaramos a mercadoria real. O desalfandegamento, os direitos e os impostos ficam a seu cargo."
+          "Declaramos a mercadoria real. A proposta escrita indica quem trata do desalfandegamento e paga direitos e impostos."
         ]
       },
       "support": {
@@ -8666,9 +18746,13 @@ export default {
         "O trânsito e a autorização local seguem a expedição. Informe qualquer problema imediatamente, com a referência do pedido."
       ]
     },
-    "shipping": "Tratamos apenas do transporte. Cabe-lhe assegurar o desalfandegamento, pagar os direitos aduaneiros e impostos e organizar o transporte para o interior e a instalação.",
+    "shipping": "No envio normal, o cliente trata do desalfandegamento e paga direitos e impostos. Em rotas elegíveis, disponibilizamos DDP e assumimos o desalfandegamento, os direitos e os impostos de importação. A descarga, o transporte para o interior e a instalação exigem acordo escrito separado.",
     "shipping_intro": "Envie a sua cidade, país, código postal e quantidade. Verificamos a disponibilidade dos transportadores, as dimensões embaladas, os custos de transporte e o local de entrega antes de finalizar o pedido.",
     "shipping_steps": [
+      [
+        "Podem entregar com direitos e impostos incluídos?",
+        "A proposta DDP identifica o ponto de entrega, as condições relativas ao importador e os encargos incluídos. Não some novamente os direitos ou impostos de importação."
+      ],
       [
         "Elabore a lista de artigos para levar.",
         "Considere a inclusão de cantos protetores, material de amortecimento e caixas. Solicite o número de cada embalagem, as dimensões externas, o peso bruto e a quantidade. Utilize estimativas para o planeamento e as medidas confirmadas de embalagem para a reserva."
@@ -8748,11 +18832,1032 @@ export default {
     },
     "blank": "PDF em branco",
     "schedule": "Descarregar folha de cálculo",
-    "fit_advice": "Um médico da nossa equipa aconselha os designers durante a conceção."
+    "fit_advice": "Um médico da nossa equipa aconselha os designers durante a conceção.",
+    "open_plans": [
+      {
+        "id": "foldable-4040-stealth-bench",
+        "title": "Banco stealth dobrável 4040",
+        "summary": "Plano Aberto #01: especificação de fabrico, lista de materiais (BOM) em alumínio 4040 com 26 itens, coordenadas de furação em milímetros e manual de montagem em PDF imprimível para um banco stealth dobrável (1200 x 560 x 480 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/foldable-4040-stealth-bench",
+        "markdown_path": "/open-plans/foldable-4040-stealth-bench.md",
+        "hero_image": "/static/open-plans/foldable-4040-stealth-bench/01-incline.webp",
+        "dimensions": "1200 x 560 x 480 mm (folded 175 mm)",
+        "backrest_angles": "0 / 15 / 30 / 45 deg",
+        "anchor_points": "8 x DIN 580 M8",
+        "bom_count": 26,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Descarregar manual de engenharia em PDF",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Descarregar BOM em Excel (.xlsx)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Descarregar lista de corte em CSV (.csv)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A1",
+            "name": "Longarinas longitudinais principais",
+            "spec": "Alumínio 4040 reforçado 6063-T5/T6 anodizado preto, parede >= 2,2 mm",
+            "size": "1200",
+            "qty": "2",
+            "note": "Pré-carregar 18 porcas em T M8 por longarina antes de colocar as tampas"
+          },
+          {
+            "code": "A2",
+            "name": "Travessas transversais do quadro principal",
+            "spec": "Alumínio 4040 reforçado anodizado preto",
+            "size": "260",
+            "qty": "3",
+            "note": "Montar em X = 60, 430, 1140 mm"
+          },
+          {
+            "code": "A3",
+            "name": "Suporte central encastrado da cremalheira",
+            "spec": "Alumínio 2020 anodizado preto",
+            "size": "670",
+            "qty": "1",
+            "note": "À face com a parte inferior de A1 entre X = 430 e 1140 mm"
+          },
+          {
+            "code": "B1",
+            "name": "Barras largas de base antitombo",
+            "spec": "Alumínio 4040 reforçado anodizado preto",
+            "size": "560",
+            "qty": "2",
+            "note": "Base dianteira e traseira no chão para estabilidade lateral"
+          },
+          {
+            "code": "B2",
+            "name": "Colunas verticais das pernas",
+            "spec": "Alumínio 4040 reforçado anodizado preto",
+            "size": "300",
+            "qty": "4",
+            "note": "Distância entre eixos 300 mm; topo apoia sob A1"
+          },
+          {
+            "code": "B3",
+            "name": "Barras superiores de travamento dos pórticos",
+            "spec": "Alumínio 4040 reforçado anodizado preto",
+            "size": "260",
+            "qty": "2",
+            "note": "Montar 40 mm abaixo do topo das colunas B2"
+          },
+          {
+            "code": "C1-BAR",
+            "name": "Barra dianteira do rolo de tornozelos",
+            "spec": "Tubo de aço inoxidável ou aço preto diâm. 25 x 2,0 mm",
+            "size": "420",
+            "qty": "1",
+            "note": "Rolo dianteiro amovível montado a H = 180 mm"
+          },
+          {
+            "code": "C1-FOAM",
+            "name": "Almofadas de rolo de tornozelos em NBR",
+            "spec": "Espuma NBR preta de célula fechada, DI 24 x DE 80 mm",
+            "size": "160",
+            "qty": "2",
+            "note": "Deslizar sobre as extremidades exteriores de C1-BAR"
+          },
+          {
+            "code": "C2-RACK",
+            "name": "Cremalheira de aço de 3 entalhes encastrada",
+            "spec": "Aço termolacado de 6 mm, 3 vales e 4 cristas",
+            "size": "340 x 36 x 6",
+            "qty": "1",
+            "note": "Os topos das cristas ficam pelo menos 20 mm abaixo do topo de A1"
+          },
+          {
+            "code": "C2-ARM",
+            "name": "Braço tirante duplo do encosto",
+            "spec": "Duas barras planas de aço 20 x 4 mm com pino inox diâm. 12 mm",
+            "size": "260",
+            "qty": "1",
+            "note": "Altura dobrada de 16 mm com pino de bloqueio com anel"
+          },
+          {
+            "code": "C2-BRKT",
+            "name": "Suporte de forquilha articulada do encosto",
+            "spec": "Suporte em U de aço termolacado de 4 mm",
+            "size": "90 x 50 x 32",
+            "qty": "1",
+            "note": "Aparafusa a P1 em u = 360 mm, v = +/-18 mm"
+          },
+          {
+            "code": "D1",
+            "name": "Escoras diagonais dobráveis de bloqueio das pernas",
+            "spec": "Barra plana de aço termolacado de 5 mm, entre eixos 240,0 mm",
+            "size": "270 x 25 x 5",
+            "qty": "4",
+            "note": "Articulação inferior em B2; manípulo em estrela superior em A1"
+          },
+          {
+            "code": "T1",
+            "name": "Tabuleiro oculto de arrumação sob o assento",
+            "spec": "Tabuleiro de aço termolacado ou alumínio de 1,5 mm",
+            "size": "310 x 250 x 35",
+            "qty": "1",
+            "note": "Suspenso no vão traseiro sob o assento magnético P2"
+          },
+          {
+            "code": "P1",
+            "name": "Almofada de encosto reclinável",
+            "spec": "Contraplacado de bétula 18 mm, espuma 45D de 50 mm, pele preta",
+            "size": "720 x 340 x 68",
+            "qty": "1",
+            "note": "Instalar porcas em T M6 com garras antes de estofar"
+          },
+          {
+            "code": "P2",
+            "name": "Almofada de assento magnética amovível",
+            "spec": "Contraplacado de bétula 18 mm, espuma 45D de 50 mm, pele preta",
+            "size": "400 x 340 x 68",
+            "qty": "1",
+            "note": "Monta entre X = 20 e 420 mm com quatro ímanes"
+          },
+          {
+            "code": "HW-CORN40",
+            "name": "Esquadros de reforço 4040 pesados",
+            "spec": "Alumínio fundido anodizado preto com parafusos M8",
+            "size": "40 x 40",
+            "qty": "24",
+            "note": "12 para o quadro principal e 12 para os pórticos das pernas"
+          },
+          {
+            "code": "HW-CORN20",
+            "name": "Esquadros de canto 2020 para A3",
+            "spec": "Esquadros 2020 anodizados pretos com parafusos",
+            "size": "20 x 20",
+            "qty": "4",
+            "note": "Fixa o suporte A3 às travessas A2"
+          },
+          {
+            "code": "HW-HINGE",
+            "name": "Dobradiças dobráveis 4040 reforçadas",
+            "spec": "Dobradiças de topo 4040 pretas em liga de zinco ou aço",
+            "size": "40 x 40",
+            "qty": "4",
+            "note": "Faces interiores em X = 120 e X = 1080 mm"
+          },
+          {
+            "code": "HW-BACKH",
+            "name": "Dobradiças de encosto em aço inoxidável de 3 polegadas",
+            "spec": "Aço inoxidável 304, aba de 3,0 mm, preto mate",
+            "size": "75 x 50 x 3",
+            "qty": "2",
+            "note": "Liga a extremidade traseira de P1 a A2 em X = 440 mm"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "Porcas em T alongadas M8",
+            "spec": "Porcas deslizantes de aço carbono de 20 mm para ranhura 8",
+            "size": "M8 x 20",
+            "qty": "52",
+            "note": "36 pré-carregadas nas longarinas A1 mais 16 para as pernas"
+          },
+          {
+            "code": "HW-KNOB",
+            "name": "Manípulos de aperto em estrela M8",
+            "spec": "Manípulo de nylon preto com espigão inox M8 x 25",
+            "size": "M8 x 25",
+            "qty": "4",
+            "note": "Desapertar duas voltas para dobrar as pernas sem ferramentas"
+          },
+          {
+            "code": "HW-BOLT",
+            "name": "Kit de parafusos sextavados interiores classe 8.8",
+            "spec": "Parafusos ISO 4762 M8 e M6 oxidados a preto com anilhas",
+            "size": "M8 / M6",
+            "qty": "1",
+            "note": "Inclui quatro porcas autotravantes M8 e casquilhos de articulação"
+          },
+          {
+            "code": "HW-EYE",
+            "name": "Parafusos de olhal forjados M8",
+            "spec": "Aço inoxidável 304 DIN 580 com anilhas de nylon",
+            "size": "M8",
+            "qty": "8",
+            "note": "Quatro nas longarinas A1 e quatro nas pontas dos pés B1"
+          },
+          {
+            "code": "HW-MAG",
+            "name": "Ímanes de neodímio escareados",
+            "spec": "Ímanes N52 diâm. 20 x 4 mm com anilhas de contacto",
+            "size": "20 x 4",
+            "qty": "4",
+            "note": "Fixam a almofada de assento P2 sem fechos visíveis"
+          },
+          {
+            "code": "HW-FOOT",
+            "name": "Pés niveladores articulados em borracha",
+            "spec": "Haste roscada M8 com base de borracha diâm. 40 mm",
+            "size": "M8 x 40",
+            "qty": "4",
+            "note": "Montar sob as extremidades de B1 em L = 40 e 520 mm"
+          },
+          {
+            "code": "HW-TRIM",
+            "name": "Tapa-ranhuras e tampas de topo 4040",
+            "spec": "6 m de friso em PVC preto de 8 mm e 10 tampas de topo",
+            "size": "40 x 40",
+            "qty": "1",
+            "note": "Tapar todas as ranhuras de contacto com a pele e topos abertos"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 60, 430, 1140 mm",
+            "detail": "Ranhura interior: travessas A2 e esquadros de reforço"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 150, 350 mm",
+            "detail": "Ranhura interior: abas do tabuleiro oculto de arrumação T1"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 120, 1080 mm",
+            "detail": "Ranhura inferior: dobradiças 4040 para dobragem interior das pernas"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 269.5, 930.5 mm",
+            "detail": "Ranhura exterior: travas de manípulo em estrela D1 para escoras de 240,0 mm"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 300, 860 mm",
+            "detail": "Ranhura exterior: parafusos de olhal superiores DIN 580 M8"
+          },
+          {
+            "component": "A3 + C2",
+            "coords": "X = 640, 740, 840 mm",
+            "detail": "Vales dos entalhes para 45, 30 e 15 graus; encastrados 20 mm"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 130, 430 mm",
+            "detail": "Ranhura superior: colunas das pernas B2 a 300 mm entre eixos"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 35, 525 / 40, 520 mm",
+            "detail": "Ranhura superior: parafusos de olhal inferiores M8; ranhura inferior: pés niveladores de borracha"
+          },
+          {
+            "component": "B2 (x4)",
+            "coords": "H = 150 / 260 mm",
+            "detail": "Ranhura exterior: articulação inferior D1; ranhura interior: barra de travamento B3"
+          },
+          {
+            "component": "Placa P1",
+            "coords": "u = 360, v = +/-18 mm",
+            "detail": "Quatro porcas em T M6 com garras para o suporte de forquilha C2"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Pré-carregar 18 porcas em T M8 em cada longarina A1",
+            "details": "Antes de montar as travessas ou tampas de topo, deslize todas as 18 porcas em T alongadas de 20 mm M8 para dentro de cada longarina A1 (8 na interior, 4 na exterior, 4 na inferior, 2 na superior) e segure as posições aproximadas com fita de pintor."
+          },
+          {
+            "step": 2,
+            "title": "Montar o quadro perimetral principal e a cremalheira encastrada A3",
+            "details": "Aparafuse as longarinas A1 às três travessas A2 em X = 60, 430 e 1140 mm e verifique as diagonais dentro de 1,5 mm. Encaixe o suporte 2020 A3 à face com a parte inferior de A1 e monte a cremalheira de aço de 6 mm."
+          },
+          {
+            "step": 3,
+            "title": "Construir ambos os pórticos de pernas de 560 mm",
+            "details": "Monte duas colunas B2 de 300 mm em cada barra de base B1 de 560 mm com distância entre eixos de 300 mm, adicione as barras de travamento B3 a 40 mm abaixo do topo e instale os pés niveladores e os parafusos de olhal inferiores."
+          },
+          {
+            "step": 4,
+            "title": "Instalar as dobradiças dobráveis e as escoras de bloqueio D1 a 45 graus",
+            "details": "Fixe quatro dobradiças dobráveis 4040 em X = 120 e X = 1080 mm, aplique calços de silicone de 1 mm nos topos de B2, encoste as colunas à face sob A1 e bloqueie as quatro escoras D1 de 240,0 mm com os manípulos em estrela."
+          },
+          {
+            "step": 5,
+            "title": "Instalar as porcas em T do encosto, as dobradiças e o tirante duplo",
+            "details": "Crave as porcas em T M6 com garras nas costas em contraplacado P1 antes de estofar. Monte as duas dobradiças de 3 polegadas em A2 a X = 440 mm, aparafuse a forquilha C2 e o braço duplo, encaixe o tabuleiro T1 e coloque o assento magnético P2."
+          },
+          {
+            "step": 6,
+            "title": "Concluir com o rolo de tornozelos, parafusos de ancoragem e remates de segurança",
+            "details": "Fixe o rolo em espuma amovível C1 a H = 180 mm, aperte todos os oito parafusos de olhal M8 pelo menos 10 mm de profundidade com anilhas de nylon, pressione os tapa-ranhuras em PVC de 8 mm nas ranhuras expostas e encaixe todas as 10 tampas de topo."
+          }
+        ]
+      },
+      {
+        "id": "8080-9-ring-portal-gantry",
+        "title": "Pórtico 8080 de 9 argolas",
+        "summary": "Plano Aberto #02: especificação de construção, lista de materiais em alumínio EU 8080 com 16 itens, plano de corte em barras de 2 x 6000 mm, coordenadas milimétricas de esquadria e ranhuras, e manual de montagem em PDF imprimível para um pórtico de 9 argolas (2080 x 833.1 x 2140 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/8080-9-ring-portal-gantry",
+        "markdown_path": "/open-plans/8080-9-ring-portal-gantry.md",
+        "hero_image": "/static/open-plans/8080-9-ring-portal-gantry/01-living-room.webp",
+        "dimensions": "2080 x 833.1 x 2140 mm (2144 mm w/ 4 mm caps)",
+        "clear_opening": "1920 x 2060 mm",
+        "anchor_points": "9 x DIN 580 M8 (Slot 10 may use M10)",
+        "bom_count": 16,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Descarregar manual de engenharia em PDF",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Descarregar BOM em Excel (.xlsx)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Descarregar lista de corte em CSV (.csv)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A",
+            "name": "Viga superior",
+            "spec": "EU 8080 pesado 6063-T5/T6 anodizado a preto, parede >= 3.0 mm, Slot 8",
+            "size": "1920.0",
+            "qty": "1",
+            "note": "Cortes retos a 90 graus (+/-0.5 mm); pré-carregar 17 porcas em T"
+          },
+          {
+            "code": "B",
+            "name": "Pilares verticais",
+            "spec": "EU 8080 pesado 6063-T5/T6 anodizado a preto, Slot 8",
+            "size": "2060.0",
+            "qty": "2",
+            "note": "Cortes retos a 90 graus (+/-0.5 mm); pré-carregar 20 porcas em T por pilar"
+          },
+          {
+            "code": "C",
+            "name": "Barras de base dos pés",
+            "spec": "EU 8080 pesado 6063-T5/T6 anodizado a preto, Slot 8",
+            "size": "833.1",
+            "qty": "2",
+            "note": "Cortes retos a 90 graus; faceados com as pontas de E; 12 porcas em T por pé"
+          },
+          {
+            "code": "D",
+            "name": "Escoras diagonais superiores",
+            "spec": "EU 8080 pesado 6063-T5/T6 anodizado a preto, Slot 8",
+            "size": "652.1 L / 492.1 S",
+            "qty": "2",
+            "note": "45 graus simétricos (+/-0.2 deg); cateto 348.0 mm; 4 porcas em T cada"
+          },
+          {
+            "code": "E",
+            "name": "Escoras diagonais inferiores",
+            "spec": "EU 8080 pesado 6063-T5/T6 anodizado a preto, Slot 8",
+            "size": "532.5 L / 372.5 S",
+            "qty": "4",
+            "note": "45 graus simétricos (+/-0.2 deg); cateto 263.4 mm; 4 porcas em T cada"
+          },
+          {
+            "code": "F",
+            "name": "Esquadros de dupla ranhura a 90 graus",
+            "spec": "Esquadro em alumínio fundido preto de 8 furos, passo de 40 mm, patilhas Slot 8",
+            "size": "80 x 80 x 78",
+            "qty": "6",
+            "note": "2 topo + 4 base; 8 parafusos cada (48 no total); aba de 9 a 11 mm"
+          },
+          {
+            "code": "G",
+            "name": "Esquadros agudos a 45 graus",
+            "spec": "Esquadro 8080 a 45 graus de 4 furos (ou 24 x 4040 a 45 graus de 2 furos montados aos pares)",
+            "size": "85 x 85 x 78",
+            "qty": "12",
+            "note": "12 cantos agudos; 4 parafusos por canto (48 no total); parafuso >= 55 mm da ponta"
+          },
+          {
+            "code": "H1",
+            "name": "Parafusos de esquadro a 90 graus",
+            "spec": "Parafuso de cabeça cilíndrica com sextavado interior preto ISO 4762 classe 10.9/8.8",
+            "size": "M8 x 20",
+            "qty": "48",
+            "note": "Para abas fundidas F de 9 a 11 mm; saliência <= 11.0 mm"
+          },
+          {
+            "code": "H2",
+            "name": "Parafusos de esquadro a 45 graus",
+            "spec": "Parafuso de cabeça cilíndrica com sextavado interior preto ISO 4762 classe 10.9/8.8",
+            "size": "M8 x 16",
+            "qty": "48",
+            "note": "Para abas extrudidas G de 6 a 8 mm; evita bater no fundo da ranhura"
+          },
+          {
+            "code": "H3",
+            "name": "Conjuntos de anilhas de esquadro",
+            "spec": "Aço-carbono preto: anilha lisa DIN 125 + anilha de mola DIN 127",
+            "size": "M8 (OD16 x 1.6)",
+            "qty": "96",
+            "note": "Uma anilha lisa mais uma anilha de mola por parafuso de esquadro"
+          },
+          {
+            "code": "N1",
+            "name": "Porcas em T deslizantes pesadas",
+            "spec": "Porca em T deslizante alongada em aço-carbono, 20 a 22 mm, Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "105",
+            "note": "96 de esquadros + 9 de olhais = 105 exatas (encomendar 115 para reserva)"
+          },
+          {
+            "code": "J1",
+            "name": "Parafusos de olhal forjados",
+            "spec": "Parafuso de olhal fechado forjado em aço inoxidável 304 DIN 580 (Slot 10 pode usar M10)",
+            "size": "M8 x 16-18",
+            "qty": "9",
+            "note": "5 topo + 4 pilares; roscagem >= 10 mm; sem argolas de arame dobrado"
+          },
+          {
+            "code": "J2",
+            "name": "Anilhas largas sobredimensionadas",
+            "spec": "Anilha larga reforçada em aço inoxidável 304 DIN 9021",
+            "size": "M8 (OD24 x 2.0)",
+            "qty": "9",
+            "note": "Transpõe os lábios da ranhura de 8.2 mm para distribuir a carga e proteger o acabamento"
+          },
+          {
+            "code": "J3",
+            "name": "Conjunto de calços de alinhamento",
+            "spec": "Calços de precisão em aço inoxidável 304 (18 x 0.5 mm + 18 x 1.0 mm)",
+            "size": "M8 (OD18)",
+            "qty": "1 set",
+            "note": "Alinha todos os 9 parafusos de olhal rigorosamente na vertical com binário máximo"
+          },
+          {
+            "code": "K",
+            "name": "Tampas de topo quadradas 8080",
+            "spec": "Tampa de encaixe em nylon PA66 preto com aba de 4.0 mm, Slot 8",
+            "size": "80 x 80 x 4",
+            "qty": "6",
+            "note": "2 topos de pilares + 4 extremidades de pés; instalar por último após todas as porcas em T"
+          },
+          {
+            "code": "P",
+            "name": "Patins de base antiderrapantes",
+            "spec": "Tira de borracha EPDM/NBR 70A com verso adesivo 3M",
+            "size": "825 x 76 x 3",
+            "qty": "2",
+            "note": "Face inferior de ambos os pés C; protege o pavimento e aumenta a aderência"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "D · Escora superior (x2)",
+            "coords": "Curta 492.1 / Longa 652.1 mm",
+            "detail": "Cortes simétricos a 45 graus; marca de cateto interior 348.0 mm; deixa 997.8 mm de vão livre em A"
+          },
+          {
+            "component": "E · Escora de base (x4)",
+            "coords": "Curta 372.5 / Longa 532.5 mm",
+            "detail": "Cortes simétricos a 45 graus; marca de cateto interior 263.4 mm; pontas exteriores faceadas com as extremidades de C"
+          },
+          {
+            "component": "Argolas superiores #1-#5",
+            "coords": "X = 192, 576, 960, 1344, 1728 mm",
+            "detail": "Ranhura frontal superior da viga A (Z = 2120 mm); passo uniforme de 384 mm centrado em 960.0 mm"
+          },
+          {
+            "component": "Argolas dos pilares (x4)",
+            "coords": "Z = 520, 1695 mm a partir do pavimento",
+            "detail": "Ranhura frontal interior dos pilares B (440 / 1615 mm acima do topo de C); 63.5 mm livres acima da ponta de E"
+          },
+          {
+            "component": "A · Pré-carga de porcas em T (17)",
+            "coords": "Inferior 6+6 / Frontal superior 5",
+            "detail": "Ranhuras inferiores: L-Fx2, L-Gx1, R-Gx1, R-Fx2; ranhura frontal superior: 5 porcas para parafusos de olhal"
+          },
+          {
+            "component": "B · Pré-carga de porcas em T (40)",
+            "coords": "20 por pilar (6+6+3+5)",
+            "detail": "A ranhura frontal interior de baixo para cima TEM de ser Fx2 -> Gx1 -> Argola Inferior -> Argola Superior"
+          },
+          {
+            "component": "C · Pré-carga de porcas em T (24)",
+            "coords": "12 por pé (6 por ranhura superior)",
+            "detail": "Ranhuras superiores da frente para trás: Frontal Gx1, Frontal Fx2, Traseira Fx2, Traseira Gx1"
+          },
+          {
+            "component": "D & E · Pré-carga de porcas em T (24)",
+            "coords": "4 por escora (2 por ranhura da face curta)",
+            "detail": "Uma porca em T em cada extremidade a 45 graus para o esquadro agudo G; parafuso >= 55 mm do vértice"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Fazer corte de ensaio na sobra e verificar profundidade do parafuso",
+            "details": "Corte um bloco a 90 graus e uma amostra a 45 graus da sobra de ~938 mm da Barra #2. Faça um aperto de ensaio de F com M8 x 20 e de G com M8 x 16 para confirmar ausência de oscilação, ausência de marcas no fundo da ranhura e acesso livre para a chave sextavada de 6 mm antes de cortar em série D e E."
+          },
+          {
+            "step": 2,
+            "title": "Pré-carregar todas as 105 porcas em T deslizantes",
+            "details": "Deslize todas as 105 porcas em T pesadas de 20 a 22 mm para as respetivas ranhuras mapeadas e segure com fita de pintor. Confirme duas vezes que a ranhura frontal interior de ambos os pilares B apresenta a ordem Fx2 -> Gx1 -> Argola Inferior -> Argola Superior de baixo para cima."
+          },
+          {
+            "step": 3,
+            "title": "Montar a plano o pórtico superior e as escoras superiores D",
+            "details": "Apoie ambos os pilares B com a face para cima sobre quatro calços nivelados a 1920 mm de largura interior (2080 mm exterior), insira a viga A faceada e monte 2 x F. Esquadrie as diagonais dentro de 1.5 mm, marque os catetos interiores de 348.0 mm, assente 2 x D com 4 x G, aplique binário alternado a todos os 32 parafusos superiores (18 a 22 N.m) e faça marcas de verificação."
+          },
+          {
+            "step": 4,
+            "title": "Posicionar as bases dos pés C e elevação controlada a duas pessoas",
+            "details": "Aplique os patins em EPDM de 3 mm sob ambos os pés C, risque marcas de assentamento dos pilares de 80 mm a meio comprimento (416.55 +/- 40 mm) e alinhe C em paralelo a 2000.0 mm entre centros. A duas pessoas, erga o pórtico superior de ~39 kg sobre C, coloque escoras provisórias antitombamento e encoste 4 x F."
+          },
+          {
+            "step": 5,
+            "title": "Instalar 4 x escoras de base E e aplicar binário final à base",
+            "details": "Marque 263.4 mm ao longo das faces frontal e traseira dos pilares e nas faces superiores de C. Assente todas as 4 x escoras E (pontas inferiores do lado longo faceadas com as extremidades de C) com 8 x G. Verifique a verticalidade dentro de 1.5 mm/m e ausência de oscilação dos pés, aperte alternadamente todos os 64 parafusos da base ao binário, faça marcas de verificação e retire as escoras provisórias."
+          },
+          {
+            "step": 6,
+            "title": "Alinhar 9 parafusos de olhal e encaixar 6 tampas de topo",
+            "details": "Centre a Argola Superior #3 em X = 960.0 mm, espace #1/#2/#4/#5 com passo de 384 mm e posicione as argolas dos pilares em Z = 520 e 1695 mm. Utilize anilhas largas OD24 x 2.0 mm mais calços de alinhamento de 0.5 e 1.0 mm para que cada argola bloqueie na vertical com binário máximo (>= 10 mm roscados). Encaixe as 6 tampas de topo por último com pancadas leves."
+          }
+        ]
+      },
+      {
+        "id": "five-piece-aluminum-suite",
+        "title": "Conjunto de cinco móveis de alumínio",
+        "summary": "O banco e a estrutura baixa ficam diante da estrutura em X, da vitrine e da poltrona de couro. Os cinco móveis em alumínio preto têm uma lista comum de 47 itens. Imagens ilustrativas. Solicite uma avaliação das fixações na parede, da estabilidade e das cargas antes do fabrico. A carga admissível não foi indicada.",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/five-piece-aluminum-suite",
+        "markdown_path": "/open-plans/five-piece-aluminum-suite.md",
+        "hero_image": "/static/open-plans/five-piece-aluminum-suite/01-main-hall.webp",
+        "dimensions": "F01 1240 × 560 × 540 mm / F12 1100 × 840 × 920 mm / F07 1440 × 1760 × 85 mm / F06 900 × 420 × 2100 mm / F08 830 × 820 × 1020 mm",
+        "bom_count": 47,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Descarregar manual de engenharia em PDF",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Descarregar BOM em Excel (.xlsx)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Descarregar lista de corte em CSV (.csv)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "F01-A",
+            "name": "Longarinas da base",
+            "spec": "EU 4040 heavy black, wall ≥2.2 mm, Slot 8",
+            "size": "1160.0 mm",
+            "qty": "2",
+            "note": "F01 Continuous from front 40 mm cube to rear (40+1160 = 1200 mm)"
+          },
+          {
+            "code": "F01-B",
+            "name": "Trilhos de apoio",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "640.0 mm",
+            "qty": "4",
+            "note": "F01 Two outer and two inner rails, 140 mm apart, under the 200 mm pads."
+          },
+          {
+            "code": "F01-C",
+            "name": "Pés",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "392.0 mm",
+            "qty": "4",
+            "note": "F01 40 + 392 + 40 = 472 mm. Add 68 mm upholstery for an overall height of 540 mm."
+          },
+          {
+            "code": "F01-D",
+            "name": "Montantes dianteiros",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "140.0 mm",
+            "qty": "2",
+            "note": "F01 Between front bottom & top 3-way cubes (40+140+40 = 220 mm)"
+          },
+          {
+            "code": "F01-E",
+            "name": "Longarinas laterais",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "440.0 mm",
+            "qty": "4",
+            "note": "F01 2 upper saddle side rails + 2 mid-height side tie rails"
+          },
+          {
+            "code": "F01-F",
+            "name": "Travessas",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "480.0 mm",
+            "qty": "7",
+            "note": "F01 4 floor + 1 front-top + 2 top saddle (40+480+40 = 560.0 mm wide)"
+          },
+          {
+            "code": "F01-K",
+            "name": "Apoios inclinados",
+            "spec": "EU 4040 black, 45° mitered lower end",
+            "size": "240.0 mm",
+            "qty": "2",
+            "note": "F01 45° risers from mid cross-frame up to angled knee bolsters"
+          },
+          {
+            "code": "CONN-3WAY",
+            "name": "Cubos de canto",
+            "spec": "Die-cast black aluminum 40×40×40 mm + cover cap",
+            "size": "40×40×40 mm",
+            "qty": "8",
+            "note": "F01 4 front corners + 4 top saddle corners (M8 end-tap core bores)"
+          },
+          {
+            "code": "CONN-XPLT",
+            "name": "Placas em cruz",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Outer mid-height 4-way junctions (F01-B × F01-C × F01-E)"
+          },
+          {
+            "code": "CONN-TPLT",
+            "name": "Placas em T",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×80×6 mm",
+            "qty": "4",
+            "note": "F01 2× rear-mid T-joints + 2× lower-mid leg-to-base T-joints"
+          },
+          {
+            "code": "CONN-LPLT",
+            "name": "Placas em L",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Rear-bottom corners locking rear F01-C onto continuous F01-A"
+          },
+          {
+            "code": "CONN-GUS90",
+            "name": "Chapas de reforço",
+            "spec": "Die-cast black aluminum w/ Slot-8 tabs",
+            "size": "40×40×38 mm",
+            "qty": "28",
+            "note": "F01 20 for crossbars/frame + 8 for the 2 inner shin rails F01-B"
+          },
+          {
+            "code": "CONN-GUS45",
+            "name": "Cantoneiras",
+            "spec": "Extruded black 4040 45° bracket",
+            "size": "45° · 4040",
+            "qty": "4",
+            "note": "F01 Base of both F01-K knee-bolster struts (2 per strut)"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "Porcas em T",
+            "spec": "20 mm carbon steel slide-in T-nut, EU Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "104 (115)",
+            "note": "F01 10 X-plt + 20 T-plt + 10 L-plt + 56 gussets + 8 45° = 104 exact Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-16",
+            "name": "Parafusos Allen",
+            "spec": "ISO 4762 Grade 10.9 black oxide + DIN 125 washers",
+            "size": "M8 × 16",
+            "qty": "104 (115)",
+            "note": "F01 Confirm bolt engagement with the actual plate and slot stack before ordering. Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-CSK",
+            "name": "Parafusos escareados",
+            "spec": "ISO 10642 black countersunk M8×25",
+            "size": "M8 × 25 CSK",
+            "qty": "24",
+            "note": "F01 3 bolts per 3-way cube (tap profile center bores M8×25 deep)"
+          },
+          {
+            "code": "F01-P1",
+            "name": "Almofada do assento",
+            "spec": "18 mm ply + 50 mm 50D foam + black leather + red piping",
+            "size": "560×540×68 mm",
+            "qty": "1",
+            "note": "F01 Bolts to top saddle rails via 6× M6×25 + M6 pronged T-nuts"
+          },
+          {
+            "code": "F01-P2",
+            "name": "Apoios de canela",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather + red piping",
+            "size": "640×200×68 mm",
+            "qty": "2",
+            "note": "F01 Dual-rail support (160 mm center gap). 8× M6×25 + pronged nuts"
+          },
+          {
+            "code": "F01-P3",
+            "name": "Apoios de joelho",
+            "spec": "18 mm ply + 45 mm 45D foam + black leather + red piping",
+            "size": "240×180×63 mm",
+            "qty": "2",
+            "note": "F01 Bolts to F01-K top ends via 40×80 L-plates + M6 pronged nuts"
+          },
+          {
+            "code": "F12-A",
+            "name": "Longarinas da base",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1100 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-B",
+            "name": "Travessas",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "760 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-C",
+            "name": "Montantes",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "880 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-D",
+            "name": "Trilhos de apoio",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1020 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PLT",
+            "name": "Placas em L",
+            "spec": "Black steel/alu, bolts centered on T-slot",
+            "size": "120×120×6 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-GUS",
+            "name": "Chapas de reforço",
+            "spec": "Die-cast black aluminum, Slot 8",
+            "size": "40×40×38 mm",
+            "qty": "16",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PAD",
+            "name": "Almofada do banco",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather",
+            "size": "920×320×68 mm",
+            "qty": "1",
+            "note": "F12"
+          },
+          {
+            "code": "F12-CUFF",
+            "name": "Braçadeiras de couro",
+            "spec": "2× Ø110 mm + 2× Ø65 mm + OD24 washers",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F12"
+          },
+          {
+            "code": "F12-HW",
+            "name": "Kit de ferragens",
+            "spec": "62 exact (order 70) M8 T-nuts, 52 exact (order 60) M8×16, 6× M6×25+pronged nuts, 6× caps, 6× feet",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F12 Confirm the hardware count against the final joint layout before purchase."
+          },
+          {
+            "code": "F07-A",
+            "name": "Viga diagonal",
+            "spec": "EU 4080 heavy black, Slot 8",
+            "size": "2150.0 mm",
+            "qty": "1",
+            "note": "F07"
+          },
+          {
+            "code": "F07-B",
+            "name": "Braços divididos",
+            "spec": "EU 4080 heavy black, Slot 8 (tucked under hub plates)",
+            "size": "1020.0 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HUB",
+            "name": "Placas centrais",
+            "spec": "6 mm black steel (front + back pair)",
+            "size": "220×220×6 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-PLT",
+            "name": "Placas de parede",
+            "spec": "8 mm black steel, 4× Ø11 mm holes",
+            "size": "180×180×8 mm",
+            "qty": "4",
+            "note": "F07"
+          },
+          {
+            "code": "F07-CUFF",
+            "name": "Braçadeiras de couro",
+            "spec": "4× leather cuffs w/ buckles & D-rings",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HW",
+            "name": "Kit de ferragens",
+            "spec": "16× M10×80 anchors, 8× M8×65 Gr 10.9 + nyloc nuts, 16× M8×20, 16× M8 T-nuts, 4× 4080 caps",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F07 Reference only. Have the wall, fixings and hub reviewed for the intended loads."
+          },
+          {
+            "code": "F06-A",
+            "name": "Montantes",
+            "spec": "EU 3030 black, Slot 8",
+            "size": "2040.0 mm",
+            "qty": "4",
+            "note": "F06"
+          },
+          {
+            "code": "F06-B",
+            "name": "Travessas",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "840.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-C",
+            "name": "Longarinas laterais",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "360.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-CONN",
+            "name": "Kit de conectores",
+            "spec": "8× 3030 3-way cubes + 24× M6×20 CSK + 32× 3030 cast 90° gussets + 72× M6 T-nuts & M6×12",
+            "size": "3030 Slot-8",
+            "qty": "1 kit",
+            "note": "F06 Confirm anti-tip fittings separately. The manual also specifies two upper wall brackets."
+          },
+          {
+            "code": "F06-WOOD",
+            "name": "Prateleiras e gavetas",
+            "spec": "5× 18 mm shelves (838×358), 1× 18 mm divider, 2× drawers (385×340×180) + 350 mm slides, 6 mm back",
+            "size": "Walnut",
+            "qty": "1 set",
+            "note": "F06"
+          },
+          {
+            "code": "F06-LED",
+            "name": "Iluminação e varão",
+            "spec": "5× 820 mm black diffuser channels + 24V COB + 60W PSU + Ø16 rod + 8× hooks",
+            "size": "24V 2700K",
+            "qty": "1 kit",
+            "note": "F06"
+          },
+          {
+            "code": "F08-A",
+            "name": "Montantes dianteiros",
+            "spec": "EU 4040 heavy black, Slot 8 (540+40 cube = 580 arm H)",
+            "size": "540.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-B",
+            "name": "Montantes traseiros",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "940.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-C",
+            "name": "Longarinas laterais",
+            "spec": "EU 4040 heavy black, Slot 8 (40+660+40 = 740 frame D)",
+            "size": "660.0 mm",
+            "qty": "4",
+            "note": "F08"
+          },
+          {
+            "code": "F08-D",
+            "name": "Travessas",
+            "spec": "EU 4040 heavy black (40+680+40 = 760 frame W. 830 w/ pads)",
+            "size": "680.0 mm",
+            "qty": "5",
+            "note": "F08"
+          },
+          {
+            "code": "F08-X",
+            "name": "Escoras diagonais",
+            "spec": "2× 760 mm + 4× 340 mm (37.1°/52.9° miters) + 2× 4 mm X-plates",
+            "size": "EU 4040",
+            "qty": "1 set",
+            "note": "F08 Confirm diagonal lengths and end treatment on a full-size template before cutting."
+          },
+          {
+            "code": "F08-CONN",
+            "name": "Kit de conectores",
+            "spec": "4× 3-way cubes + 12× M8×25 CSK, 24× 90° gussets, 8× adjustable angle brackets, 80× M8 T-nuts, 72× M8×16",
+            "size": "4040 Slot-8",
+            "qty": "1 kit",
+            "note": "F08"
+          },
+          {
+            "code": "F08-CUSH",
+            "name": "Estofamento e cintas",
+            "spec": "Seat, backrest, 2× arm pads (black leather + 45D foam) + 4× D-ring plates + harness",
+            "size": "Complete set",
+            "qty": "1 set",
+            "note": "F08"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "F01",
+            "coords": "1240 × 560 × 540 mm",
+            "detail": "Banco de ajoelhar com apoios separados"
+          },
+          {
+            "component": "F12",
+            "coords": "1100 × 840 × 920 mm",
+            "detail": "Estrutura baixa com duas travessas"
+          },
+          {
+            "component": "F07",
+            "coords": "1440 × 1760 × 85 mm",
+            "detail": "Estrutura de parede em X"
+          },
+          {
+            "component": "F06",
+            "coords": "900 × 420 × 2100 mm",
+            "detail": "Vitrine iluminada"
+          },
+          {
+            "component": "F08",
+            "coords": "830 × 820 × 1020 mm",
+            "detail": "Poltrona de couro"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "F01 · Cubos de canto",
+            "details": "Verifique as roscas M8 nas extremidades para os oito cubos de canto."
+          },
+          {
+            "step": 2,
+            "title": "F01 · Estruturas laterais",
+            "details": "Insira as 104 porcas em T antes de fechar as estruturas laterais."
+          },
+          {
+            "step": 3,
+            "title": "F01 · Travessas",
+            "details": "Monte as sete travessas e os dois trilhos internos. Compare as diagonais."
+          },
+          {
+            "step": 4,
+            "title": "F01 · Almofadas",
+            "details": "Instale os dois apoios inclinados e as cinco almofadas. Verifique o vão central de 160 mm."
+          }
+        ]
+      }
+    ],
+    "open_plans_intro": "Planos de engenharia abertos e gratuitos, listas de corte em alumínio 4040, coordenadas de furação e manuais de montagem imprimíveis da Frame & Tether sob licença CC BY-NC-SA 4.0."
   },
   "fr": {
     "products": {
       "sectioned-upholstered-bench": {
+        "subtitle": "Banc de bondage en aluminium extrudé sur mesure et banc modulaire de contention BDSM",
+        "ref_size": "1680 × 480 × 500 mm (référence d’atelier illustrative ; dimensions finales arrêtées sur le plan approuvé)",
+        "custom_range": "Longueur (A) 1350–2000 mm · Largeur du coussin 420–580 mm · Hauteur du coussin principal (B) 440–560 mm",
+        "profile_spec": "Aluminium extrudé lourd EU 4040 / 4080 6063-T5/T6 (paroi ≥ 2.2 mm), anodisé noir mat ou thermolaqué",
+        "workflow": "Validation du plan 2D/3D d’implantation multicoussin → approbation des échantillons de sellerie, sangles et quincaillerie → usinage du châssis et sellerie multicoussin à Foshan → contrôle d’ajustement et de finition → expédition neutre à plat ou en caisse",
         "lead": "Vu de dessus, le banc de bondage révèle sa forme caractéristique. Des sangles noires traversent chaque coussin, de la large partie centrale aux deux appuis latéraux étroits.",
         "overview": "Souhaitez-vous des boucles qui captent la lumière ou se fondent dans les sangles ? Demandez un chiffrage distinct des sangles et de la quincaillerie.",
         "story": "Considérez la pièce à partir de deux perspectives. En observant depuis l'entrée, une série de coussins courts donne au banc une structure qui peut suivre les divisions des panneaux muraux ou des meubles. En s'approchant, vous voyez l'espace entre les coussins et la bordure étroite qui les entoure. Modifier le nombre de sections modifie l'impression générale. Un coussin central plus long offre un point de repère à l'œil. Plusieurs divisions plus courtes révèlent davantage les bords. Ce banc aux courbes offre une alternative plus discrète si la pièce présente déjà un motif fort.",
@@ -8784,6 +19889,11 @@ export default {
         ]
       },
       "arched-upholstered-bench": {
+        "subtitle": "Banc de spanking discret en aluminium sur mesure et banc de bondage de chambre",
+        "ref_size": "1320 × 440 × 520 mm (référence d’atelier illustrative ; dimensions finales arrêtées sur le plan approuvé)",
+        "custom_range": "Longueur (A) 1100–1600 mm · Largeur 380–520 mm · Hauteur d’arche (B) 440–580 mm",
+        "profile_spec": "Aluminium extrudé lourd EU 4040 6063-T5/T6 (paroi ≥ 2.0 mm), anodisé satiné naturel ou thermolaqué",
+        "workflow": "Validation du plan de courbure 2D/3D → approbation des échantillons de finition et de sellerie nervurée courbe → découpe CNC des profilés et sellerie à Foshan → contrôle dimensionnel → expédition neutre à l’export",
         "lead": "La courbe d’un banc de fessée reprend les proportions d’un bout de lit. La surpiqûre rouge rappelle la corde de bondage posée sur le lit dans la vue d’ensemble.",
         "overview": "Pour une chambre discrète, envisagez une couture noire. Dans une salle de jeu, le passepoil peut reprendre le rouge de vos cordes ou de vos bracelets de contrainte.",
         "story": "Un lit apporte déjà une dimension horizontale importante à une pièce. Une deuxième ligne droite à sa base peut faire apparaître les deux éléments comme un seul bloc. Ici, les tissus s'éloignent de la tête du banc et se terminent juste au-dessus d'une base fine et colorée. L'ombre discrète entre les deux éléments permet à chaque matériau de conserver sa propre définition. Une fine bande de tuyaux suit la courbure à chaque extrémité. Il s'agit d'un petit espace pour introduire la couleur d'un lit ou d'un rideau, sans la répéter sur l'ensemble du banc.",
@@ -8815,6 +19925,11 @@ export default {
         ]
       },
       "burgundy-upholstered-chair": {
+        "subtitle": "Fauteuil trône D/s discret et fauteuil BDSM avec tiroir dissimulé pour menottes",
+        "ref_size": "720 × 680 × 860 mm · Largeur utile d’assise (A) 540 mm · Hauteur d’assise (B) 450 mm (référence illustrative)",
+        "custom_range": "Largeur utile d’assise (A) 480–620 mm · Profondeur 620–760 mm · Hauteur d’assise (B) 410–490 mm · Hauteur utile de tiroir sur mesure",
+        "profile_spec": "Aluminium extrudé de précision EU 4040 6063-T5/T6 (paroi ≥ 2.0 mm), anodisé argent brossé ou finition sombre sur mesure",
+        "workflow": "Validation du plan 2D/3D de dégagement d’assise et de tiroir → approbation des échantillons de revêtement et de structure → assemblage aluminium, pose de coulisses et sellerie à Foshan → contrôle de coulissement et de coutures → expédition neutre en caisse",
         "lead": "Un trône bordeaux pour un rituel de domination et de soumission librement consenti. Une fois le tiroir fermé, la paire de menottes rembourrées disparaît sous l’assise.",
         "overview": "Indiquez les dimensions des menottes ou du collier, boucle comprise. Nous pouvons prévoir le doublage et le jeu du tiroir sans photo de votre collection.",
         "story": "La chaise a commencé avec un problème familier. Un petit objet qui devrait se trouver près d’une chaise finit souvent sur une table à proximité. Un tiroir sous l’assise le maintient dans la zone d’influence de la chaise. En regardant de face, une barre en aluminium étroite suit le bord inférieur du rembourrage. Ouvrir le tiroir révèle un revêtement de couleur très proche de l’assise. En maintenant cette bande métallique étroite, on gagne de l’espace pour le rembourrage, mais cela limite également la hauteur de ce qui peut être rangé. Il est donc important d’examiner ce compromis dès le début.",
@@ -8846,6 +19961,11 @@ export default {
         ]
       },
       "inset-cushion-stool": {
+        "subtitle": "Tabouret de queening discret en aluminium sur mesure et tabouret de coiffeuse à coussin amovible",
+        "ref_size": "460 × 460 × 470 mm · Insert central Ø 240 mm (référence d’atelier illustrative)",
+        "custom_range": "Largeur du plateau carré (A) 400–540 mm · Hauteur ajustée (B) 410–510 mm · Ouverture Ø 190–280 mm",
+        "profile_spec": "Aluminium extrudé EU 3030 / 4040 6063-T5/T6 (paroi ≥ 2.0 mm), anodisé argent satiné ou thermolaqué sur mesure",
+        "workflow": "Validation du plan 2D/3D de plateau et d’ouverture → approbation des échantillons de couture à bord replié et de mousse → assemblage du châssis et sellerie d’insert de précision à Foshan → contrôle de tolérance d’emboîtement → expédition neutre en carton",
         "lead": "Avec son coussin rond, il ressemble à un tabouret de coiffeuse. Une fois le coussin retiré, l’ouverture au bord rembourré typique du tabouret de queening apparaît.",
         "overview": "Un revêtement assorti rend l’insert plus discret. Une languette contrastante peut reprendre la couleur de votre collier préféré.",
         "story": "Le contraste entre un cercle et un carré est le plus évident lorsque l’on observe l’étiquette depuis le haut. De l’autre côté de la pièce, c’est l’épaisseur du revêtement et la quantité de métal apparent que l’on remarque. Cela rend cette pièce particulièrement intéressante à concevoir sous forme de deux vues. Un insert assorti permet au contour carré de dominer. Une couleur différente attire l’attention sur le centre. La même moulure peut être utilisée pour les deux formes, en reprenant un détail d’une chaise de dressing et en l’appliquant à une pièce beaucoup plus petite.",
@@ -8875,6 +19995,11 @@ export default {
         ]
       },
       "canopy-bed": {
+        "subtitle": "Lit à baldaquin de bondage en aluminium sur mesure et lit BDSM à quatre colonnes",
+        "ref_size": "2160 × 1720 × 2120 mm · Dimensionné autour d’un matelas de référence 1600 × 2000 mm (rendu illustratif)",
+        "custom_range": "Largeur hors tout (A) 1520–2160 mm · Longueur 2020–2320 mm · Hauteur de baldaquin (B) 1950–2350 mm (longerons démontables pour passage en ascenseur)",
+        "profile_spec": "Aluminium extrudé lourd EU 4080 / 8080 6063-T5/T6 (paroi ≥ 2.5–3.0 mm), anodisé noir mat (aucune capacité de charge en suspension n’est implicite)",
+        "workflow": "Validation du plan 3D matelas et dégagements de pièce → contrôle de finition anodisée et quincaillerie → usinage CNC des grands longerons et montage à blanc à Foshan → contrôle des assemblages et du repérage → expédition neutre démontée en caisse",
         "lead": "Depuis la porte, les anneaux noirs se remarquent à peine. Vus depuis l’oreiller, ils donnent à ce lit à baldaquin son caractère de lit de bondage.",
         "overview": "Demandez une vue depuis la porte pour apprécier la visibilité des anneaux. Le rendu ne précise aucune charge admissible et ne vaut pas autorisation de suspendre une personne.",
         "story": "Un lit avec une tête de lit crée une illusion de hauteur dans la pièce, même lorsque la partie supérieure est entièrement ouverte. Une barrière qui suit le haut d'une fenêtre peut donner l'impression que le lit est intégré à l'architecture. Une ligne inférieure peut définir l'échelle de la zone de sommeil dans une pièce haute. La conception présentée maintient le matelas près des barrières inférieures et laisse les côtés ouverts. Avant de choisir la hauteur globale, comparez la vue depuis la porte avec la vue depuis le lit. La même barre peut donc apparaître très différente selon ces deux positions.",
@@ -8903,6 +20028,11 @@ export default {
         ]
       },
       "freestanding-frame": {
+        "subtitle": "Cadre de bondage autoportant en aluminium et portique modulaire pour sling BDSM",
+        "ref_size": "2080 × 900 × 2140 mm (référence d’atelier illustrative ; étude de site et de charge requise séparément)",
+        "custom_range": "Largeur de base (A) 1650–2300 mm · Profondeur de pieds 800–1100 mm · Hauteur du portique (B) 1950–2350 mm",
+        "profile_spec": "Aluminium extrudé lourd à double rainure EU 8080 6063-T5/T6 (paroi ≥ 3.0 mm) avec pieds à goussets (évaluation qualifiée de la charge requise avant utilisation)",
+        "workflow": "Implantation en pièce et revue technique professionnelle → validation des spécifications de finition, sling et quincaillerie → usinage des profilés lourds et montage à blanc complet à Foshan → contrôle dimensionnel et de boulonnerie → caisse export neutre démontée",
         "lead": "Un sling sombre est suspendu entre deux sangles à boucles. La structure ouverte en fait le point de mire d’une salle de jeu BDSM privée.",
         "overview": "Il faut préciser séparément les caractéristiques du sling, des sangles et du cadre. Un professionnel qualifié doit évaluer par écrit l’usage prévu et les limites de charge.",
         "story": "Un cadre ouvert peut apparaître petit lorsqu’il est placé face à un mur vide, et beaucoup plus grand lorsqu’il est placé à côté d’une porte ou d’un canapé. L’élément le plus souvent négligé dans une vue d’ensemble est la base. Ses extrémités saillantes influencent la façon dont les gens se déplacent autour du meuble. Nous commençons par un plan de la pièce réelle et une vue face au cadre. Examiner ces derniers ensemble permet de distinguer l’espace occupé par le meuble de l’espace qui doit rester dégagé autour de celui-ci. La position de l’assise affecte également la vue dans la pièce.",
@@ -8932,6 +20062,11 @@ export default {
         ]
       },
       "suspended-daybed": {
+        "subtitle": "Lit de repos suspendu BDSM en aluminium sur mesure et structure lounge architecturale de bondage",
+        "ref_size": "2140 × 1060 × 2180 mm (référence intérieure illustrative ; non certifié pour la suspension humaine)",
+        "custom_range": "Longueur du cadre (A) 1850–2300 mm · Largeur 900–1300 mm · Hauteur au faîtage (B) 1950–2350 mm",
+        "profile_spec": "Aluminium extrudé lourd EU 6060 / 8080 6063-T5/T6 (paroi ≥ 2.5–3.0 mm), anodisé sombre ou thermolaquage architectural",
+        "workflow": "Validation du plan de dégagements intérieurs et des conditions de site → approbation de la sellerie intérieur/UV et des chaînes → usinage des pignons en onglet, montage à blanc et sellerie double coussin à Foshan → contrôle avant expédition → caisse neutre démontée",
         "lead": "Un panneau rouge flotte au-dessus du coussin inférieur, au bout de fines chaînes. Le contraste entre la tension du métal et la souplesse du garnissage évoque la suspension dans une suite BDSM.",
         "overview": "Les chaînes peuvent ressortir ou se fondre dans la structure. Le rendu ne permet pas de conclure que le meuble peut servir à suspendre une personne.",
         "story": "La forme inclinée donne au canapé-lit un centre clair, même lorsqu'il est éloigné d'un mur. Les côtés ouverts permettent d'observer l'ensemble de la pièce. En dessous du sommet, l'élément supérieur rembourré projette une ombre sur l'élément inférieur, de sorte que changer la couleur de l'une ou l'autre surface modifie l'apparence du duo. Un tissu plus sobre sur un niveau peut faire ressortir l'autre. Nous examinons la pièce depuis l'entrée principale et depuis les sièges à proximité, afin de déterminer l'importance de la forme supérieure.",
@@ -8962,6 +20097,11 @@ export default {
         ]
       },
       "red-top-low-table": {
+        "subtitle": "Table basse de bondage discrète en aluminium extrudé sur mesure",
+        "ref_size": "1200 × 640 × 380 mm (référence d’atelier illustrative ; les anneaux sont des détails décoratifs non porteurs)",
+        "custom_range": "Longueur du plateau (A) 900–1500 mm · Profondeur 500–800 mm · Hauteur (B) 330–450 mm",
+        "profile_spec": "Châssis en aluminium lourd EU 4040 6063-T5/T6 anodisé noir mat avec supports d’anneaux encastrés sous traverse",
+        "workflow": "Validation du plan 2D/3D d’ergonomie canapé et circulation → approbation des échantillons de plateau, chant et finition de châssis → fabrication du châssis et collage du plateau à Foshan → contrôle de planéité et de finition → expédition neutre à plat ou montée en caisse",
         "lead": "Une tasse à café repose sur le plateau rouge. Sous le rebord, des boucles noires pendent à des anneaux métalliques, clin d’œil discret au bondage dans le salon.",
         "overview": "Demandez à voir les ferrures depuis le canapé. Les anneaux et les boucles illustrent une intention esthétique sans indication de charge admissible.",
         "story": "Une table basse est souvent visible lorsqu'on la regarde d'en haut. Cela rend sa surface un espace de couleurs bien plus vaste qu'une étagère étroite ou un accoudoir. Dans ce design, le dessus rouge occupe la majeure partie de la vue depuis le canapé, tandis que la base ouverte permet de voir le tapis depuis l'autre bout de la pièce. Une bordure sombre fine aide à faire se rejoindre les deux couleurs. Pour évaluer l'effet à la maison, posez un morceau de papier ou de tissu de couleur et de taille similaires au sol, à côté du canapé.",
@@ -8991,6 +20131,11 @@ export default {
         ]
       },
       "full-length-storage-mirror": {
+        "subtitle": "Miroir de rangement BDSM caché et armoire discrète dissimulée pour harnais et entraves",
+        "ref_size": "620 × 460 × 1780 mm (référence d’atelier illustrative ; plan final des barres arrière arrêté sur dessin)",
+        "custom_range": "Largeur 500–780 mm · Profondeur de pied (A) 400–540 mm · Hauteur totale (B) 1650–1920 mm · Entraxe des barres arrière sur mesure",
+        "profile_spec": "Cadre périmétrique et piètement antibasculement en aluminium EU 4040 6063-T5/T6 anodisé sombre avec miroir à film de sécurité",
+        "workflow": "Validation du plan d’axe de vue et d’accessibilité des barres arrière → confirmation de finition du cadre et du dos de sécurité du miroir → assemblage du cadre, pose des barres et test de stabilité à Foshan → contrôle de surface du miroir et protection en caisse → expédition neutre en caisse bois",
         "lead": "De face, un miroir en pied. Au dos, un espace pour le harnais de bondage et les menottes assorties, à l’abri des regards lorsque le miroir fait face à l’entrée.",
         "overview": "Donnez-nous la longueur du harnais suspendu et la place nécessaire aux menottes. Ces mesures suffisent pour disposer les barres.",
         "story": "Un miroir peut dissimuler une barre pour une personne se tenant directement devant, tout en laissant la même barre visible depuis l’entrée. La position du miroir est aussi importante que la conception de son dos. Imaginez arriver dans la pièce, passer devant le miroir et se diriger vers un armoire. Chaque position offre une vue différente de l’espace de rangement. Un léger décalage par rapport au mur peut faciliter l’accès aux barres. Un simple ajustement du miroir peut ensuite modifier ce que voit un visiteur dans le reflet.",
@@ -9022,6 +20167,11 @@ export default {
         ]
       },
       "tabletop-brass-bell": {
+        "subtitle": "Cloche rituelle D/s en laiton sur mesure et clochette de service BDSM sur support en aluminium",
+        "ref_size": "220 × 120 × 260 mm (référence d’atelier illustrative ; pièce autonome ou groupée avec une commande d’ensemble)",
+        "custom_range": "Largeur du support (A) 180–280 mm · Profondeur 100–150 mm · Hauteur totale (B) 220–320 mm · Lanière de tirage sur mesure",
+        "profile_spec": "Support compact en aluminium extrudé EU 2020 / 3030 6063-T5 anodisé sombre avec cloche en laiton usiné/fondu",
+        "workflow": "Confirmation des proportions et de la finition → contrôle des échantillons de laiton et de lanière de tirage → usinage du support, finition du laiton et contrôle acoustique → expédition neutre en colis calé mousse ou en caisse groupée",
         "lead": "Pour les partenaires qui partagent un rituel de service D/s, un tintement peut en marquer le début convenu. Le laiton rappelle l’anneau du collier posé près de la cloche.",
         "overview": "La tirette peut reprendre la couleur d’un collier ou d’un bandeau. Dites-nous quel détail compte à vos yeux.",
         "story": "L’élément de support laisse un espace libre de chaque côté de la cloche. Observée contre un mur pâle, les montants sombres soulignent la forme de la cloche en la définissant clairement. Sur un meuble sombre, la cloche elle-même devient le détail le plus important. En harmonisant une finition avec une poignée de tiroir ou un cadre de table, on peut lier l’ensemble au décor, sans nécessairement répéter toutes les couleurs.",
@@ -9208,7 +20358,7 @@ export default {
         "Peuvent-ils être examinés ensemble, les parties adjacentes, en référence à une référence signée ?"
       ],
       "powder_coated_aluminum": [
-        "Aluminium revêtu de poudre",
+        "Aluminium thermolaqué",
         "Un revêtement peut permettre d'obtenir une couleur plus uniforme. Précisez le niveau de brillance et la texture de la surface séparément, en particulier aux niveau des joints et des rainures.",
         "Leéchantillon présente-t-il la texture finale sur un bord et une surface plane ?"
       ],
@@ -9437,6 +20587,46 @@ export default {
         "summary": "Utilisez une répétition invité-arrivée et une liste pratique des fabricants de meubles pour planifier un banc discret sur mesure qui fonctionne lorsque quelqu'un arrive tôt ou reste plus longtemps.",
         "path": "/blog/discreet-custom-bench-guest-room",
         "cover": "/static/journal/discreet-custom-bench-guest-room.webp"
+      },
+      {
+        "slug": "aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "title": "Aluminium extrudé vs acier soudé vs bois massif pour le mobilier BDSM sur mesure",
+        "group": "materials",
+        "summary": "Comparez les profilés en aluminium extrudé, l'acier de construction soudé et le bois dur massif en termes de poids, résistance à la corrosion, modularité, expédition à plat et réparabilité avant de commander du mobilier BDSM sur mesure.",
+        "path": "/blog/aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "cover": "/static/journal/aluminum-vs-steel-vs-wood-bdsm-furniture.webp"
+      },
+      {
+        "slug": "discreet-hidden-bdsm-furniture-apartments",
+        "title": "Mobilier BDSM sur mesure discret et dissimulé à la vue de tous pour appartements",
+        "group": "personal",
+        "summary": "Comment concevoir des bancs BDSM, fauteuils, tabourets de queening, miroirs et lits à baldaquin discrets à double usage qui passent le test de la ligne de vue depuis la porte dans les appartements modernes et logements partagés.",
+        "path": "/blog/discreet-hidden-bdsm-furniture-apartments",
+        "cover": "/static/journal/discreet-hidden-bdsm-furniture-apartments.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-shipping-cbm-access-guide",
+        "title": "Guide d'expédition, mise en caisse, CBM et accès de livraison pour mobilier BDSM sur mesure",
+        "group": "professional",
+        "summary": "Apprenez à calculer le volume d'expédition (CBM), comparer le fret aérien et maritime, vérifier le dégagement des portes et ascenseurs et préparer la livraison internationale discrète de mobilier en aluminium sur mesure.",
+        "path": "/blog/custom-bdsm-furniture-shipping-cbm-access-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-shipping-cbm-access-guide.webp"
+      },
+      {
+        "slug": "commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "title": "Guide de spécifications de mobilier BDSM pour salles commerciales, studios et hôtels-boutiques",
+        "group": "professional",
+        "summary": "Un guide technique de spécifications d'achat destiné aux architectes d'intérieur, hôtels-boutiques, studios photo et établissements commerciaux commandant du mobilier BDSM en aluminium sur mesure durable et facile à nettoyer.",
+        "path": "/blog/commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "cover": "/static/journal/commercial-dungeon-studio-hotel-furniture-spec-guide.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "title": "Décomposition des coûts du mobilier BDSM sur mesure : matériaux, ingénierie, mise en caisse et guide de comparaison des devis",
+        "group": "professional",
+        "summary": "Comprenez ce qui détermine réellement le prix du mobilier BDSM sur mesure en aluminium extrudé : profilés 4040 vs 8080, anodisation, sellerie, échantillonnage, caisses d'exportation ISPM-15, volume de fret CBM et comparaison à périmètre égal.",
+        "path": "/blog/custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-cost-breakdown-quote-guide.webp"
       }
     ],
     "groups": {
@@ -9486,7 +20676,7 @@ export default {
         "title": "Expédition internationale",
         "details": [
           "Chaque envoi international est accompagné de documents douaniers exacts respectant les exigences applicables à l’importation et à l’exportation.",
-          "Nous déclarons les marchandises réelles. Le dédouanement, les droits et les taxes sont à votre charge."
+          "Nous déclarons les marchandises réelles. Le devis précise qui assure le dédouanement et règle les droits et taxes."
         ]
       },
       "support": {
@@ -9541,9 +20731,13 @@ export default {
         "Le transport et les autorisations locales suivent l'expédition. Signalez tout problème immédiatement, en indiquant la référence de la commande."
       ]
     },
-    "shipping": "Nous organisons uniquement le transport. Vous vous chargez du dédouanement, du paiement des droits et taxes, de l’acheminement à l’intérieur et de l’installation.",
+    "shipping": "En livraison standard, vous gérez le dédouanement et réglez les droits et taxes. Sur les trajets éligibles, nous proposons le DDP et prenons en charge le dédouanement, les droits et les taxes à l’importation. Déchargement, portage et installation sont en supplément sauf accord écrit.",
     "shipping_intro": "Veuillez nous indiquer votre ville, votre pays, votre code postal et la quantité. Nous vérifions la disponibilité des transporteurs, les dimensions d'emballage, les frais de transport et le point de livraison avant de finaliser la commande.",
     "shipping_steps": [
+      [
+        "Proposez-vous une livraison droits et taxes compris ?",
+        "Le devis DDP précise le lieu de livraison, les modalités relatives à l’importateur et les frais inclus. Ne rajoutez pas les droits et taxes à l’importation."
+      ],
       [
         "Établir une liste de bagages.",
         "Prévoyez des coins de protection, du rembourrage et des caisses. Demandez le numéro de chaque colis, les dimensions extérieures, le poids brut et le nombre. Utilisez des estimations pour la planification et des chiffres de colis effectivement emballés pour la réservation."
@@ -9623,11 +20817,1032 @@ export default {
     },
     "blank": "PDF vierge",
     "schedule": "Télécharger le tableur",
-    "fit_advice": "Un médecin de notre équipe conseille les designers pendant la conception."
+    "fit_advice": "Un médecin de notre équipe conseille les designers pendant la conception.",
+    "open_plans": [
+      {
+        "id": "foldable-4040-stealth-bench",
+        "title": "Banc discret pliable 4040",
+        "summary": "Plan ouvert #01 : cahier des charges, nomenclature aluminium 4040 de 26 articles, coordonnées millimétriques de perçage et manuel de montage PDF imprimable pour un banc discret pliable (1200 x 560 x 480 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/foldable-4040-stealth-bench",
+        "markdown_path": "/open-plans/foldable-4040-stealth-bench.md",
+        "hero_image": "/static/open-plans/foldable-4040-stealth-bench/01-incline.webp",
+        "dimensions": "1200 x 560 x 480 mm (folded 175 mm)",
+        "backrest_angles": "0 / 15 / 30 / 45 deg",
+        "anchor_points": "8 x DIN 580 M8",
+        "bom_count": 26,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Télécharger le manuel technique PDF",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Télécharger la nomenclature Excel (.xlsx)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Télécharger la liste de débit CSV (.csv)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A1",
+            "name": "Longerons longitudinaux principaux",
+            "spec": "Aluminium 4040 renforcé 6063-T5/T6 anodisé noir, paroi >= 2.2 mm",
+            "size": "1200",
+            "qty": "2",
+            "note": "Précharger 18 écrous en T M8 par longeron avant de poser les embouts"
+          },
+          {
+            "code": "A2",
+            "name": "Traverses transversales du cadre principal",
+            "spec": "Aluminium 4040 renforcé anodisé noir",
+            "size": "260",
+            "qty": "3",
+            "note": "Monter à X = 60, 430, 1140 mm"
+          },
+          {
+            "code": "A3",
+            "name": "Support central encastré de crémaillère",
+            "spec": "Aluminium 2020 anodisé noir",
+            "size": "670",
+            "qty": "1",
+            "note": "À fleur du dessous de A1 entre X = 430 et 1140 mm"
+          },
+          {
+            "code": "B1",
+            "name": "Barres de base larges anti-basculement",
+            "spec": "Aluminium 4040 renforcé anodisé noir",
+            "size": "560",
+            "qty": "2",
+            "note": "Base au sol avant et arrière pour la stabilité latérale"
+          },
+          {
+            "code": "B2",
+            "name": "Colonnes verticales de pieds",
+            "spec": "Aluminium 4040 renforcé anodisé noir",
+            "size": "300",
+            "qty": "4",
+            "note": "Entraxe 300 mm ; le sommet appuie sous A1"
+          },
+          {
+            "code": "B3",
+            "name": "Entretoises supérieures de portique de pieds",
+            "spec": "Aluminium 4040 renforcé anodisé noir",
+            "size": "260",
+            "qty": "2",
+            "note": "Monter à 40 mm sous le sommet des colonnes B2"
+          },
+          {
+            "code": "C1-BAR",
+            "name": "Barre avant de manchon repose-chevilles",
+            "spec": "Tube inox ou acier noir Ø 25 x 2.0 mm",
+            "size": "420",
+            "qty": "1",
+            "note": "Manchon avant amovible monté à H = 180 mm"
+          },
+          {
+            "code": "C1-FOAM",
+            "name": "Mousses de manchon repose-chevilles NBR",
+            "spec": "Mousse NBR noire à cellules fermées, DI 24 x DE 80 mm",
+            "size": "160",
+            "qty": "2",
+            "note": "Enfiler sur les extrémités extérieures de C1-BAR"
+          },
+          {
+            "code": "C2-RACK",
+            "name": "Crémaillère encastrée en acier à 3 crans",
+            "spec": "Acier thermolaqué de 6 mm, 3 creux et 4 crêtes",
+            "size": "340 x 36 x 6",
+            "qty": "1",
+            "note": "Les sommets des crêtes restent à au moins 20 mm sous le dessus de A1"
+          },
+          {
+            "code": "C2-ARM",
+            "name": "Bielle de soutien du dossier à double plat",
+            "spec": "Deux plats en acier de 20 x 4 mm avec axe inox Ø 12 mm",
+            "size": "260",
+            "qty": "1",
+            "note": "Hauteur repliée de 16 mm avec goupille de verrouillage à anneau"
+          },
+          {
+            "code": "C2-BRKT",
+            "name": "Chape de pivotement du dossier",
+            "spec": "Étrier en U en acier thermolaqué de 4 mm",
+            "size": "90 x 50 x 32",
+            "qty": "1",
+            "note": "Se boulonne sur P1 à u = 360 mm, v = +/-18 mm"
+          },
+          {
+            "code": "D1",
+            "name": "Contrefiches diagonales pliantes de blocage des pieds",
+            "spec": "Fer plat en acier thermolaqué de 5 mm, entraxe 240.0 mm",
+            "size": "270 x 25 x 5",
+            "qty": "4",
+            "note": "Pivot inférieur sur B2 ; bouton étoile supérieur sur A1"
+          },
+          {
+            "code": "T1",
+            "name": "Bac de rangement dissimulé sous l'assise",
+            "spec": "Bac en acier thermolaqué ou aluminium de 1.5 mm",
+            "size": "310 x 250 x 35",
+            "qty": "1",
+            "note": "Suspendu dans le compartiment arrière sous l'assise magnétique P2"
+          },
+          {
+            "code": "P1",
+            "name": "Coussin de dossier inclinable",
+            "spec": "Contreplaqué bouleau 18 mm, mousse 45D 50 mm, cuir noir",
+            "size": "720 x 340 x 68",
+            "qty": "1",
+            "note": "Poser les écrous à griffes M6 avant le garnissage"
+          },
+          {
+            "code": "P2",
+            "name": "Coussin d'assise magnétique amovible",
+            "spec": "Contreplaqué bouleau 18 mm, mousse 45D 50 mm, cuir noir",
+            "size": "400 x 340 x 68",
+            "qty": "1",
+            "note": "Se monte de X = 20 à 420 mm avec quatre aimants"
+          },
+          {
+            "code": "HW-CORN40",
+            "name": "Équerres d'angle renforcées 4040",
+            "spec": "Aluminium moulé anodisé noir avec vis M8",
+            "size": "40 x 40",
+            "qty": "24",
+            "note": "12 pour le cadre principal et 12 pour les portiques de pieds"
+          },
+          {
+            "code": "HW-CORN20",
+            "name": "Équerres d'angle 2020 pour A3",
+            "spec": "Équerres 2020 anodisées noires avec visserie",
+            "size": "20 x 20",
+            "qty": "4",
+            "note": "Fixe le support A3 aux traverses A2"
+          },
+          {
+            "code": "HW-HINGE",
+            "name": "Charnières pliantes renforcées 4040",
+            "spec": "Charnières plates 4040 en alliage de zinc noir ou acier",
+            "size": "40 x 40",
+            "qty": "4",
+            "note": "Faces intérieures à X = 120 et X = 1080 mm"
+          },
+          {
+            "code": "HW-BACKH",
+            "name": "Charnières inox 3 pouces pour dossier",
+            "spec": "Acier inoxydable 304, lame de 3.0 mm, noir mat",
+            "size": "75 x 50 x 3",
+            "qty": "2",
+            "note": "Relie le bord arrière de P1 à A2 à X = 440 mm"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "Écrous en T allongés M8",
+            "spec": "Écrous coulissants en acier au carbone de 20 mm pour rainure 8",
+            "size": "M8 x 20",
+            "qty": "52",
+            "note": "36 préchargés dans les longerons A1 plus 16 pour les pieds"
+          },
+          {
+            "code": "HW-KNOB",
+            "name": "Boutons étoiles de verrouillage M8",
+            "spec": "Bouton en nylon noir avec tige inox M8 x 25",
+            "size": "M8 x 25",
+            "qty": "4",
+            "note": "Desserrer de deux tours pour replier les pieds sans outil"
+          },
+          {
+            "code": "HW-BOLT",
+            "name": "Kit de vis à six pans creux classe 8.8",
+            "spec": "Vis ISO 4762 M8 et M6 brunies noires avec rondelles",
+            "size": "M8 / M6",
+            "qty": "1",
+            "note": "Comprend quatre écrous freins M8 et des douilles de pivot"
+          },
+          {
+            "code": "HW-EYE",
+            "name": "Anneaux de levage mâles forgés M8",
+            "spec": "Inox 304 DIN 580 avec rondelles en nylon",
+            "size": "M8",
+            "qty": "8",
+            "note": "Quatre sur les longerons A1 et quatre aux extrémités des pieds B1"
+          },
+          {
+            "code": "HW-MAG",
+            "name": "Aimants néodyme fraisés",
+            "spec": "Aimants N52 Ø 20 x 4 mm avec rondelles de gâche",
+            "size": "20 x 4",
+            "qty": "4",
+            "note": "Maintient le coussin d'assise P2 sans loquet visible"
+          },
+          {
+            "code": "HW-FOOT",
+            "name": "Pieds vérins articulés en caoutchouc",
+            "spec": "Tige filetée M8 avec patin caoutchouc Ø 40 mm",
+            "size": "M8 x 40",
+            "qty": "4",
+            "note": "Monter sous les extrémités de B1 à L = 40 et 520 mm"
+          },
+          {
+            "code": "HW-TRIM",
+            "name": "Cache-rainures et embouts 4040",
+            "spec": "6 m de jonc cache-rainure PVC noir de 8 mm et 10 embouts",
+            "size": "40 x 40",
+            "qty": "1",
+            "note": "Couvrir toutes les rainures en contact avec la peau et les extrémités ouvertes"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 60, 430, 1140 mm",
+            "detail": "Rainure intérieure : traverses A2 et équerres d'angle"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 150, 350 mm",
+            "detail": "Rainure intérieure : rebords du bac de rangement dissimulé T1"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 120, 1080 mm",
+            "detail": "Rainure inférieure : charnières 4040 de pliage intérieur des pieds"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 269.5, 930.5 mm",
+            "detail": "Rainure extérieure : verrouillages par bouton étoile D1 pour contrefiches de 240.0 mm"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 300, 860 mm",
+            "detail": "Rainure extérieure : anneaux DIN 580 M8 supérieurs"
+          },
+          {
+            "component": "A3 + C2",
+            "coords": "X = 640, 740, 840 mm",
+            "detail": "Creux de crans pour 45, 30 et 15 degrés ; encastrés de 20 mm"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 130, 430 mm",
+            "detail": "Rainure supérieure : colonnes de pieds B2 à entraxe de 300 mm"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 35, 525 / 40, 520 mm",
+            "detail": "Rainure supérieure : anneaux bas M8 ; rainure inférieure : pieds en caoutchouc"
+          },
+          {
+            "component": "B2 (x4)",
+            "coords": "H = 150 / 260 mm",
+            "detail": "Rainure extérieure : pivot inférieur D1 ; rainure intérieure : entretoise B3"
+          },
+          {
+            "component": "Panneau P1",
+            "coords": "u = 360, v = +/-18 mm",
+            "detail": "Quatre écrous à griffes M6 pour la chape C2"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Précharger 18 écrous en T M8 dans chaque longeron A1",
+            "details": "Avant de monter les traverses ou les embouts, glissez les 18 écrous en T allongés de 20 mm M8 dans chaque longeron A1 (8 intérieur, 4 extérieur, 4 dessous, 2 dessus) et maintenez leurs positions approximatives avec du ruban de masquage."
+          },
+          {
+            "step": 2,
+            "title": "Assembler le cadre périmétrique principal et la crémaillère encastrée A3",
+            "details": "Boulonnez les longerons A1 aux trois traverses A2 à X = 60, 430 et 1140 mm et contrôlez l'équerrage des diagonales à 1.5 mm près. Ajustez le support 2020 A3 à fleur du dessous de A1 et montez la crémaillère en acier de 6 mm."
+          },
+          {
+            "step": 3,
+            "title": "Assembler les deux portiques de pieds de 560 mm",
+            "details": "Montez deux colonnes B2 de 300 mm sur chaque barre de base B1 de 560 mm à un entraxe de 300 mm, ajoutez les entretoises B3 à 40 mm sous le sommet et installez les pieds vérins ainsi que les anneaux bas."
+          },
+          {
+            "step": 4,
+            "title": "Poser les charnières pliantes et les contrefiches de blocage D1 à 45 degrés",
+            "details": "Fixez quatre charnières pliantes 4040 à X = 120 et X = 1080 mm, posez des patins en silicone de 1 mm sur les sommets de B2, plaquez les colonnes à fleur sous A1 et verrouillez les quatre contrefiches D1 de 240.0 mm avec les boutons étoiles."
+          },
+          {
+            "step": 5,
+            "title": "Installer les écrous du dossier, les charnières et la bielle à double plat",
+            "details": "Enfoncez les écrous à griffes M6 dans le contreplaqué P1 avant le garnissage. Montez les deux charnières de 3 pouces sur A2 à X = 440 mm, boulonnez la chape C2 et la bielle à double plat, insérez le bac T1 et posez l'assise magnétique P2."
+          },
+          {
+            "step": 6,
+            "title": "Terminer avec le manchon repose-chevilles, les anneaux d'ancrage et les finitions",
+            "details": "Fixez le manchon amovible en mousse C1 à H = 180 mm, serrez les huit anneaux M8 sur au moins 10 mm de filetage avec rondelles en nylon, insérez les cache-rainures PVC de 8 mm dans les rainures exposées et clipsez les 10 embouts."
+          }
+        ]
+      },
+      {
+        "id": "8080-9-ring-portal-gantry",
+        "title": "Portique 8080 à 9 anneaux",
+        "summary": "Plan Ouvert #02 : cahier des charges, nomenclature de 16 repères en aluminium EU 8080, plan de débit sur 2 x 6000 mm, cotes millimétriques des coupes d'onglet et rainures, et notice de montage PDF imprimable pour un portique à 9 anneaux (2080 x 833.1 x 2140 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/8080-9-ring-portal-gantry",
+        "markdown_path": "/open-plans/8080-9-ring-portal-gantry.md",
+        "hero_image": "/static/open-plans/8080-9-ring-portal-gantry/01-living-room.webp",
+        "dimensions": "2080 x 833.1 x 2140 mm (2144 mm w/ 4 mm caps)",
+        "clear_opening": "1920 x 2060 mm",
+        "anchor_points": "9 x DIN 580 M8 (Slot 10 may use M10)",
+        "bom_count": 16,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Télécharger le manuel technique PDF",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Télécharger la nomenclature Excel (.xlsx)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Télécharger la liste de débit CSV (.csv)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A",
+            "name": "Traverse supérieure",
+            "spec": "EU 8080 lourd 6063-T5/T6 anodisé noir, paroi >= 3.0 mm, Rainure 8",
+            "size": "1920.0",
+            "qty": "1",
+            "note": "Coupes droites à 90 degrés (+/-0.5 mm) ; précharger 17 écrous en T"
+          },
+          {
+            "code": "B",
+            "name": "Poteaux verticaux",
+            "spec": "EU 8080 lourd 6063-T5/T6 anodisé noir, Rainure 8",
+            "size": "2060.0",
+            "qty": "2",
+            "note": "Coupes droites à 90 degrés (+/-0.5 mm) ; précharger 20 écrous en T par poteau"
+          },
+          {
+            "code": "C",
+            "name": "Barres de pied",
+            "spec": "EU 8080 lourd 6063-T5/T6 anodisé noir, Rainure 8",
+            "size": "833.1",
+            "qty": "2",
+            "note": "Coupes droites à 90 degrés ; affleurant les pointes de E ; 12 écrous en T par pied"
+          },
+          {
+            "code": "D",
+            "name": "Jambes de force diagonales supérieures",
+            "spec": "EU 8080 lourd 6063-T5/T6 anodisé noir, Rainure 8",
+            "size": "652.1 L / 492.1 S",
+            "qty": "2",
+            "note": "45 degrés symétriques (+/-0.2 deg) ; côté 348.0 mm ; 4 écrous en T chacun"
+          },
+          {
+            "code": "E",
+            "name": "Jambes de force diagonales inférieures",
+            "spec": "EU 8080 lourd 6063-T5/T6 anodisé noir, Rainure 8",
+            "size": "532.5 L / 372.5 S",
+            "qty": "4",
+            "note": "45 degrés symétriques (+/-0.2 deg) ; côté 263.4 mm ; 4 écrous en T chacun"
+          },
+          {
+            "code": "F",
+            "name": "Équerres double rainure à 90 degrés",
+            "spec": "Équerre en aluminium moulé noir à 8 trous, pas 40 mm, ergots Rainure 8",
+            "size": "80 x 80 x 78",
+            "qty": "6",
+            "note": "2 haut + 4 base ; 8 vis chacune (48 au total) ; aile de 9 à 11 mm"
+          },
+          {
+            "code": "G",
+            "name": "Équerres aiguës à 45 degrés",
+            "spec": "Équerre 8080 à 45 degrés à 4 trous (ou 24 x 4040 à 45 degrés à 2 trous montées par paire)",
+            "size": "85 x 85 x 78",
+            "qty": "12",
+            "note": "12 angles aigus ; 4 vis par angle (48 total) ; vis >= 55 mm de la pointe"
+          },
+          {
+            "code": "H1",
+            "name": "Vis d'équerres à 90 degrés",
+            "spec": "Vis CHC noire ISO 4762 classe 10.9/8.8",
+            "size": "M8 x 20",
+            "qty": "48",
+            "note": "Pour ailes moulées F de 9 à 11 mm ; dépassement <= 11.0 mm"
+          },
+          {
+            "code": "H2",
+            "name": "Vis d'équerres à 45 degrés",
+            "spec": "Vis CHC noire ISO 4762 classe 10.9/8.8",
+            "size": "M8 x 16",
+            "qty": "48",
+            "note": "Pour ailes extrudées G de 6 à 8 mm ; évite le talonnage en fond de rainure"
+          },
+          {
+            "code": "H3",
+            "name": "Jeux de rondelles d'équerres",
+            "spec": "Acier carbone noir : rondelle plate DIN 125 + rondelle élastique DIN 127",
+            "size": "M8 (OD16 x 1.6)",
+            "qty": "96",
+            "note": "Une rondelle plate plus une rondelle élastique par vis d'équerre"
+          },
+          {
+            "code": "N1",
+            "name": "Écrous en T coulissants lourds",
+            "spec": "Écrou en T coulissant allongé en acier carbone, 20 à 22 mm, Rainure 8",
+            "size": "M8 · Rainure 8",
+            "qty": "105",
+            "note": "96 d'équerres + 9 de boulons à œil = 105 exacts (commander 115 pour rechange)"
+          },
+          {
+            "code": "J1",
+            "name": "Boulons à œil forgés",
+            "spec": "Boulon à œil fermé forgé DIN 580 en acier inoxydable 304 (Rainure 10 admet M10)",
+            "size": "M8 x 16-18",
+            "qty": "9",
+            "note": "5 en haut + 4 sur poteaux ; filetage engagé >= 10 mm ; aucun anneau en fil cintré"
+          },
+          {
+            "code": "J2",
+            "name": "Rondelles larges surdimensionnées",
+            "spec": "Rondelle plate large épaisse DIN 9021 en acier inoxydable 304",
+            "size": "M8 (OD24 x 2.0)",
+            "qty": "9",
+            "note": "Ponte les lèvres de la rainure de 8.2 mm pour répartir la charge et protéger la finition"
+          },
+          {
+            "code": "J3",
+            "name": "Lot de cales d'indexation",
+            "spec": "Cales de précision en acier inoxydable 304 (18 x 0.5 mm + 18 x 1.0 mm)",
+            "size": "M8 (OD18)",
+            "qty": "1 set",
+            "note": "Indexe les 9 boulons à œil strictement à la verticale au couple nominal"
+          },
+          {
+            "code": "K",
+            "name": "Embouts carrés 8080",
+            "spec": "Embout à emboîter en nylon PA66 noir avec collerette de 4.0 mm, Rainure 8",
+            "size": "80 x 80 x 4",
+            "qty": "6",
+            "note": "2 sommets de poteaux + 4 extrémités de pieds ; poser en dernier après tous les écrous en T"
+          },
+          {
+            "code": "P",
+            "name": "Patins de base antidérapants",
+            "spec": "Bande en caoutchouc EPDM/NBR 70A à dos adhésif 3M",
+            "size": "825 x 76 x 3",
+            "qty": "2",
+            "note": "Sous-face des deux pieds C ; protège le sol et augmente l'adhérence"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "D · Jambe de force supérieure (x2)",
+            "coords": "Court 492.1 / Long 652.1 mm",
+            "detail": "Coupes symétriques à 45 degrés ; repère côté intérieur 348.0 mm ; laisse 997.8 mm de portée libre sur A"
+          },
+          {
+            "component": "E · Jambe de force de base (x4)",
+            "coords": "Court 372.5 / Long 532.5 mm",
+            "detail": "Coupes symétriques à 45 degrés ; repère côté intérieur 263.4 mm ; pointes extérieures affleurant les extrémités de C"
+          },
+          {
+            "component": "Anneaux supérieurs #1-#5",
+            "coords": "X = 192, 576, 960, 1344, 1728 mm",
+            "detail": "Rainure avant supérieure de traverse A (Z = 2120 mm) ; pas uniforme de 384 mm centré à 960.0 mm"
+          },
+          {
+            "component": "Anneaux de poteaux (x4)",
+            "coords": "Z = 520, 1695 mm depuis le sol",
+            "detail": "Rainure avant intérieure des poteaux B (440 / 1615 mm au-dessus du dessus de C) ; 63.5 mm libres au-dessus de la pointe de E"
+          },
+          {
+            "component": "A · Précharge écrous en T (17)",
+            "coords": "Inférieure 6+6 / Avant supérieure 5",
+            "detail": "Rainures inférieures : Gauche-Fx2, Gauche-Gx1, Droite-Gx1, Droite-Fx2 ; rainure avant supérieure : 5 écrous de boulons à œil"
+          },
+          {
+            "component": "B · Précharge écrous en T (40)",
+            "coords": "20 par poteau (6+6+3+5)",
+            "detail": "La rainure avant intérieure de bas en haut DOIT être Fx2 -> Gx1 -> Anneau bas -> Anneau haut"
+          },
+          {
+            "component": "C · Précharge écrous en T (24)",
+            "coords": "12 par pied (6 par rainure supérieure)",
+            "detail": "Rainures supérieures d'avant en arrière : Avant Gx1, Avant Fx2, Arrière Fx2, Arrière Gx1"
+          },
+          {
+            "component": "D & E · Précharge écrous en T (24)",
+            "coords": "4 par jambe de force (2 par rainure de face courte)",
+            "detail": "Un écrou en T à chaque extrémité à 45 degrés pour équerre aiguë G ; vis >= 55 mm du sommet"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Coupe d'essai sur chute et contrôle de profondeur de vis",
+            "details": "Débitez un bloc à 90 degrés et un échantillon à 45 degrés dans la chute d'environ ~938 mm de la Barre #2. Effectuez un serrage d'essai de F avec M8 x 20 et de G avec M8 x 16 pour confirmer l'absence de jeu, l'absence de marque en fond de rainure et le libre accès à la clé Allen de 6 mm avant de couper D et E en série."
+          },
+          {
+            "step": 2,
+            "title": "Précharger les 105 écrous en T coulissants",
+            "details": "Glissez les 105 écrous en T lourds de 20 à 22 mm dans leurs rainures assignées et maintenez-les avec du ruban de masquage. Vérifiez deux fois que la rainure avant intérieure des deux poteaux B suit bien l'ordre Fx2 -> Gx1 -> Anneau bas -> Anneau haut de bas en haut."
+          },
+          {
+            "step": 3,
+            "title": "Assembler à plat le portique supérieur et les jambes de force D",
+            "details": "Posez les deux poteaux B face vers le haut sur quatre cales de niveau à 1920 mm d'entraxe intérieur (2080 mm extérieur), insérez la traverse A à fleur et montez 2 x F. Équerrez les diagonales à 1.5 mm près, tracez les côtés intérieurs à 348.0 mm, placez 2 x D avec 4 x G, serrez en croix les 32 vis supérieures au couple (18 à 22 N·m) et apposez les repères témoins."
+          },
+          {
+            "step": 4,
+            "title": "Positionner les pieds C et effectuer le levage contrôlé à deux personnes",
+            "details": "Collez les bandes EPDM de 3 mm sous les deux pieds C, tracez les repères d'appui de poteau de 80 mm au point médian (416.55 +/- 40 mm) et alignez C parallèlement à 2000.0 mm d'entraxe. À deux personnes, levez le portique supérieur de ~39 kg sur C, placez des étais anti-basculement provisoires et approchez 4 x F."
+          },
+          {
+            "step": 5,
+            "title": "Poser les 4 jambes de force de base E et serrer la base au couple final",
+            "details": "Tracez 263.4 mm vers le haut sur les faces avant et arrière des poteaux et le long des faces supérieures de C. Placez les 4 jambes de force E (pointes inférieures affleurant les extrémités de C) avec 8 x G. Vérifiez l'aplomb à 1.5 mm/m près et l'absence de jeu des pieds, serrez en croix les 64 vis de base au couple, tracez les repères témoins, puis retirez les étais."
+          },
+          {
+            "step": 6,
+            "title": "Indexer les 9 boulons à œil et emboîter les 6 embouts",
+            "details": "Centrez l'Anneau Supérieur #3 à X = 960.0 mm, espacez #1/#2/#4/#5 au pas de 384 mm et réglez les anneaux de poteaux à Z = 520 et 1695 mm. Utilisez des rondelles larges OD24 x 2.0 mm avec des cales d'indexation de 0.5 et 1.0 mm afin que chaque anneau se bloque verticalement au couple nominal (>= 10 mm engagés). Emboîtez au maillet les 6 embouts en dernier."
+          }
+        ]
+      },
+      {
+        "id": "five-piece-aluminum-suite",
+        "title": "Ensemble de cinq meubles en aluminium",
+        "summary": "Le banc et le cadre bas font face au cadre mural en X, à la vitrine et au fauteuil en cuir. La nomenclature des cinq meubles en aluminium noir comporte 47 lignes. Vues indicatives. Faites vérifier les fixations murales, la stabilité et les charges avant fabrication. Aucune charge admissible n’est spécifiée.",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/five-piece-aluminum-suite",
+        "markdown_path": "/open-plans/five-piece-aluminum-suite.md",
+        "hero_image": "/static/open-plans/five-piece-aluminum-suite/01-main-hall.webp",
+        "dimensions": "F01 1240 × 560 × 540 mm / F12 1100 × 840 × 920 mm / F07 1440 × 1760 × 85 mm / F06 900 × 420 × 2100 mm / F08 830 × 820 × 1020 mm",
+        "bom_count": 47,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Télécharger le manuel technique PDF",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Télécharger la nomenclature Excel (.xlsx)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Télécharger la liste de débit CSV (.csv)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "F01-A",
+            "name": "Rails de base",
+            "spec": "EU 4040 heavy black, wall ≥2.2 mm, Slot 8",
+            "size": "1160.0 mm",
+            "qty": "2",
+            "note": "F01 Continuous from front 40 mm cube to rear (40+1160 = 1200 mm)"
+          },
+          {
+            "code": "F01-B",
+            "name": "Rails de support",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "640.0 mm",
+            "qty": "4",
+            "note": "F01 Two outer and two inner rails, 140 mm apart, under the 200 mm pads."
+          },
+          {
+            "code": "F01-C",
+            "name": "Pieds",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "392.0 mm",
+            "qty": "4",
+            "note": "F01 40 + 392 + 40 = 472 mm. Add 68 mm upholstery for an overall height of 540 mm."
+          },
+          {
+            "code": "F01-D",
+            "name": "Montants avant",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "140.0 mm",
+            "qty": "2",
+            "note": "F01 Between front bottom & top 3-way cubes (40+140+40 = 220 mm)"
+          },
+          {
+            "code": "F01-E",
+            "name": "Rails latéraux",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "440.0 mm",
+            "qty": "4",
+            "note": "F01 2 upper saddle side rails + 2 mid-height side tie rails"
+          },
+          {
+            "code": "F01-F",
+            "name": "Traverses",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "480.0 mm",
+            "qty": "7",
+            "note": "F01 4 floor + 1 front-top + 2 top saddle (40+480+40 = 560.0 mm wide)"
+          },
+          {
+            "code": "F01-K",
+            "name": "Supports inclinés",
+            "spec": "EU 4040 black, 45° mitered lower end",
+            "size": "240.0 mm",
+            "qty": "2",
+            "note": "F01 45° risers from mid cross-frame up to angled knee bolsters"
+          },
+          {
+            "code": "CONN-3WAY",
+            "name": "Cubes d’angle",
+            "spec": "Die-cast black aluminum 40×40×40 mm + cover cap",
+            "size": "40×40×40 mm",
+            "qty": "8",
+            "note": "F01 4 front corners + 4 top saddle corners (M8 end-tap core bores)"
+          },
+          {
+            "code": "CONN-XPLT",
+            "name": "Plaques en croix",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Outer mid-height 4-way junctions (F01-B × F01-C × F01-E)"
+          },
+          {
+            "code": "CONN-TPLT",
+            "name": "Plaques en T",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×80×6 mm",
+            "qty": "4",
+            "note": "F01 2× rear-mid T-joints + 2× lower-mid leg-to-base T-joints"
+          },
+          {
+            "code": "CONN-LPLT",
+            "name": "Plaques en L",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Rear-bottom corners locking rear F01-C onto continuous F01-A"
+          },
+          {
+            "code": "CONN-GUS90",
+            "name": "Goussets",
+            "spec": "Die-cast black aluminum w/ Slot-8 tabs",
+            "size": "40×40×38 mm",
+            "qty": "28",
+            "note": "F01 20 for crossbars/frame + 8 for the 2 inner shin rails F01-B"
+          },
+          {
+            "code": "CONN-GUS45",
+            "name": "Équerres",
+            "spec": "Extruded black 4040 45° bracket",
+            "size": "45° · 4040",
+            "qty": "4",
+            "note": "F01 Base of both F01-K knee-bolster struts (2 per strut)"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "Écrous en T",
+            "spec": "20 mm carbon steel slide-in T-nut, EU Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "104 (115)",
+            "note": "F01 10 X-plt + 20 T-plt + 10 L-plt + 56 gussets + 8 45° = 104 exact Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-16",
+            "name": "Vis à six pans creux",
+            "spec": "ISO 4762 Grade 10.9 black oxide + DIN 125 washers",
+            "size": "M8 × 16",
+            "qty": "104 (115)",
+            "note": "F01 Confirm bolt engagement with the actual plate and slot stack before ordering. Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-CSK",
+            "name": "Vis à tête fraisée",
+            "spec": "ISO 10642 black countersunk M8×25",
+            "size": "M8 × 25 CSK",
+            "qty": "24",
+            "note": "F01 3 bolts per 3-way cube (tap profile center bores M8×25 deep)"
+          },
+          {
+            "code": "F01-P1",
+            "name": "Coussin de selle",
+            "spec": "18 mm ply + 50 mm 50D foam + black leather + red piping",
+            "size": "560×540×68 mm",
+            "qty": "1",
+            "note": "F01 Bolts to top saddle rails via 6× M6×25 + M6 pronged T-nuts"
+          },
+          {
+            "code": "F01-P2",
+            "name": "Appuis tibiaux",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather + red piping",
+            "size": "640×200×68 mm",
+            "qty": "2",
+            "note": "F01 Dual-rail support (160 mm center gap). 8× M6×25 + pronged nuts"
+          },
+          {
+            "code": "F01-P3",
+            "name": "Appuis pour genoux",
+            "spec": "18 mm ply + 45 mm 45D foam + black leather + red piping",
+            "size": "240×180×63 mm",
+            "qty": "2",
+            "note": "F01 Bolts to F01-K top ends via 40×80 L-plates + M6 pronged nuts"
+          },
+          {
+            "code": "F12-A",
+            "name": "Rails de base",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1100 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-B",
+            "name": "Traverses",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "760 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-C",
+            "name": "Montants",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "880 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-D",
+            "name": "Rails de support",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1020 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PLT",
+            "name": "Plaques en L",
+            "spec": "Black steel/alu, bolts centered on T-slot",
+            "size": "120×120×6 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-GUS",
+            "name": "Goussets",
+            "spec": "Die-cast black aluminum, Slot 8",
+            "size": "40×40×38 mm",
+            "qty": "16",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PAD",
+            "name": "Coussin de banc",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather",
+            "size": "920×320×68 mm",
+            "qty": "1",
+            "note": "F12"
+          },
+          {
+            "code": "F12-CUFF",
+            "name": "Manchettes en cuir",
+            "spec": "2× Ø110 mm + 2× Ø65 mm + OD24 washers",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F12"
+          },
+          {
+            "code": "F12-HW",
+            "name": "Kit de quincaillerie",
+            "spec": "62 exact (order 70) M8 T-nuts, 52 exact (order 60) M8×16, 6× M6×25+pronged nuts, 6× caps, 6× feet",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F12 Confirm the hardware count against the final joint layout before purchase."
+          },
+          {
+            "code": "F07-A",
+            "name": "Poutre diagonale",
+            "spec": "EU 4080 heavy black, Slot 8",
+            "size": "2150.0 mm",
+            "qty": "1",
+            "note": "F07"
+          },
+          {
+            "code": "F07-B",
+            "name": "Bras divisés",
+            "spec": "EU 4080 heavy black, Slot 8 (tucked under hub plates)",
+            "size": "1020.0 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HUB",
+            "name": "Plaques centrales",
+            "spec": "6 mm black steel (front + back pair)",
+            "size": "220×220×6 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-PLT",
+            "name": "Plaques murales",
+            "spec": "8 mm black steel, 4× Ø11 mm holes",
+            "size": "180×180×8 mm",
+            "qty": "4",
+            "note": "F07"
+          },
+          {
+            "code": "F07-CUFF",
+            "name": "Manchettes en cuir",
+            "spec": "4× leather cuffs w/ buckles & D-rings",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HW",
+            "name": "Kit de quincaillerie",
+            "spec": "16× M10×80 anchors, 8× M8×65 Gr 10.9 + nyloc nuts, 16× M8×20, 16× M8 T-nuts, 4× 4080 caps",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F07 Reference only. Have the wall, fixings and hub reviewed for the intended loads."
+          },
+          {
+            "code": "F06-A",
+            "name": "Montants",
+            "spec": "EU 3030 black, Slot 8",
+            "size": "2040.0 mm",
+            "qty": "4",
+            "note": "F06"
+          },
+          {
+            "code": "F06-B",
+            "name": "Traverses",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "840.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-C",
+            "name": "Rails latéraux",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "360.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-CONN",
+            "name": "Kit de raccords",
+            "spec": "8× 3030 3-way cubes + 24× M6×20 CSK + 32× 3030 cast 90° gussets + 72× M6 T-nuts & M6×12",
+            "size": "3030 Slot-8",
+            "qty": "1 kit",
+            "note": "F06 Confirm anti-tip fittings separately. The manual also specifies two upper wall brackets."
+          },
+          {
+            "code": "F06-WOOD",
+            "name": "Étagères et tiroirs",
+            "spec": "5× 18 mm shelves (838×358), 1× 18 mm divider, 2× drawers (385×340×180) + 350 mm slides, 6 mm back",
+            "size": "Walnut",
+            "qty": "1 set",
+            "note": "F06"
+          },
+          {
+            "code": "F06-LED",
+            "name": "Éclairage et tringle",
+            "spec": "5× 820 mm black diffuser channels + 24V COB + 60W PSU + Ø16 rod + 8× hooks",
+            "size": "24V 2700K",
+            "qty": "1 kit",
+            "note": "F06"
+          },
+          {
+            "code": "F08-A",
+            "name": "Montants avant",
+            "spec": "EU 4040 heavy black, Slot 8 (540+40 cube = 580 arm H)",
+            "size": "540.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-B",
+            "name": "Montants arrière",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "940.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-C",
+            "name": "Rails latéraux",
+            "spec": "EU 4040 heavy black, Slot 8 (40+660+40 = 740 frame D)",
+            "size": "660.0 mm",
+            "qty": "4",
+            "note": "F08"
+          },
+          {
+            "code": "F08-D",
+            "name": "Traverses",
+            "spec": "EU 4040 heavy black (40+680+40 = 760 frame W. 830 w/ pads)",
+            "size": "680.0 mm",
+            "qty": "5",
+            "note": "F08"
+          },
+          {
+            "code": "F08-X",
+            "name": "Renforts diagonaux",
+            "spec": "2× 760 mm + 4× 340 mm (37.1°/52.9° miters) + 2× 4 mm X-plates",
+            "size": "EU 4040",
+            "qty": "1 set",
+            "note": "F08 Confirm diagonal lengths and end treatment on a full-size template before cutting."
+          },
+          {
+            "code": "F08-CONN",
+            "name": "Kit de raccords",
+            "spec": "4× 3-way cubes + 12× M8×25 CSK, 24× 90° gussets, 8× adjustable angle brackets, 80× M8 T-nuts, 72× M8×16",
+            "size": "4040 Slot-8",
+            "qty": "1 kit",
+            "note": "F08"
+          },
+          {
+            "code": "F08-CUSH",
+            "name": "Garnissage et sangles",
+            "spec": "Seat, backrest, 2× arm pads (black leather + 45D foam) + 4× D-ring plates + harness",
+            "size": "Complete set",
+            "qty": "1 set",
+            "note": "F08"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "F01",
+            "coords": "1240 × 560 × 540 mm",
+            "detail": "Banc à genoux à appuis séparés"
+          },
+          {
+            "component": "F12",
+            "coords": "1100 × 840 × 920 mm",
+            "detail": "Cadre bas à deux traverses"
+          },
+          {
+            "component": "F07",
+            "coords": "1440 × 1760 × 85 mm",
+            "detail": "Cadre mural en X"
+          },
+          {
+            "component": "F06",
+            "coords": "900 × 420 × 2100 mm",
+            "detail": "Vitrine éclairée"
+          },
+          {
+            "component": "F08",
+            "coords": "830 × 820 × 1020 mm",
+            "detail": "Fauteuil en cuir"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "F01 · Cubes d’angle",
+            "details": "Contrôlez les taraudages M8 en bout pour les huit cubes d’angle."
+          },
+          {
+            "step": 2,
+            "title": "F01 · Cadres latéraux",
+            "details": "Glissez les 104 écrous en T avant de fermer les cadres latéraux."
+          },
+          {
+            "step": 3,
+            "title": "F01 · Traverses",
+            "details": "Posez les sept traverses et les deux rails intérieurs. Comparez les diagonales."
+          },
+          {
+            "step": 4,
+            "title": "F01 · Coussins",
+            "details": "Installez les deux supports inclinés et les cinq coussins. Vérifiez le passage central de 160 mm."
+          }
+        ]
+      }
+    ],
+    "open_plans_intro": "Plans d'ingénierie libres et gratuits, listes de débit aluminium 4040, coordonnées de perçage et manuels de montage imprimables de Frame & Tether sous licence CC BY-NC-SA 4.0."
   },
   "nl": {
     "products": {
       "sectioned-upholstered-bench": {
+        "subtitle": "Op maat gemaakte bondagebank van geëxtrudeerd aluminium & modulaire BDSM-restraintbank",
+        "ref_size": "1680 × 480 × 500 mm (illustratieve studioreferentie; definitieve maten vastgelegd op de goedgekeurde tekening)",
+        "custom_range": "Lengte (A) 1350–2000 mm · Kussenbreedte 420–580 mm · Hoogte hoofdkussen (B) 440–560 mm",
+        "profile_spec": "Zwaar geëxtrudeerd aluminium EU 4040 / 4080 6063-T5/T6 (wanddikte ≥ 2.2 mm), matzwart geanodiseerd of gepoedercoat",
+        "workflow": "Goedkeuring 2D/3D-indelingstekening voor meerdelige kussens → vrijgave stalen voor bekleding, riemen en beslag → framebewerking en meerdelige stoffering in Foshan → pasvorm- en afwerkingscontrole → neutrale verzending als bouwpakket of in kist",
         "lead": "Van bovenaf herken je de opbouw van een bondagebank. Over elk kussen loopt een zwarte riem, van het brede midden tot de twee smalle zijsteunen.",
         "overview": "Wil je dat de gespen het licht vangen of opgaan in de riemen? Vraag om riemen en beslag apart op de offerte te zetten.",
         "story": "Bekijk de bank vanuit twee verschillende perspectieven. Vanuit de deuropening toont een rij korte vellen een ritme dat kan aansluiten op de afdelingen van wandpanelen of kasten. Van dichtbij zie je de ruimte tussen de vellen en de smalle rand rondom elk vel. Door het aantal afdelingen te veranderen, verandert de indruk. Een langer centraal vel geeft het oog een plek om rust te nemen. Meer korte afdelingen laten meer van de rand zichtbaar worden. Deze gebogen bank biedt een subtielere optie als de kamer al een sterke patronen heeft.",
@@ -9659,6 +21874,11 @@ export default {
         ]
       },
       "arched-upholstered-bench": {
+        "subtitle": "Discrete op maat gemaakte aluminium spankingbank & slaapkamer-bondagebank",
+        "ref_size": "1320 × 440 × 520 mm (illustratieve studioreferentie; definitieve maten vastgelegd op de goedgekeurde tekening)",
+        "custom_range": "Lengte (A) 1100–1600 mm · Breedte 380–520 mm · Booghoogte (B) 440–580 mm",
+        "profile_spec": "Zwaar geëxtrudeerd aluminium EU 4040 6063-T5/T6 (wanddikte ≥ 2.0 mm), blank zijdeglans geanodiseerd of gepoedercoat",
+        "workflow": "Goedkeuring 2D/3D-rondingen-tekening → vrijgave stalen voor afwerking en gebogen geribbelde bekleding → CNC-profielbewerking en stoffering in Foshan → maatcontrole → neutrale exportverzending",
         "lead": "De ronding van een spankingbank krijgt de verhoudingen van een bedbankje. Het rode stiksel sluit aan bij het bondagetouw op het bed in de kamerweergave.",
         "overview": "Kies voor een discrete slaapkamer zwart stiksel. In een speelkamer kan de bies het rood van je touw of boeien herhalen.",
         "story": "Een bed geeft een kamer al een lange, horizontale lijn. Een tweede rechte lijn aan de onderkant kan de twee delen eruitzien als één geheel. Hier worden de bekleding en de zijkant van de bank van elkaar gescheiden, en eindigen net boven een smalle, felle basis. De kleine schaduw tussen hen geeft elk materiaal zijn eigen vorm. Een fijne lijn met buis loopt langs de kromming aan beide uiteinden. Dit is een kleine plek om de kleur van een hoofdbed of een gordijn te introduceren, zonder deze over de hele bank te herhalen.",
@@ -9690,6 +21910,11 @@ export default {
         ]
       },
       "burgundy-upholstered-chair": {
+        "subtitle": "Discrete D/s-troonfauteuil & BDSM-fauteuil met verborgen boeienlade",
+        "ref_size": "720 × 680 × 860 mm · Vrije zitbreedte (A) 540 mm · Zithoogte (B) 450 mm (illustratieve referentie)",
+        "custom_range": "Vrije zitbreedte (A) 480–620 mm · Diepte 620–760 mm · Zithoogte (B) 410–490 mm · Ladehoogte op maat",
+        "profile_spec": "Precisie-geëxtrudeerd aluminium EU 4040 6063-T5/T6 (wanddikte ≥ 2.0 mm), geborsteld zilver geanodiseerd of donkere maatwerkafwerking",
+        "workflow": "Goedkeuring 2D/3D-tekening voor zit- en lade-uitsparing → vrijgave stalen voor bekleding en frame → aluminiumverbindingen, geleidermontage en stoffering in Foshan → controle op loop en naden → neutrale verzending in kist",
         "lead": "Een bordeauxrode troon voor een gezamenlijk afgesproken D/s-ritueel. Als de ondiepe lade sluit, verdwijnen de gevoerde boeien onder de zitting.",
         "overview": "Geef de maten van je boeien of halsband door, inclusief gesp. We kunnen de voering en vrije ruimte in de lade bepalen zonder foto van je collectie.",
         "story": "De stoel begon met een bekend probleem: een klein voorwerp dat meestal bij een stoel hoort, komt vaak op een nabijgelegen tafel terecht. Een lade onder de zitting houdt het binnen de afmetingen van de stoel. Van voren loopt een smalle aluminium strip langs de onderkant van de zitting. Wanneer de lade wordt geopend, toont deze een bekleding die dicht bij de kleur van de zitting ligt. Door deze metalen strip smal te houden, blijft er meer ruimte over voor bekleding, maar beperkt dit ook de hoogte van wat er opgeslagen kan worden. Deze afweging is het overwegen waard al vroeg.",
@@ -9721,6 +21946,11 @@ export default {
         ]
       },
       "inset-cushion-stool": {
+        "subtitle": "Discrete op maat gemaakte aluminium queeningkruk & kaptafelkruk met uitneembaar kussen",
+        "ref_size": "460 × 460 × 470 mm · Middeninzet Ø 240 mm (illustratieve studioreferentie)",
+        "custom_range": "Breedte vierkant bovenvlak (A) 400–540 mm · Inbouwhoogte (B) 410–510 mm · Opening Ø 190–280 mm",
+        "profile_spec": "Geëxtrudeerd aluminium EU 3030 / 4040 6063-T5/T6 (wanddikte ≥ 2.0 mm), zijdeglans zilver geanodiseerd of maatwerk gepoedercoat",
+        "workflow": "Goedkeuring 2D/3D-tekening van bovenvlak en uitsparing → vrijgave stalen voor omgevouwen naad en schuim → frameassemblage en precisiestoffering van de inzet in Foshan → tolerantiecontrole van de sluitdop → neutrale verzending in kartonnen doos",
         "lead": "Met het ronde kussen op zijn plaats lijkt het een krukje voor de kaptafel. Til het op en de opening met zachte rand van een queeningkrukje komt tevoorschijn.",
         "overview": "Met dezelfde bekleding valt het inzetstuk minder op. Een contrasterend treklipje kan de kleur van je favoriete halsband terugbrengen.",
         "story": "De tegenstelling tussen een cirkel en een vierkant is het duidelijkst wanneer de stoel vanuit bovenaf wordt bekeken. Van over de kamer zijn het de dikte van de beklede bovenkant en de hoeveelheid zichtbaar aluminium waar je op valt. Dit maakt het een nuttig ontwerp, waarbij je de stoel in twee verschillende perspectieven kunt weergeven. Een passend insert zorgt ervoor dat het vierkante vorm de aandacht krijgt. Een andere kleur trekt de aandacht naar het midden. Dezelfde afwerking kan zowel voor de verschillende vormen worden gebruikt, waardoor een detail van een nachtkastje wordt overgebracht naar een veel kleiner meubelstuk.",
@@ -9750,6 +21980,11 @@ export default {
         ]
       },
       "canopy-bed": {
+        "subtitle": "Op maat gemaakt aluminium bondage-hemelbed & vierkoloms BDSM-restraintbed",
+        "ref_size": "2160 × 1720 × 2120 mm · Gedimensioneerd rond een referentiematras van 1600 × 2000 mm (illustratieve weergave)",
+        "custom_range": "Buitenbreedte (A) 1520–2160 mm · Lengte 2020–2320 mm · Hemelhoogte (B) 1950–2350 mm (deelbare liggers voor lifttoegang)",
+        "profile_spec": "Zwaar geëxtrudeerd aluminium EU 4080 / 8080 6063-T5/T6 (wanddikte ≥ 2.5–3.0 mm), matzwart geanodiseerd (geen draaglastclassificatie voor suspensie geïmpliceerd)",
+        "workflow": "Goedkeuring 3D-tekening voor matras- en ruimtespeling → controle geanodiseerde afwerking en beslag → CNC-bewerking van lange liggers en proefmontage in Foshan → controle op verbindingen en markering → neutrale gedemonteerde verzending in kist",
         "lead": "Vanuit de deuropening vallen de zwarte ringen nauwelijks op. Vanaf het hoofdkussen geven ze het hemelbed het karakter van een bondagebed.",
         "overview": "Vraag om een tekening waarop je ziet welke ringen vanaf de deur zichtbaar zijn. De afbeelding geeft geen draagvermogen aan en is geen goedkeuring voor het ophangen van personen.",
         "story": "Een bed met een baldane verandert de indruk van de hoogte van een kamer, zelfs als de bovenkant volledig open is. Een rail die langs de bovenkant van een raam loopt, kan het bed een gevoel van verbinding met de architectuur geven. Een lagere lijn kan de slaapruimte een eigen schaal geven in een hoge kamer. Het hier getoonde ontwerp houdt het matras dicht bij de lagere rails en laat de zijkanten open. Voordat je de totale hoogte kiest, vergelijk dan de zichtbaarheid vanaf de deur met de zichtbaarheid vanuit de slaappositie. Dezelfde balk kan dus heel anders ogen vanuit deze twee posities.",
@@ -9778,6 +22013,11 @@ export default {
         ]
       },
       "freestanding-frame": {
+        "subtitle": "Vrijstaand aluminium bondageframe & modulair BDSM-slingrek",
+        "ref_size": "2080 × 900 × 2140 mm (illustratieve studioreferentie; locatie- en belastingsbeoordeling afzonderlijk vereist)",
+        "custom_range": "Basisbreedte (A) 1650–2300 mm · Voetdiepte 800–1100 mm · Framehoogte (B) 1950–2350 mm",
+        "profile_spec": "Zwaar dubbelsporig geëxtrudeerd aluminium EU 8080 6063-T5/T6 (wanddikte ≥ 3.0 mm) met geschoorde voeten (gekwalificeerde belastingsbeoordeling vereist vóór gebruik)",
+        "workflow": "Ruimte-indeling en professionele technische beoordeling → vrijgave specificaties voor afwerking, sling en beslag → zware profielbewerking en volledige proefmontage in Foshan → maat- en bevestigingscontrole → neutrale gedemonteerde exportkist",
         "lead": "Een donkere sling hangt tussen twee lussen met gespen. Het open frame maakt de sling tot blikvanger in een eigen BDSM-speelkamer.",
         "overview": "Voor de sling, de lussen en het frame zijn afzonderlijke specificaties nodig. Een gekwalificeerde vakpersoon moet het beoogde gebruik en de belastingsgrenzen schriftelijk beoordelen.",
         "story": "Een open frame kan er klein lijken tegen een lege muur, maar veel groter wanneer het naast een deur of een bank wordt geplaatst. Het element dat het gemakkelijk gemist wordt in een voorwaarts uitzicht, is de basis. De uitstekende uiteinden beïnvloeden hoe mensen langs het object bewegen. We beginnen met een plattegrond van de daadwerkelijke ruimte en een uitzicht dat gericht is op het frame. Door deze samen te bekijken, helpt men om het gebied dat de meubels innemen, te scheiden van het gebied dat eromheen vrij moet blijven. De positie van de zitting heeft ook invloed op het uitzicht over de kamer.",
@@ -9807,6 +22047,11 @@ export default {
         ]
       },
       "suspended-daybed": {
+        "subtitle": "Op maat gemaakt zwevend aluminium BDSM-daybed & architectonisch bondageloungeframe",
+        "ref_size": "2140 × 1060 × 2180 mm (illustratieve binnenreferentie; niet gekeurd voor menselijke suspensie)",
+        "custom_range": "Framelengte (A) 1850–2300 mm · Breedte 900–1300 mm · Nokhoogte (B) 1950–2350 mm",
+        "profile_spec": "Zwaar geëxtrudeerd aluminium EU 6060 / 8080 6063-T5/T6 (wanddikte ≥ 2.5–3.0 mm), donker geanodiseerd of architecturale poedercoating",
+        "workflow": "Goedkeuring tekening voor binnenruimte en locatiecondities → vrijgave binnen-/UV-bekleding en kettingbeslag → verstekbewerking van de geveltoppen, proefmontage en dubbele kussenstoffering in Foshan → kwaliteitscontrole vóór verzending → neutrale gedemonteerde kist",
         "lead": "Aan fijne kettingen zweeft een rood paneel boven het onderste kussen. Het contrast tussen strak metaal en zachte bekleding brengt het thema suspensie in een BDSM-suite.",
         "overview": "Laat de kettingen opvallen of opgaan in het frame. Uit de afbeelding blijkt niet dat het meubel geschikt is om een persoon op te hangen.",
         "story": "De aflopende vorm zorgt ervoor dat de daybed een duidelijke centrale focus heeft, zelfs als deze niet tegen een muur staat. De open zijkanten zorgen voor een overzicht van de kamer. Onder de piek valt de bovenste, beklede zijde een schaduw over de onderste zijde, waardoor het veranderen van de kleur van een van beide oppervlakken de manier waarop het paar tot uiting komt, verandert. Een zachter materiaal op één niveau kan de andere benadrukken. We bekijken de kamer vanuit de hoofdingang en vanuit nabij gelegen zitplaatsen, voordat we beslissen hoe prominent de bovenste vorm moet zijn.",
@@ -9837,6 +22082,11 @@ export default {
         ]
       },
       "red-top-low-table": {
+        "subtitle": "Discrete bondage-salontafel van op maat gemaakt geëxtrudeerd aluminium",
+        "ref_size": "1200 × 640 × 380 mm (illustratieve studioreferentie; ringen zijn niet-belastingsgekeurde ontwerpdetails)",
+        "custom_range": "Bladlengte (A) 900–1500 mm · Diepte 500–800 mm · Hoogte (B) 330–450 mm",
+        "profile_spec": "Chassis van zwaar matzwart geanodiseerd aluminium EU 4040 6063-T5/T6 met verzonken ringbevestigingen onder de regel",
+        "workflow": "Goedkeuring 2D/3D-tekening voor bankbereik en loopruimte → vrijgave stalen voor bladoppervlak, randprofiel en frameafwerking → framefabricage en bladverlijming in Foshan → vlakheids- en afwerkingscontrole → neutrale verzending als bouwpakket of gemonteerd in kist",
         "lead": "Op het rode blad staat een kop koffie. Vlak onder de rand hangen zwarte lussen aan metalen ringen, een subtiele knipoog naar bondage in de woonkamer.",
         "overview": "Vraag hoe het beslag er vanaf de bank uitziet. De ringen en lussen zijn ontwerpvoorbeelden zonder opgegeven draagvermogen.",
         "story": "Een lage tafel wordt vaak vanuit bovenaf waargenomen. Dit maakt de oppervlakte een veel grotere kleurvlak dan een smalle plank of een armleuning. In dit ontwerp neemt de rode bovenkant de meeste aandacht in het zicht vanaf de bank, terwijl de open onderkant ervoor zorgt dat de vloerkleed zichtbaar blijft vanuit verschillende delen van de kamer. Een dunne, donkere rand helpt beide kleuren mooi te laten samenkomen. Om het effect thuis te beoordelen, plaats dan een stuk papier of stof in ongeveer dezelfde kleur en grootte op de vloer, naast de bank.",
@@ -9866,6 +22116,11 @@ export default {
         ]
       },
       "full-length-storage-mirror": {
+        "subtitle": "Verborgen BDSM-opbergspiegel & discrete passpiegelkast voor harnassen en boeien",
+        "ref_size": "620 × 460 × 1780 mm (illustratieve studioreferentie; definitieve indeling van de achterrails vastgelegd op de tekening)",
+        "custom_range": "Breedte 500–780 mm · Voetdiepte (A) 400–540 mm · Totale hoogte (B) 1650–1920 mm · Achterrailafstand op maat",
+        "profile_spec": "Omlijsting en kantelbeveiligde voetbasis van donker geanodiseerd aluminium EU 4040 6063-T5/T6 met spiegelglas voorzien van veiligheidsfolie",
+        "workflow": "Goedkeuring tekening voor zichtlijn en bereik van de achterrails → bevestiging van frameafwerking en veiligheidsfolie → frameassemblage, railmontage en stabiliteitscontrole in Foshan → controle op spiegeloppervlak en kistbescherming → neutrale verzending in houten kist",
         "lead": "Aan de voorkant een passpiegel, aan de achterkant ruimte voor een bondageharnas en bijpassende boeien. Staat de spiegel naar de ingang gericht, dan zie je de accessoires vanaf de deur niet.",
         "overview": "Geef de hanglengte van je harnas door en de ruimte die je boeien innemen. Met alleen die maten kunnen we de stangen indelen.",
         "story": "Een spiegel kan een rail verbergen voor iemand die direct voor de spiegel staat, terwijl dezelfde rail zichtbaar blijft vanaf de deur. De positie van de spiegel is net zo belangrijk als het ontwerp van de achterkant. Stel je voor dat je de kamer binnenkomt, langs de spiegel loopt en je naar een kledingkast wendt. Elke positie biedt een andere blik op de opslag. Een afwijking van de muur kan ervoor zorgen dat de rails gemakkelijker bereikbaar zijn. Door de spiegel licht te draaien, kan een bezoeker een andere reflectie zien.",
@@ -9897,6 +22152,11 @@ export default {
         ]
       },
       "tabletop-brass-bell": {
+        "subtitle": "Op maat gemaakte messing D/s-ritueelbel & BDSM-servicebel op aluminium standaard",
+        "ref_size": "220 × 120 × 260 mm (illustratieve studioreferentie; los verkrijgbaar of gebundeld met kamerbestellingen)",
+        "custom_range": "Standaardbreedte (A) 180–280 mm · Diepte 100–150 mm · Totale hoogte (B) 220–320 mm · Trekriem op maat",
+        "profile_spec": "Compacte standaard van donker geanodiseerd geëxtrudeerd aluminium EU 2020 / 3030 6063-T5 met gefreesde/gegoten messing bel",
+        "workflow": "Bevestiging van verhoudingen en afwerking → controle stalen van messing oppervlak en trekriem → bewerking van de standaard, messingafwerking en klankinspectie → neutraal pakket met beschermende schuimvoering of geconsolideerde verzending in kist",
         "lead": "Voor partners met een D/s-ritueel rond dienstbaarheid kan één belsignaal het afgesproken begin markeren. Het messing van de bel past bij de ring van de halsband ernaast.",
         "overview": "Het treklusje kan de kleur van een halsband of blinddoek overnemen. Vertel ons welk detail voor jou betekenis heeft.",
         "story": "De stand laat een open ruimte aan beide zijden van de bel zien. Wanneer dit tegen een bleke muur wordt gezien, geven de donkere stutten een duidelijke omlijning voor de messing. Op een donker meubelstuk wordt de bel zelf het meest opvallende detail. Door één afwerking te matchen met een greep of een tafelframe, kan het geheel naadloos in de kamer worden geïntegreerd, zonder elke kleur te herhalen.",
@@ -10083,7 +22343,7 @@ export default {
         "Kunnen aangrenzende delen gezamenlijk worden beoordeeld, in relatie tot een enkele, ondertekende referentie?"
       ],
       "powder_coated_aluminum": [
-        "Aluminium met een poedercoating",
+        "Gepoedercoat aluminium",
         "Een coating kan een meer uniforme kleur geven. Geef de glans en de oppervlakte-textuur apart aan, met name rond verbindingen en uitsparingen.",
         "Toont het voorbeeld de uiteindelijke textuur op een rand en een vlak oppervlak?"
       ],
@@ -10312,6 +22572,46 @@ export default {
         "summary": "Gebruik een gast-aankomst repetitie en een praktische meubelfabrikant lijst van eisen om een discrete aangepaste bank die werkt wanneer iemand komt vroeg of langer blijft plannen.",
         "path": "/blog/discreet-custom-bench-guest-room",
         "cover": "/static/journal/discreet-custom-bench-guest-room.webp"
+      },
+      {
+        "slug": "aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "title": "Geëxtrudeerd aluminium vs. gelast staal vs. massief hout voor op maat gemaakt BDSM-meubilair",
+        "group": "materials",
+        "summary": "Vergelijk geëxtrudeerde aluminiumprofielen, gelast constructiestaal en massief hardhout op gewicht, corrosiebestendigheid, modulariteit, platte verpakking bij verzending en repareerbaarheid voordat u BDSM-meubilair op maat bestelt.",
+        "path": "/blog/aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "cover": "/static/journal/aluminum-vs-steel-vs-wood-bdsm-furniture.webp"
+      },
+      {
+        "slug": "discreet-hidden-bdsm-furniture-apartments",
+        "title": "Discreet en onopvallend in het zicht opgaand BDSM-meubilair op maat voor appartementen",
+        "group": "personal",
+        "summary": "Hoe u discrete, multifunctionele BDSM-banken, stoelen, queening-krukken, spiegels en hemelbedden plant die de zichtlijntest vanaf de deuropening doorstaan in moderne appartementen en gedeelde woningen.",
+        "path": "/blog/discreet-hidden-bdsm-furniture-apartments",
+        "cover": "/static/journal/discreet-hidden-bdsm-furniture-apartments.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-shipping-cbm-access-guide",
+        "title": "Gids voor verzending, verpakking in kratten, CBM en leveringstoegang voor BDSM-meubilair op maat",
+        "group": "professional",
+        "summary": "Lees hoe u het verzendvolume (CBM) berekent, lucht- en zeevracht vergelijkt, deur- en liftdoorgangen controleert en een discrete internationale levering van aluminium meubilair op maat voorbereidt.",
+        "path": "/blog/custom-bdsm-furniture-shipping-cbm-access-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-shipping-cbm-access-guide.webp"
+      },
+      {
+        "slug": "commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "title": "Specificatiegids voor BDSM-meubilair voor commerciële speelruimtes, studio's en boetiekhotels",
+        "group": "professional",
+        "summary": "Een technische inkoop- en specificatiegids voor interieurontwerpers, boetiekhotels, fotostudio's en commerciële locaties die duurzaam, goed reinigbaar aluminium BDSM-meubilair op maat laten vervaardigen.",
+        "path": "/blog/commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "cover": "/static/journal/commercial-dungeon-studio-hotel-furniture-spec-guide.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "title": "Kostenopbouw van maatwerk BDSM-meubels: materialen, engineering, exportverpakking en gids voor offertevergelijking",
+        "group": "professional",
+        "summary": "Begrijp wat de prijs van maatwerk BDSM-meubels van geëxtrudeerd aluminium werkelijk bepaalt — van 4040 vs. 8080 profielen, anodiseren, stoffering en bemonstering tot ISPM-15 exportkisten, vrachtvolume in CBM en het vergelijken van offertes op gelijke voet.",
+        "path": "/blog/custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-cost-breakdown-quote-guide.webp"
       }
     ],
     "groups": {
@@ -10361,7 +22661,7 @@ export default {
         "title": "Internationale verzending",
         "details": [
           "Internationale zendingen gaan vergezeld van juiste douanedocumenten volgens de geldende in- en uitvoereisen.",
-          "We geven de werkelijke goederen aan. Je regelt de inklaring en betaalt invoerrechten en belastingen."
+          "Wij geven de werkelijke goederen aan. In de schriftelijke offerte staat wie de inklaring, invoerrechten en belastingen voor zijn rekening neemt."
         ]
       },
       "support": {
@@ -10416,9 +22716,13 @@ export default {
         "Na verzending volgen de transport- en lokale clearing. Meld eventuele problemen onmiddellijk, met vermelding van de bestelreferentie."
       ]
     },
-    "shipping": "Wij regelen alleen het vervoer. Je zorgt zelf voor inklaring, invoerrechten en belastingen, het naar binnen dragen en de installatie.",
+    "shipping": "Bij standaardvervoer regelt u de inklaring en betaalt u invoerrechten en belastingen. Op geschikte routes bieden wij DDP aan en verzorgen wij de inklaring en betaling van invoerrechten en invoerbelastingen. Lossen, naar binnen brengen en montage vallen erbuiten tenzij schriftelijk afgesproken.",
     "shipping_intro": "Stuur ons uw stad, land, postcode en hoeveelheid. We controleren de beschikbaarheid van de transporteur, de afmetingen van de verpakking, de verzendkosten en het afleveradres voordat de bestelling definitief is.",
     "shipping_steps": [
+      [
+        "Kunt u inclusief invoerrechten en belastingen leveren?",
+        "De DDP-offerte vermeldt de afleverplaats, de afspraken over de importeur en de inbegrepen kosten. Tel invoerrechten en invoerbelastingen niet opnieuw op."
+      ],
       [
         "Maak een lijst met wat je moet inpakken.",
         "Zorg voor beschermende hoeken, vulling en dozen. Vraag voor elke verzendcode, de buitenmaten, het bruto gewicht en het aantal. Gebruik schattingen voor de planning en bevestigde verzendgegevens voor de boeking."
@@ -10498,11 +22802,1032 @@ export default {
     },
     "blank": "Leeg PDF-formulier",
     "schedule": "Spreadsheet downloaden",
-    "fit_advice": "Een arts uit ons team adviseert de ontwerpers tijdens de ontwerpfase."
+    "fit_advice": "Een arts uit ons team adviseert de ontwerpers tijdens de ontwerpfase.",
+    "open_plans": [
+      {
+        "id": "foldable-4040-stealth-bench",
+        "title": "Inklapbare 4040 stealth-bank",
+        "summary": "Open Plan #01: bouwspecificatie, 26-delige 4040 aluminium stuklijst (BOM), millimeter-boorcoördinaten en printbare PDF-montagehandleiding voor een inklapbare stealth-bank (1200 x 560 x 480 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/foldable-4040-stealth-bench",
+        "markdown_path": "/open-plans/foldable-4040-stealth-bench.md",
+        "hero_image": "/static/open-plans/foldable-4040-stealth-bench/01-incline.webp",
+        "dimensions": "1200 x 560 x 480 mm (folded 175 mm)",
+        "backrest_angles": "0 / 15 / 30 / 45 deg",
+        "anchor_points": "8 x DIN 580 M8",
+        "bom_count": 26,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Download technische PDF-handleiding",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Download Excel-BOM (.xlsx)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Download CSV-zaaglijst (.csv)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A1",
+            "name": "Hoofdlangsliggers",
+            "spec": "4040 zwaar uitgevoerd 6063-T5/T6 zwart geanodiseerd, wand >= 2,2 mm",
+            "size": "1200",
+            "qty": "2",
+            "note": "Plaats vooraf 18 M8 T-moeren per ligger vóór het plaatsen van de eindkappen"
+          },
+          {
+            "code": "A2",
+            "name": "Dwarsliggers van het hoofdframe",
+            "spec": "4040 zwaar uitgevoerd zwart geanodiseerd",
+            "size": "260",
+            "qty": "3",
+            "note": "Monteren op X = 60, 430, 1140 mm"
+          },
+          {
+            "code": "A3",
+            "name": "Verzonken centrale tandlatdrager",
+            "spec": "2020 zwart geanodiseerd aluminium",
+            "size": "670",
+            "qty": "1",
+            "note": "Gelijk met onderzijde van A1 tussen X = 430 en 1140 mm"
+          },
+          {
+            "code": "B1",
+            "name": "Brede anti-kantel voetbalken",
+            "spec": "4040 zwaar uitgevoerd zwart geanodiseerd",
+            "size": "560",
+            "qty": "2",
+            "note": "Voorste en achterste vloersteun voor zijdelingse stabiliteit"
+          },
+          {
+            "code": "B2",
+            "name": "Verticale pootkolommen",
+            "spec": "4040 zwaar uitgevoerd zwart geanodiseerd",
+            "size": "300",
+            "qty": "4",
+            "note": "Hart-op-hart 300 mm; bovenzijde draagt onder A1"
+          },
+          {
+            "code": "B3",
+            "name": "Bovenste koppelbalken van pootportaal",
+            "spec": "4040 zwaar uitgevoerd zwart geanodiseerd",
+            "size": "260",
+            "qty": "2",
+            "note": "Monteren op 40 mm onder de bovenzijde van B2-kolommen"
+          },
+          {
+            "code": "C1-BAR",
+            "name": "Voorste enkelrolstang",
+            "spec": "Dia 25 x 2,0 mm roestvrijstalen of zwarte stalen buis",
+            "size": "420",
+            "qty": "1",
+            "note": "Afneembare voorrol gemonteerd op H = 180 mm"
+          },
+          {
+            "code": "C1-FOAM",
+            "name": "NBR enkelrolkussens",
+            "spec": "Zwart geslotencellig NBR-schuim, ID 24 x OD 80 mm",
+            "size": "160",
+            "qty": "2",
+            "note": "Schuif op de uiteinden van C1-BAR"
+          },
+          {
+            "code": "C2-RACK",
+            "name": "Verzonken stalen tandlat met 3 inkepingen",
+            "spec": "6 mm gepoedercoat staal, 3 dalen en 4 toppen",
+            "size": "340 x 36 x 6",
+            "qty": "1",
+            "note": "Toppen blijven ten minste 20 mm onder de bovenzijde van A1"
+          },
+          {
+            "code": "C2-ARM",
+            "name": "Dubbele rugleuning-steunarm",
+            "spec": "Twee 20 x 4 mm platte stalen strippen met Dia 12 mm RVS-pen",
+            "size": "260",
+            "qty": "1",
+            "note": "Ingeklapte hoogte 16 mm met borgpen met trekring"
+          },
+          {
+            "code": "C2-BRKT",
+            "name": "Scharniergaffelbeugel voor rugleuning",
+            "spec": "4 mm gepoedercoat stalen U-beugel",
+            "size": "90 x 50 x 32",
+            "qty": "1",
+            "note": "Bout op P1 bij u = 360 mm, v = +/-18 mm"
+          },
+          {
+            "code": "D1",
+            "name": "Inklapbare diagonale pootborgschoren",
+            "spec": "5 mm gepoedercoat platstaal, hartafstand 240,0 mm",
+            "size": "270 x 25 x 5",
+            "qty": "4",
+            "note": "Onderste scharnierpunt op B2; bovenste sterknop op A1"
+          },
+          {
+            "code": "T1",
+            "name": "Verborgen opbergbak onder de zitting",
+            "spec": "1,5 mm gepoedercoat stalen of aluminium bak",
+            "size": "310 x 250 x 35",
+            "qty": "1",
+            "note": "Hangt in het achterste vak onder de magnetische zitting P2"
+          },
+          {
+            "code": "P1",
+            "name": "Kantelbaar rugleuningkussen",
+            "spec": "18 mm berkenmultiplex, 50 mm 45D-schuim, zwart leder",
+            "size": "720 x 340 x 68",
+            "qty": "1",
+            "note": "Plaats M6 inslagmoeren vóór het stofferen"
+          },
+          {
+            "code": "P2",
+            "name": "Afneembaar magnetisch zitkussen",
+            "spec": "18 mm berkenmultiplex, 50 mm 45D-schuim, zwart leder",
+            "size": "400 x 340 x 68",
+            "qty": "1",
+            "note": "Monteert op X = 20 tot 420 mm met vier magneten"
+          },
+          {
+            "code": "HW-CORN40",
+            "name": "4040 zware hoekverbinders",
+            "spec": "Zwart geanodiseerd gegoten aluminium met M8-bouten",
+            "size": "40 x 40",
+            "qty": "24",
+            "note": "12 voor het hoofdframe en 12 voor de pootportalen"
+          },
+          {
+            "code": "HW-CORN20",
+            "name": "2020 hoekverbinders voor A3",
+            "spec": "Zwart geanodiseerde 2020-hoeksteunen met bouten",
+            "size": "20 x 20",
+            "qty": "4",
+            "note": "Bevestigt A3-drager aan A2-dwarsliggers"
+          },
+          {
+            "code": "HW-HINGE",
+            "name": "4040 zware klapscharnieren",
+            "spec": "Zwarte zinklegering of stalen 4040-bladscharnieren",
+            "size": "40 x 40",
+            "qty": "4",
+            "note": "Binnenzijden op X = 120 en X = 1080 mm"
+          },
+          {
+            "code": "HW-BACKH",
+            "name": "3-inch roestvrijstalen rugleuningscharnieren",
+            "spec": "304 roestvrij staal, 3,0 mm blad, matzwart",
+            "size": "75 x 50 x 3",
+            "qty": "2",
+            "note": "Verbindt achterrand van P1 met A2 op X = 440 mm"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "Verlengde M8 T-gleufmoeren",
+            "spec": "20 mm koolstofstalen schuifmoeren voor sleuf 8",
+            "size": "M8 x 20",
+            "qty": "52",
+            "note": "36 vooraf geplaatst in A1-liggers plus 16 voor de poten"
+          },
+          {
+            "code": "HW-KNOB",
+            "name": "M8 sterknop-vergrendelingen",
+            "spec": "Zwarte nylon sterknop met M8 x 25 RVS-draadeind",
+            "size": "M8 x 25",
+            "qty": "4",
+            "note": "Twee slagen losdraaien om de poten zonder gereedschap in te klappen"
+          },
+          {
+            "code": "HW-BOLT",
+            "name": "Klasse 8.8 inbusboutenset",
+            "spec": "Gezwarte ISO 4762 M8 en M6 bouten met sluitringen",
+            "size": "M8 / M6",
+            "qty": "1",
+            "note": "Inclusief vier M8 borgmoeren en scharnierbussen"
+          },
+          {
+            "code": "HW-EYE",
+            "name": "Gesmede M8 hijsoogbouten",
+            "spec": "304 roestvrij staal DIN 580 met nylon ringen",
+            "size": "M8",
+            "qty": "8",
+            "note": "Vier op A1-liggers en vier op uiteinden van B1-voetbalken"
+          },
+          {
+            "code": "HW-MAG",
+            "name": "Verzonken neodymiummagneten",
+            "spec": "N52 Dia 20 x 4 mm magneten met sluitringen",
+            "size": "20 x 4",
+            "qty": "4",
+            "note": "Houdt P2-zitkussen vast zonder zichtbare sluitingen"
+          },
+          {
+            "code": "HW-FOOT",
+            "name": "Scharnierende rubberen stelvoeten",
+            "spec": "M8 draadspindel met Dia 40 mm rubberen voet",
+            "size": "M8 x 40",
+            "qty": "4",
+            "note": "Monteren onder uiteinden van B1 op L = 40 en 520 mm"
+          },
+          {
+            "code": "HW-TRIM",
+            "name": "Gleufafdekprofielen en 4040 eindkappen",
+            "spec": "6 m zwarte 8 mm PVC-gleufstrip en 10 eindkappen",
+            "size": "40 x 40",
+            "qty": "1",
+            "note": "Dek alle huidcontact-gleuven en open uiteinden af"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 60, 430, 1140 mm",
+            "detail": "Binnengleuf: A2-dwarsliggers en hoekverbinders"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 150, 350 mm",
+            "detail": "Binnengleuf: flenzen van verborgen opbergbak T1"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 120, 1080 mm",
+            "detail": "Ondergleuf: 4040 naar binnen klappende pootscharnieren"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 269.5, 930.5 mm",
+            "detail": "Buitengleuf: D1 sterknopvergrendelingen voor 240,0 mm schoren"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 300, 860 mm",
+            "detail": "Buitengleuf: bovenste DIN 580 M8 oogbouten"
+          },
+          {
+            "component": "A3 + C2",
+            "coords": "X = 640, 740, 840 mm",
+            "detail": "Inkeepdalen voor 45, 30 en 15 graden; 20 mm verzonken"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 130, 430 mm",
+            "detail": "Bovengleuf: B2-pootkolommen op 300 mm hartafstand"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 35, 525 / 40, 520 mm",
+            "detail": "Bovengleuf: lage M8 oogbouten; ondergleuf: rubberen stelvoeten"
+          },
+          {
+            "component": "B2 (x4)",
+            "coords": "H = 150 / 260 mm",
+            "detail": "Buitengleuf: onderste scharnierpunt D1; binnengleuf: B3-koppelbalk"
+          },
+          {
+            "component": "P1-plaat",
+            "coords": "u = 360, v = +/-18 mm",
+            "detail": "Vier M6 inslagmoeren voor C2-gaffelbeugel"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Plaats vooraf 18 M8 T-moeren in elke A1-ligger",
+            "details": "Schuif vóór het monteren van dwarsliggers of eindkappen alle 18 verlengde 20 mm M8 T-moeren in elke A1-ligger (8 binnen, 4 buiten, 4 onder, 2 boven) en zet ze voorlopig op positie met schilderstape."
+          },
+          {
+            "step": 2,
+            "title": "Monteer het hoofdomtrekframe en de verzonken tandlat A3",
+            "details": "Bout de A1-liggers vast aan de drie A2-dwarsliggers op X = 60, 430 en 1140 mm en controleer de diagonalen binnen 1,5 mm. Monteer de 2020 A3-drager gelijk met de onderzijde van A1 en plaats de 6 mm stalen tandlat."
+          },
+          {
+            "step": 3,
+            "title": "Bouw beide 560 mm pootportalen",
+            "details": "Monteer twee 300 mm B2-kolommen op elke 560 mm B1-voetbalk op 300 mm hart-op-hartafstand, plaats de B3-koppelbalken 40 mm onder de bovenkant en monteer de stelvoeten en onderste oogbouten."
+          },
+          {
+            "step": 4,
+            "title": "Monteer klapscharnieren en 45-graden D1-borgschoren",
+            "details": "Bevestig vier 4040-klapscharnieren op X = 120 en X = 1080 mm, breng 1 mm siliconen pads aan op de bovenzijde van B2, laat de kolommen vlak onder A1 aanliggen en vergrendel de vier 240,0 mm D1-schoren met sterknoppen."
+          },
+          {
+            "step": 5,
+            "title": "Plaats T-moeren, scharnieren en dubbele steunarm van de rugleuning",
+            "details": "Pers M6 inslagmoeren in de P1-multiplexplaat vóór het stofferen. Monteer de twee 3-inch scharnieren op A2 bij X = 440 mm, bout de C2-gaffel en de dubbele arm vast, plaats opbergbak T1 en leg het magnetische zitkussen P2 erop."
+          },
+          {
+            "step": 6,
+            "title": "Werk af met enkelrol, ankerbouten en veiligheidsafwerking",
+            "details": "Bevestig de afneembare C1-schuimrol op H = 180 mm, draai alle acht M8 oogbouten ten minste 10 mm diep vast met nylon ringen, druk 8 mm PVC-afdekstrips in alle zichtbare gleuven en klik alle 10 eindkappen vast."
+          }
+        ]
+      },
+      {
+        "id": "8080-9-ring-portal-gantry",
+        "title": "8080-portaalframe met 9 ringen",
+        "summary": "Open Plan #02: bouwspecificatie, 16-delige EU 8080-aluminium stuklijst, 2 x 6000 mm zaagindeling, millimetercoördinaten voor verstek en groeven, en afdrukbare PDF-montagehandleiding voor een portaalframe met 9 ringen (2080 x 833.1 x 2140 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/8080-9-ring-portal-gantry",
+        "markdown_path": "/open-plans/8080-9-ring-portal-gantry.md",
+        "hero_image": "/static/open-plans/8080-9-ring-portal-gantry/01-living-room.webp",
+        "dimensions": "2080 x 833.1 x 2140 mm (2144 mm w/ 4 mm caps)",
+        "clear_opening": "1920 x 2060 mm",
+        "anchor_points": "9 x DIN 580 M8 (Slot 10 may use M10)",
+        "bom_count": 16,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Download technische PDF-handleiding",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Download Excel-BOM (.xlsx)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Download CSV-zaaglijst (.csv)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A",
+            "name": "Bovenbalk",
+            "spec": "EU 8080 zwaar 6063-T5/T6 zwart geanodiseerd, wand >= 3.0 mm, Slot 8",
+            "size": "1920.0",
+            "qty": "1",
+            "note": "Haakse zaagsneden van 90 graden (+/-0.5 mm); 17 T-moeren voorladen"
+          },
+          {
+            "code": "B",
+            "name": "Verticale stijlen",
+            "spec": "EU 8080 zwaar 6063-T5/T6 zwart geanodiseerd, Slot 8",
+            "size": "2060.0",
+            "qty": "2",
+            "note": "Haakse zaagsneden van 90 graden (+/-0.5 mm); 20 T-moeren per stijl voorladen"
+          },
+          {
+            "code": "C",
+            "name": "Voetprofielen",
+            "spec": "EU 8080 zwaar 6063-T5/T6 zwart geanodiseerd, Slot 8",
+            "size": "833.1",
+            "qty": "2",
+            "note": "Haakse zaagsneden van 90 graden; vlak met E-uiteinden; 12 T-moeren per voet"
+          },
+          {
+            "code": "D",
+            "name": "Diagonale bovenschoren",
+            "spec": "EU 8080 zwaar 6063-T5/T6 zwart geanodiseerd, Slot 8",
+            "size": "652.1 L / 492.1 S",
+            "qty": "2",
+            "note": "Gespiegeld 45 graden (+/-0.2 deg); been 348.0 mm; 4 T-moeren per stuk"
+          },
+          {
+            "code": "E",
+            "name": "Diagonale onderschoren",
+            "spec": "EU 8080 zwaar 6063-T5/T6 zwart geanodiseerd, Slot 8",
+            "size": "532.5 L / 372.5 S",
+            "qty": "4",
+            "note": "Gespiegeld 45 graden (+/-0.2 deg); been 263.4 mm; 4 T-moeren per stuk"
+          },
+          {
+            "code": "F",
+            "name": "90-graden dubbelgroefs hoekverbinders",
+            "spec": "Gegoten zwarte aluminium hoekverbinder met 8 gaten, 40 mm steek, Slot 8-nokken",
+            "size": "80 x 80 x 78",
+            "qty": "6",
+            "note": "2 boven + 4 onder; 8 bouten per stuk (48 totaal); flens 9 tot 11 mm"
+          },
+          {
+            "code": "G",
+            "name": "45-graden scherpe hoekverbinders",
+            "spec": "8080 45-graden hoekverbinder met 4 gaten (of 24 x 4040 45-graden met 2 gaten dubbel gemonteerd)",
+            "size": "85 x 85 x 78",
+            "qty": "12",
+            "note": "12 scherpe hoeken; 4 bouten per hoek (48 totaal); bout >= 55 mm vanaf punt"
+          },
+          {
+            "code": "H1",
+            "name": "Bouten voor 90-graden hoekverbinders",
+            "spec": "Zwarte binnenzeskantbout ISO 4762 sterkteklasse 10.9/8.8",
+            "size": "M8 x 20",
+            "qty": "48",
+            "note": "Voor gegoten F-flenzen van 9 tot 11 mm; uitsteek <= 11.0 mm"
+          },
+          {
+            "code": "H2",
+            "name": "Bouten voor 45-graden hoekverbinders",
+            "spec": "Zwarte binnenzeskantbout ISO 4762 sterkteklasse 10.9/8.8",
+            "size": "M8 x 16",
+            "qty": "48",
+            "note": "Voor geëxtrudeerde G-flenzen van 6 tot 8 mm; voorkomt stoten op de groefbodem"
+          },
+          {
+            "code": "H3",
+            "name": "Ringensets voor hoekverbinders",
+            "spec": "Zwart koolstofstaal DIN 125 vlakke sluitring + DIN 127 veerring",
+            "size": "M8 (OD16 x 1.6)",
+            "qty": "96",
+            "note": "Eén vlakke sluitring plus één veerring per hoekverbinderbout"
+          },
+          {
+            "code": "N1",
+            "name": "Zware inschuifbare T-moeren",
+            "spec": "Verlengde inschuifbare T-moer van koolstofstaal, 20 tot 22 mm, Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "105",
+            "note": "96 voor hoekverbinders + 9 voor oogbouten = 105 exact (bestel 115 voor reserve)"
+          },
+          {
+            "code": "J1",
+            "name": "Gesmede oogbouten",
+            "spec": "Gesmede gesloten oogbout van 304 roestvast staal DIN 580 (Slot 10 kan M10 gebruiken)",
+            "size": "M8 x 16-18",
+            "qty": "9",
+            "note": "5 boven + 4 stijl; >= 10 mm schroefdraadinzet; geen gebogen draadogen"
+          },
+          {
+            "code": "J2",
+            "name": "Extra brede carrosserieringen",
+            "spec": "Zware carrosseriering van 304 roestvast staal DIN 9021",
+            "size": "M8 (OD24 x 2.0)",
+            "qty": "9",
+            "note": "Overbrugt de 8.2 mm groeflippen om de belasting te verdelen en de afwerking te beschermen"
+          },
+          {
+            "code": "J3",
+            "name": "Set uitlijnvulplaatjes",
+            "spec": "Precisievulplaatjes van 304 roestvast staal (18 x 0.5 mm + 18 x 1.0 mm)",
+            "size": "M8 (OD18)",
+            "qty": "1 set",
+            "note": "Lijnt alle 9 oogbouten strikt verticaal uit bij volledig aanhaalmoment"
+          },
+          {
+            "code": "K",
+            "name": "8080 vierkante eindkappen",
+            "spec": "Zwarte PA66 nylon indrukbare eindkap met 4.0 mm flens, Slot 8",
+            "size": "80 x 80 x 4",
+            "qty": "6",
+            "note": "2 stijltoppen + 4 voeteinden; als laatste plaatsen na alle T-moeren"
+          },
+          {
+            "code": "P",
+            "name": "Antislip-voetpads",
+            "spec": "70A EPDM/NBR rubberstrip met 3M kleeflaag",
+            "size": "825 x 76 x 3",
+            "qty": "2",
+            "note": "Onderzijde van beide C-voeten; beschermt de vloer en verhoogt de grip"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "D · Bovenschoor (x2)",
+            "coords": "Kort 492.1 / Lang 652.1 mm",
+            "detail": "Gespiegelde 45-graden zaagsneden; binnenbeenmarkering 348.0 mm; laat 997.8 mm vrije overspanning op A"
+          },
+          {
+            "component": "E · Voetschoor (x4)",
+            "coords": "Kort 372.5 / Lang 532.5 mm",
+            "detail": "Gespiegelde 45-graden zaagsneden; binnenbeenmarkering 263.4 mm; buitenpunten vlak met C-einden"
+          },
+          {
+            "component": "Bovenringen #1-#5",
+            "coords": "X = 192, 576, 960, 1344, 1728 mm",
+            "detail": "Voorste bovengroef van balk A (Z = 2120 mm); uniforme steek van 384 mm gecentreerd op 960.0 mm"
+          },
+          {
+            "component": "Stijlringen (x4)",
+            "coords": "Z = 520, 1695 mm vanaf de vloer",
+            "detail": "Voorste binnengroef van stijlen B (440 / 1615 mm boven bovenzijde C); 63.5 mm vrij boven E-punt"
+          },
+          {
+            "component": "A · Voorladen T-moeren (17)",
+            "coords": "Onderzijde 6+6 / Voorzijde boven 5",
+            "detail": "Ondergroeven: L-Fx2, L-Gx1, R-Gx1, R-Fx2; voorste bovengroef: 5 oogboutmoeren"
+          },
+          {
+            "component": "B · Voorladen T-moeren (40)",
+            "coords": "20 per stijl (6+6+3+5)",
+            "detail": "Voorste binnengroef van onder naar boven MOET zijn Fx2 -> Gx1 -> Lage Ring -> Hoge Ring"
+          },
+          {
+            "component": "C · Voorladen T-moeren (24)",
+            "coords": "12 per voet (6 per bovengroef)",
+            "detail": "Bovengroeven van voor naar achter: Voor Gx1, Voor Fx2, Achter Fx2, Achter Gx1"
+          },
+          {
+            "component": "D & E · Voorladen T-moeren (24)",
+            "coords": "4 per schoor (2 per groef op korte zijde)",
+            "detail": "Eén T-moer aan elk 45-graden uiteinde voor scherpe hoekverbinder G; bout >= 55 mm vanaf hoekpunt"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Proefsnede maken op reststuk en boutdiepte controleren",
+            "details": "Zaag één blok van 90 graden en één proefstuk van 45 graden uit het ~938 mm reststuk van Profiel #2. Draai F proefondervindelijk aan met M8 x 20 en G met M8 x 16 om te bevestigen dat er geen speling, geen afdrukken op de groefbodem en vrije toegang voor de 6 mm inbussleutel is voordat u D en E in serie zaagt."
+          },
+          {
+            "step": 2,
+            "title": "Alle 105 inschuifbare T-moeren voorladen",
+            "details": "Schuif alle 105 zware T-moeren van 20 tot 22 mm in de aangegeven groeven en zet ze vast met schilderstape. Controleer dubbel of de voorste binnengroef van beide B-stijlen van onder naar boven Fx2 -> Gx1 -> Lage Ring -> Hoge Ring aangeeft."
+          },
+          {
+            "step": 3,
+            "title": "Bovenportaal en bovenschoren D vlak monteren",
+            "details": "Ondersteun beide B-stijlen met de voorzijde omhoog op vier waterpas blokken op 1920 mm binnenbreedte (2080 mm buitenbreedte), plaats balk A vlak en monteer 2 x F. Zet de diagonalen haaks binnen 1.5 mm, markeer de 348.0 mm binnenbenen, plaats 2 x D met 4 x G, haal alle 32 bovenbouten kruislings aan (18 tot 22 N.m) en breng borgmarkeringen aan."
+          },
+          {
+            "step": 4,
+            "title": "Voetprofielen C plaatsen en gecontroleerd tillen met twee personen",
+            "details": "Breng 3 mm EPDM-pads aan onder beide C-voeten, kras 80 mm stijlplaatsingslijnen af in het midden (416.55 +/- 40 mm) en lijn C parallel uit op 2000.0 mm hart-op-hart. Til met twee personen het bovenportaal van ~39 kg op C, plaats tijdelijke antikantelsteunen en zet 4 x F handvast."
+          },
+          {
+            "step": 5,
+            "title": "4 x voetschoren E monteren en voet definitief aanhalen",
+            "details": "Markeer 263.4 mm omhoog op de voor- en achterzijde van de stijlen en langs de bovenzijde van C. Plaats alle 4 x E-schoren (onderste punten van de lange zijde vlak met de C-einden) met 8 x G. Controleer de loodrechtheid binnen 1.5 mm/m en spelingvrije stand van de voeten, haal alle 64 voetbouten kruislings aan op moment, breng borgmarkeringen aan en verwijder de steunen."
+          },
+          {
+            "step": 6,
+            "title": "9 oogbouten uitlijnen en 6 eindkappen indrukken",
+            "details": "Centreer Bovenring #3 op X = 960.0 mm, plaats #1/#2/#4/#5 op een steek van 384 mm en stel de stijlringen in op Z = 520 en 1695 mm. Gebruik OD24 x 2.0 mm carrosserieringen plus 0.5 en 1.0 mm uitlijnvulplaatjes zodat elke ring verticaal vergrendelt bij volledig aanhaalmoment (>= 10 mm schroefdraadinzet). Tik alle 6 eindkappen er als laatste op."
+          }
+        ]
+      },
+      {
+        "id": "five-piece-aluminum-suite",
+        "title": "Vijfdelige aluminium meubelset",
+        "summary": "De knielbank en het lage frame staan tegenover het X-frame, de vitrinekast en de leren fauteuil. De vijf zwarte aluminium meubels hebben samen een onderdelenlijst van 47 regels. De afbeeldingen zijn illustratief. Laat de wandbevestiging, stabiliteit en belastingen vóór productie beoordelen. Er is geen draagvermogen opgegeven.",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/five-piece-aluminum-suite",
+        "markdown_path": "/open-plans/five-piece-aluminum-suite.md",
+        "hero_image": "/static/open-plans/five-piece-aluminum-suite/01-main-hall.webp",
+        "dimensions": "F01 1240 × 560 × 540 mm / F12 1100 × 840 × 920 mm / F07 1440 × 1760 × 85 mm / F06 900 × 420 × 2100 mm / F08 830 × 820 × 1020 mm",
+        "bom_count": 47,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Download technische PDF-handleiding",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Download Excel-BOM (.xlsx)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Download CSV-zaaglijst (.csv)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "F01-A",
+            "name": "Basisrails",
+            "spec": "EU 4040 heavy black, wall ≥2.2 mm, Slot 8",
+            "size": "1160.0 mm",
+            "qty": "2",
+            "note": "F01 Continuous from front 40 mm cube to rear (40+1160 = 1200 mm)"
+          },
+          {
+            "code": "F01-B",
+            "name": "Kussenrails",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "640.0 mm",
+            "qty": "4",
+            "note": "F01 Two outer and two inner rails, 140 mm apart, under the 200 mm pads."
+          },
+          {
+            "code": "F01-C",
+            "name": "Poten",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "392.0 mm",
+            "qty": "4",
+            "note": "F01 40 + 392 + 40 = 472 mm. Add 68 mm upholstery for an overall height of 540 mm."
+          },
+          {
+            "code": "F01-D",
+            "name": "Voorste staanders",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "140.0 mm",
+            "qty": "2",
+            "note": "F01 Between front bottom & top 3-way cubes (40+140+40 = 220 mm)"
+          },
+          {
+            "code": "F01-E",
+            "name": "Zijrails",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "440.0 mm",
+            "qty": "4",
+            "note": "F01 2 upper saddle side rails + 2 mid-height side tie rails"
+          },
+          {
+            "code": "F01-F",
+            "name": "Dwarsbalken",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "480.0 mm",
+            "qty": "7",
+            "note": "F01 4 floor + 1 front-top + 2 top saddle (40+480+40 = 560.0 mm wide)"
+          },
+          {
+            "code": "F01-K",
+            "name": "Schuine steunen",
+            "spec": "EU 4040 black, 45° mitered lower end",
+            "size": "240.0 mm",
+            "qty": "2",
+            "note": "F01 45° risers from mid cross-frame up to angled knee bolsters"
+          },
+          {
+            "code": "CONN-3WAY",
+            "name": "Hoekblokken",
+            "spec": "Die-cast black aluminum 40×40×40 mm + cover cap",
+            "size": "40×40×40 mm",
+            "qty": "8",
+            "note": "F01 4 front corners + 4 top saddle corners (M8 end-tap core bores)"
+          },
+          {
+            "code": "CONN-XPLT",
+            "name": "Kruisplaten",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Outer mid-height 4-way junctions (F01-B × F01-C × F01-E)"
+          },
+          {
+            "code": "CONN-TPLT",
+            "name": "T-platen",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×80×6 mm",
+            "qty": "4",
+            "note": "F01 2× rear-mid T-joints + 2× lower-mid leg-to-base T-joints"
+          },
+          {
+            "code": "CONN-LPLT",
+            "name": "L-platen",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Rear-bottom corners locking rear F01-C onto continuous F01-A"
+          },
+          {
+            "code": "CONN-GUS90",
+            "name": "Verstevigingshoeken",
+            "spec": "Die-cast black aluminum w/ Slot-8 tabs",
+            "size": "40×40×38 mm",
+            "qty": "28",
+            "note": "F01 20 for crossbars/frame + 8 for the 2 inner shin rails F01-B"
+          },
+          {
+            "code": "CONN-GUS45",
+            "name": "Hoekbeugels",
+            "spec": "Extruded black 4040 45° bracket",
+            "size": "45° · 4040",
+            "qty": "4",
+            "note": "F01 Base of both F01-K knee-bolster struts (2 per strut)"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "T-moeren",
+            "spec": "20 mm carbon steel slide-in T-nut, EU Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "104 (115)",
+            "note": "F01 10 X-plt + 20 T-plt + 10 L-plt + 56 gussets + 8 45° = 104 exact Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-16",
+            "name": "Inbusbouten",
+            "spec": "ISO 4762 Grade 10.9 black oxide + DIN 125 washers",
+            "size": "M8 × 16",
+            "qty": "104 (115)",
+            "note": "F01 Confirm bolt engagement with the actual plate and slot stack before ordering. Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-CSK",
+            "name": "Verzonken schroeven",
+            "spec": "ISO 10642 black countersunk M8×25",
+            "size": "M8 × 25 CSK",
+            "qty": "24",
+            "note": "F01 3 bolts per 3-way cube (tap profile center bores M8×25 deep)"
+          },
+          {
+            "code": "F01-P1",
+            "name": "Zadelkussen",
+            "spec": "18 mm ply + 50 mm 50D foam + black leather + red piping",
+            "size": "560×540×68 mm",
+            "qty": "1",
+            "note": "F01 Bolts to top saddle rails via 6× M6×25 + M6 pronged T-nuts"
+          },
+          {
+            "code": "F01-P2",
+            "name": "Scheensteunen",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather + red piping",
+            "size": "640×200×68 mm",
+            "qty": "2",
+            "note": "F01 Dual-rail support (160 mm center gap). 8× M6×25 + pronged nuts"
+          },
+          {
+            "code": "F01-P3",
+            "name": "Kniesteunen",
+            "spec": "18 mm ply + 45 mm 45D foam + black leather + red piping",
+            "size": "240×180×63 mm",
+            "qty": "2",
+            "note": "F01 Bolts to F01-K top ends via 40×80 L-plates + M6 pronged nuts"
+          },
+          {
+            "code": "F12-A",
+            "name": "Basisrails",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1100 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-B",
+            "name": "Dwarsbalken",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "760 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-C",
+            "name": "Staanders",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "880 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-D",
+            "name": "Kussenrails",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1020 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PLT",
+            "name": "L-platen",
+            "spec": "Black steel/alu, bolts centered on T-slot",
+            "size": "120×120×6 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-GUS",
+            "name": "Verstevigingshoeken",
+            "spec": "Die-cast black aluminum, Slot 8",
+            "size": "40×40×38 mm",
+            "qty": "16",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PAD",
+            "name": "Bankkussen",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather",
+            "size": "920×320×68 mm",
+            "qty": "1",
+            "note": "F12"
+          },
+          {
+            "code": "F12-CUFF",
+            "name": "Leren manchetten",
+            "spec": "2× Ø110 mm + 2× Ø65 mm + OD24 washers",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F12"
+          },
+          {
+            "code": "F12-HW",
+            "name": "Beslagset",
+            "spec": "62 exact (order 70) M8 T-nuts, 52 exact (order 60) M8×16, 6× M6×25+pronged nuts, 6× caps, 6× feet",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F12 Confirm the hardware count against the final joint layout before purchase."
+          },
+          {
+            "code": "F07-A",
+            "name": "Diagonale balk",
+            "spec": "EU 4080 heavy black, Slot 8",
+            "size": "2150.0 mm",
+            "qty": "1",
+            "note": "F07"
+          },
+          {
+            "code": "F07-B",
+            "name": "Gedeelde armen",
+            "spec": "EU 4080 heavy black, Slot 8 (tucked under hub plates)",
+            "size": "1020.0 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HUB",
+            "name": "Middenplaten",
+            "spec": "6 mm black steel (front + back pair)",
+            "size": "220×220×6 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-PLT",
+            "name": "Wandplaten",
+            "spec": "8 mm black steel, 4× Ø11 mm holes",
+            "size": "180×180×8 mm",
+            "qty": "4",
+            "note": "F07"
+          },
+          {
+            "code": "F07-CUFF",
+            "name": "Leren manchetten",
+            "spec": "4× leather cuffs w/ buckles & D-rings",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HW",
+            "name": "Beslagset",
+            "spec": "16× M10×80 anchors, 8× M8×65 Gr 10.9 + nyloc nuts, 16× M8×20, 16× M8 T-nuts, 4× 4080 caps",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F07 Reference only. Have the wall, fixings and hub reviewed for the intended loads."
+          },
+          {
+            "code": "F06-A",
+            "name": "Staanders",
+            "spec": "EU 3030 black, Slot 8",
+            "size": "2040.0 mm",
+            "qty": "4",
+            "note": "F06"
+          },
+          {
+            "code": "F06-B",
+            "name": "Dwarsbalken",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "840.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-C",
+            "name": "Zijrails",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "360.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-CONN",
+            "name": "Verbindingsset",
+            "spec": "8× 3030 3-way cubes + 24× M6×20 CSK + 32× 3030 cast 90° gussets + 72× M6 T-nuts & M6×12",
+            "size": "3030 Slot-8",
+            "qty": "1 kit",
+            "note": "F06 Confirm anti-tip fittings separately. The manual also specifies two upper wall brackets."
+          },
+          {
+            "code": "F06-WOOD",
+            "name": "Planken en laden",
+            "spec": "5× 18 mm shelves (838×358), 1× 18 mm divider, 2× drawers (385×340×180) + 350 mm slides, 6 mm back",
+            "size": "Walnut",
+            "qty": "1 set",
+            "note": "F06"
+          },
+          {
+            "code": "F06-LED",
+            "name": "Verlichting en stang",
+            "spec": "5× 820 mm black diffuser channels + 24V COB + 60W PSU + Ø16 rod + 8× hooks",
+            "size": "24V 2700K",
+            "qty": "1 kit",
+            "note": "F06"
+          },
+          {
+            "code": "F08-A",
+            "name": "Voorste staanders",
+            "spec": "EU 4040 heavy black, Slot 8 (540+40 cube = 580 arm H)",
+            "size": "540.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-B",
+            "name": "Achterste staanders",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "940.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-C",
+            "name": "Zijrails",
+            "spec": "EU 4040 heavy black, Slot 8 (40+660+40 = 740 frame D)",
+            "size": "660.0 mm",
+            "qty": "4",
+            "note": "F08"
+          },
+          {
+            "code": "F08-D",
+            "name": "Dwarsbalken",
+            "spec": "EU 4040 heavy black (40+680+40 = 760 frame W. 830 w/ pads)",
+            "size": "680.0 mm",
+            "qty": "5",
+            "note": "F08"
+          },
+          {
+            "code": "F08-X",
+            "name": "Schuine schoren",
+            "spec": "2× 760 mm + 4× 340 mm (37.1°/52.9° miters) + 2× 4 mm X-plates",
+            "size": "EU 4040",
+            "qty": "1 set",
+            "note": "F08 Confirm diagonal lengths and end treatment on a full-size template before cutting."
+          },
+          {
+            "code": "F08-CONN",
+            "name": "Verbindingsset",
+            "spec": "4× 3-way cubes + 12× M8×25 CSK, 24× 90° gussets, 8× adjustable angle brackets, 80× M8 T-nuts, 72× M8×16",
+            "size": "4040 Slot-8",
+            "qty": "1 kit",
+            "note": "F08"
+          },
+          {
+            "code": "F08-CUSH",
+            "name": "Bekleding en riemen",
+            "spec": "Seat, backrest, 2× arm pads (black leather + 45D foam) + 4× D-ring plates + harness",
+            "size": "Complete set",
+            "qty": "1 set",
+            "note": "F08"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "F01",
+            "coords": "1240 × 560 × 540 mm",
+            "detail": "Knielbank met losse steunen"
+          },
+          {
+            "component": "F12",
+            "coords": "1100 × 840 × 920 mm",
+            "detail": "Laag frame met twee dwarsbalken"
+          },
+          {
+            "component": "F07",
+            "coords": "1440 × 1760 × 85 mm",
+            "detail": "X-frame voor wandmontage"
+          },
+          {
+            "component": "F06",
+            "coords": "900 × 420 × 2100 mm",
+            "detail": "Verlichte vitrinekast"
+          },
+          {
+            "component": "F08",
+            "coords": "830 × 820 × 1020 mm",
+            "detail": "Leren fauteuil"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "F01 · Hoekblokken",
+            "details": "Controleer de M8-schroefdraad aan de uiteinden voor de acht hoekblokken."
+          },
+          {
+            "step": 2,
+            "title": "F01 · Zijframes",
+            "details": "Schuif de 104 T-moeren in de profielen voordat u de zijframes sluit."
+          },
+          {
+            "step": 3,
+            "title": "F01 · Dwarsbalken",
+            "details": "Monteer zeven dwarsbalken en twee binnenrails. Vergelijk de diagonalen."
+          },
+          {
+            "step": 4,
+            "title": "F01 · Kussens",
+            "details": "Plaats de twee schuine steunen en vijf kussens. Controleer de middenopening van 160 mm."
+          }
+        ]
+      }
+    ],
+    "open_plans_intro": "Gratis open bouwtekeningen, 4040 aluminium zaaglijsten, boorcoördinaten en printbare montagehandleidingen van Frame & Tether onder CC BY-NC-SA 4.0."
   },
   "cs": {
     "products": {
       "sectioned-upholstered-bench": {
+        "subtitle": "Zakázková bondage lavice z extrudovaného hliníku a modulární BDSM fixační lavice",
+        "ref_size": "1680 × 480 × 500 mm (ilustrativní studiová reference; konečné rozměry stanoveny na schváleném výkresu)",
+        "custom_range": "Délka (A) 1350–2000 mm · Šířka podložky 420–580 mm · Výška hlavní podložky (B) 440–560 mm",
+        "profile_spec": "Zesílený extrudovaný hliník EU 4040 / 4080 6063-T5/T6 (stěna ≥ 2.2 mm), matně černě eloxovaný nebo práškově lakovaný",
+        "workflow": "Schválení 2D/3D výkresu uspořádání vícedílných podložek → odsouhlasení vzorků čalounění, popruhů a kování → obrábění rámu a vícedílné čalounění v Foshan → kontrola lícování a povrchové úpravy → neutrální expedice v plochém balení nebo v bedně",
         "lead": "Při pohledu shora vynikne typické uspořádání lavice na bondage. Černé popruhy vedou přes každý polštář, od širokého středu po dvě úzké boční opěrky.",
         "overview": "Mají přezky odrážet světlo, nebo splynout s popruhy? Nechte si v nabídce vyčíslit popruhy a kování zvlášť.",
         "story": "Zvažte prostor z dvou úhlů pohledu. Zvnitř, řada krátkých podložek dodává lavici rytmus, který může odpovídat rozdělení stěn nebo skříněk. Při pohledu zblízka vidíte mez mezi podložkami a úzký okraj kolem každé z nich. Změna počtu segmentů mění celkový dojem. Delší centrální podložka poskytuje oku místo odpočinku. Více kratších segmentů přivede do popředí více okrajů. Zakřivená lavice nabízí tišší alternativu, pokud je místnost již s výrazným vzorem.",
@@ -10534,6 +23859,11 @@ export default {
         ]
       },
       "arched-upholstered-bench": {
+        "subtitle": "Diskrétní zakázková hliníková spankingová lavice a ložnicová bondage lavice",
+        "ref_size": "1320 × 440 × 520 mm (ilustrativní studiová reference; konečné rozměry stanoveny na schváleném výkresu)",
+        "custom_range": "Délka (A) 1100–1600 mm · Šířka 380–520 mm · Výška oblouku (B) 440–580 mm",
+        "profile_spec": "Zesílený extrudovaný hliník EU 4040 6063-T5/T6 (stěna ≥ 2.0 mm), přírodní saténově eloxovaný nebo práškově lakovaný",
+        "workflow": "Schválení 2D/3D výkresu zakřivení → odsouhlasení vzorků povrchové úpravy a zakřiveného žebrovaného čalounění → CNC řezání profilů a čalounění v Foshan → rozměrová kontrola kvality → neutrální exportní expedice",
         "lead": "Oblouk lavice na spanking má proporce lavice k nohám postele. Červené prošití ladí s barvou provazu na bondage, který je vidět na vyobrazení ložnice.",
         "overview": "Pro nenápadnou lavici do ložnice zvažte černé prošití. V soukromé herně může lemování ladit s červenou barvou provazu nebo pout.",
         "story": "Postel okamžitě dodává místnosti dlouhou vodorovnou linii. Druhá, přímočará linie u nohy může učinit tyto dvě části, aby vypadaly jako jeden celek. Zde se potah odívá od vrcholu židle a končí těsně nad tenkou, světlou základnou. Malý stín mezi nimi umožňuje, aby každý materiál měl svůj vlastní obrys. Jemná linka potahové pásky následuje zakřivení na obou koncích. Jedná se o malou plochu, kde lze zavést barvu postele nebo závěsu, aniž by se opakovala v celé židli.",
@@ -10565,6 +23895,11 @@ export default {
         ]
       },
       "burgundy-upholstered-chair": {
+        "subtitle": "Diskrétní trůnní křeslo D/s a BDSM křeslo se skrytou zásuvkou na pouta",
+        "ref_size": "720 × 680 × 860 mm · Čistá šířka sedáku (A) 540 mm · Výška sedáku (B) 450 mm (ilustrativní reference)",
+        "custom_range": "Čistá šířka sedáku (A) 480–620 mm · Hloubka 620–760 mm · Výška sedáku (B) 410–490 mm · Světlá výška zásuvky na míru",
+        "profile_spec": "Přesný extrudovaný hliník EU 4040 6063-T5/T6 (stěna ≥ 2.0 mm), kartáčovaný stříbrný elox nebo zakázková tmavá úprava",
+        "workflow": "Schválení 2D/3D výkresu vůlí sedáku a zásuvky → odsouhlasení vzorků potahu a rámu → hliníkové spoje, osazení pojezdů a čalounění v Foshan → kontrola chodu a švů → neutrální expedice v bedně",
         "lead": "Vínový trůn pro vzájemně dohodnutý rituál dominance a submise. Po zavření mělké zásuvky zmizí pár polstrovaných pout pod sedákem.",
         "overview": "Sdělte nám rozměry pout nebo obojku včetně přezky. Podšívku zásuvky a potřebnou vůli navrhneme i bez fotografie vaší sbírky.",
         "story": "Židle začala s obvyklým problémem. Malý předmět, který by měl být u židle, se často ocitne na blízkém stole. Škála pod sedadlem ho udržuje v rámci prostoru židle. Zepředu je vidět tenká hliníková lišta, která sleduje spodní okraj polstrování. Otevření skříně odhaluje vnitřní výplň, která má barvu podobnou sedáku. Udržování této lišty tenkou, umožňuje více prostoru pro potah, ale zároveň omezuje, co se do ní dá uložit. Tento kompromis by bylo vhodné prozkoumat včas.",
@@ -10596,6 +23931,11 @@ export default {
         ]
       },
       "inset-cushion-stool": {
+        "subtitle": "Diskrétní zakázková hliníková queeningová stolička a toaletní stolička s vyjímatelným sedákem",
+        "ref_size": "460 × 460 × 470 mm · Středová vložka Ø 240 mm (ilustrativní studiová reference)",
+        "custom_range": "Šířka čtvercové horní plochy (A) 400–540 mm · Výška osazení (B) 410–510 mm · Otvor Ø 190–280 mm",
+        "profile_spec": "Extrudovaný hliník EU 3030 / 4040 6063-T5/T6 (stěna ≥ 2.0 mm), saténově stříbrný elox nebo zakázkové práškové lakování",
+        "workflow": "Schválení 2D/3D výkresu horní plochy a otvoru → odsouhlasení vzorků ohýbaného švu a pěny → montáž rámu a přesné čalounění vložky v Foshan → kontrola lícovací tolerance zátky → neutrální expedice v kartonu",
         "lead": "S vloženým polštářem připomíná stoličku k toaletnímu stolku. Po vyjmutí kulatého sedáku se objeví otvor s čalouněným okrajem typický pro stoličku na queening.",
         "overview": "Stejné čalounění pomůže vložku skrýt. Kontrastní poutko může mít barvu oblíbeného obojku.",
         "story": "Rozdíl mezi kruhem a čtvercem je nejvíce patrný, když je židle viděna z nadhle, z dálky. Zevnitř místnosti je patrná tloušťka potahového materiálu a množství vystupujícího hliníku. Proto je tato židle vhodná pro návrh ve dvou pohledech. Podobný vložný díl umožňuje, aby se čtvercový obrys výrazně vynikl. Jiná barva upoutá pozornost k středu. Stejný lištový materiál může být použit pro obě tvary, a tak přenést detaily z nočníky do mnohem menšího kusu nábytku.",
@@ -10625,6 +23965,11 @@ export default {
         ]
       },
       "canopy-bed": {
+        "subtitle": "Zakázková hliníková bondage postel s nebesy a čtyřsloupková BDSM fixační postel",
+        "ref_size": "2160 × 1720 × 2120 mm · Navrženo kolem referenční matrace 1600 × 2000 mm (ilustrativní vizualizace)",
+        "custom_range": "Vnější šířka (A) 1520–2160 mm · Délka 2020–2320 mm · Výška nebes (B) 1950–2350 mm (rozebíratelné podélníky pro přepravu výtahem)",
+        "profile_spec": "Zesílený extrudovaný hliník EU 4080 / 8080 6063-T5/T6 (stěna ≥ 2.5–3.0 mm), matně černě eloxovaný (bez deklarované nosnosti pro zavěšení)",
+        "workflow": "Schválení 3D výkresu matrace a prostorových vůlí → kontrola eloxované úpravy a kování → CNC obrábění dlouhých profilů a zkušební sestavení nasucho v Foshan → kontrola spojů a značení → neutrální rozebraná expedice v bedně",
         "lead": "Ode dveří si černých kroužků téměř nevšimnete. Při pohledu z polštáře dodávají rámu s nebesy charakter postele na bondage.",
         "overview": "Požádejte o nákres, na němž je vidět, které kroužky jsou ode dveří patrné. Vizualizace neudává nosnost ani nedokládá schválení pro zavěšení osob.",
         "story": "Konopí vytváří dojem, že místnost je vyšší, i když je horní rámeček zcela otevřený. Sloupek, který následuje horní okenní rámu, může vytvořit pocit, že postel je propojena s architekturou. Nižší okraj může posteli v vysoké místnosti dát vlastní rozměry. Navržený design udržuje matraci blízko spodních okrajů a nechává boční strany otevřené. Před výběrem celkové výšky, porovnej pohled z vchodu s pohledem z polštáře. Stejný sloupek může vypadat velmi odlišně z těchto dvou pozic.",
@@ -10653,6 +23998,11 @@ export default {
         ]
       },
       "freestanding-frame": {
+        "subtitle": "Volně stojící hliníkový bondage rám a modulární BDSM sling konstrukce",
+        "ref_size": "2080 × 900 × 2140 mm (ilustrativní studiová reference; samostatné posouzení místa instalace a zatížení je nutné)",
+        "custom_range": "Šířka základny (A) 1650–2300 mm · Hloubka patek 800–1100 mm · Výška rámu (B) 1950–2350 mm",
+        "profile_spec": "Zesílený dvoudrážkový extrudovaný hliník EU 8080 6063-T5/T6 (stěna ≥ 3.0 mm) s vyztuženými patkami (před použitím je nutné odborné posouzení nosnosti)",
+        "workflow": "Dispozice místnosti a odborné technické posouzení → odsouhlasení specifikace povrchové úpravy, slingu a kování → obrábění těžkých profilů a kompletní zkušební montáž nasucho v Foshan → kontrola rozměrů a spojovacího materiálu → neutrální rozebraná exportní bedna",
         "lead": "Mezi dvěma smyčkami s přezkami visí tmavý sedák typu sling. Díky otevřenému rámu upoutá v soukromé BDSM herně pozornost na první pohled.",
         "overview": "Sedák, smyčky i rám vyžadují samostatné specifikace. Zamýšlené použití a limity zatížení musí písemně posoudit kvalifikovaný odborník.",
         "story": "Otevřený rám může vypadat malý, když stojí proti prázdné stěně, a mnohem větší, když je umístěn vedle dveří nebo pohovky. Prvek, který je nejčastěji přehlédnutý při pohledu zepředu, je základ. Jeho vystupující konce ovlivňují, jak lidé procházejí kolem dílu. Začínáme s plánem skutečného prostoru a pohledem, který směřuje na rám. Dívek společně pomáhá oddělit prostor, který nábytek zabírá, od prostoru, který by měl kolem něj zůstat volný. Poloha sedací části také ovlivňuje pohled do místnosti.",
@@ -10682,6 +24032,11 @@ export default {
         ]
       },
       "suspended-daybed": {
+        "subtitle": "Zakázkové zavěšené hliníkové BDSM lehátko a architektonický bondage lounge rám",
+        "ref_size": "2140 × 1060 × 2180 mm (ilustrativní interiérová reference; není certifikováno pro zavěšení osob)",
+        "custom_range": "Délka rámu (A) 1850–2300 mm · Šířka 900–1300 mm · Výška hřebene (B) 1950–2350 mm",
+        "profile_spec": "Zesílený extrudovaný hliník EU 6060 / 8080 6063-T5/T6 (stěna ≥ 2.5–3.0 mm), tmavě eloxovaný nebo architektonický práškový lak",
+        "workflow": "Schválení výkresu vnitřní světlosti a podmínek instalace → odsouhlasení interiérového/UV čalounění a řetězového kování → pokosové obrábění štítů, zkušební sestavení nasucho a dvoudílné čalounění v Foshan → výstupní kontrola před expedicí → neutrální rozebraná bedna",
         "lead": "Nad spodní matrací visí na tenkých řetízcích červený panel. Kontrast napjatého kovu a měkkého čalounění vnáší do BDSM apartmá motiv zavěšení.",
         "overview": "Řetízky mohou vyniknout nebo splynout s rámem. Z obrázku nelze usuzovat, že je nábytek vhodný pro zavěšení člověka.",
         "story": "Svažený tvar vytváří jasný střed i když postel není proti stěně. Otevřené strany umožňují pohled do celého prostoru. Nad horní, čalouněné část, vytváří stín na spodní, takže změna barvy jedné z ploch ovlivňuje, jak celkový dojem vypadá. Jemnější látka na jedné úrovni může zvýraznit druhou. Před rozhodnutím, jak výrazný bude horní okraj, se díváme na místnost z jejího hlavního vstupu a z okolních sedací ploch.",
@@ -10712,6 +24067,11 @@ export default {
         ]
       },
       "red-top-low-table": {
+        "subtitle": "Diskrétní bondage konferenční stolek ze zakázkového extrudovaného hliníku",
+        "ref_size": "1200 × 640 × 380 mm (ilustrativní studiová reference; kroužky jsou designové prvky bez deklarované nosnosti)",
+        "custom_range": "Délka horní desky (A) 900–1500 mm · Hloubka 500–800 mm · Výška (B) 330–450 mm",
+        "profile_spec": "Rám ze zesíleného matně černě eloxovaného hliníku EU 4040 6063-T5/T6 se zapuštěnými úchyty kroužků pod příčníkem",
+        "workflow": "Schválení 2D/3D výkresu dosahu k pohovce a průchozího prostoru → odsouhlasení vzorků povrchu desky, profilu hrany a úpravy rámu → výroba rámu a lepení desky v Foshan → kontrola rovinnosti a povrchové úpravy → neutrální expedice v plochém balení nebo smontovaná v bedně",
         "lead": "Na červené desce stojí šálek kávy. Těsně pod hranou visí z kovových kroužků černá poutka, nenápadný odkaz na bondage v obývacím pokoji.",
         "overview": "Zeptejte se, jak bude kování vypadat při pohledu z pohovky. Kroužky a poutka ukazují návrh vzhledu a nemají uvedenou nosnost.",
         "story": "Nízký stůl je často vidět z výšky. To vytváří mnohem větší plochu pro barvy ve srovnání s úzkou poličkou nebo opěradlem. V tomto designu zaujme červená barva většinu prostoru z pohovky, zatímco otevřená základna umožňuje, aby koberec byl vidět i z celého místnosti. Tenká tmavá obrys pomáhá, aby se obě barvy spojily. Pro ověření efektu doma, položte kus papíru nebo látky podobné barvě a velikosti vedle pohovky.",
@@ -10741,6 +24101,11 @@ export default {
         ]
       },
       "full-length-storage-mirror": {
+        "subtitle": "Skryté BDSM úložné zrcadlo a diskrétní zrcadlová skříňka na postroje a pouta",
+        "ref_size": "620 × 460 × 1780 mm (ilustrativní studiová reference; konečné rozmístění zadních lišt stanoveno na výkresu)",
+        "custom_range": "Šířka 500–780 mm · Hloubka podstavy (A) 400–540 mm · Celková výška (B) 1650–1920 mm · Rozteč zadních lišt na míru",
+        "profile_spec": "Obvodový rám a základna proti převrácení z tmavě eloxovaného hliníku EU 4040 6063-T5/T6 se zrcadlovým sklem s bezpečnostní zadní fólií",
+        "workflow": "Schválení výkresu zorného úhlu a dosahu zadních lišt → potvrzení povrchové úpravy rámu a bezpečnostního podlepení skla → montáž rámu, osazení lišt a zkouška stability v Foshan → kontrola povrchu zrcadla a ochrany v bedně → neutrální expedice v dřevěné bedně",
         "lead": "Zepředu vysoké zrcadlo, zezadu místo na bondage postroj a ladící pouta. Když zrcadlo směřuje ke vchodu, doplňky nejsou ode dveří vidět.",
         "overview": "Stačí nám délka zavěšeného postroje a rozměry prostoru pro pouta. Podle těchto údajů navrhneme rozmístění tyčí.",
         "story": "Zrcadlo může zakrýt kolej pro osobu stojící přímo před ním, a zároveň umožnit vidět stejnou kolej z dveří. Poloha zrcadla je stejně důležitá jako design zadní strany. Představte si, že přicházíte do místnosti, procházíte kolem zrcadla a obracíte se směrem k skříňce. Každá poloha nabízí jiný pohled na úložný prostor. Posunutí zrcadla od stěny může usnadnit přístup k kolejím. Jemné otočení zrcadla pak může změnit, co návštěva vidí ve zrcadle.",
@@ -10772,6 +24137,11 @@ export default {
         ]
       },
       "tabletop-brass-bell": {
+        "subtitle": "Zakázkový mosazný rituální zvonek D/s a BDSM servisní zvonek na hliníkovém stojanu",
+        "ref_size": "220 × 120 × 260 mm (ilustrativní studiová reference; samostatně nebo jako součást vybavení místnosti)",
+        "custom_range": "Šířka stojanu (A) 180–280 mm · Hloubka 100–150 mm · Celková výška (B) 220–320 mm · Tahací řemínek na míru",
+        "profile_spec": "Kompaktní stojan z tmavě eloxovaného extrudovaného hliníku EU 2020 / 3030 6063-T5 s obráběným/litým mosazným zvonkem",
+        "workflow": "Potvrzení proporcí a povrchové úpravy → kontrola vzorků povrchu mosazi a tahacího řemínku → obrábění stojanu, povrchová úprava mosazi a zkouška zvuku zvonku → neutrální zásilka s ochrannou pěnovou výplní nebo konsolidovaná expedice v bedně",
         "lead": "Pro partnery, kteří sdílejí rituál služby v rámci D/s, může být jediné zazvonění smluveným signálem k zahájení. Mosaz zvonku ladí s kroužkem na obojku vedle něj.",
         "overview": "Poutko zvonku může mít barvu obojku nebo masky na oči. Řekněte nám, který detail má pro vás zvláštní význam.",
         "story": "Stojan vytváří volný prostor po obou stranách zvonu. V kontrastu s bledou stěnou, tmavé sloupky vytvářejí jasný obrys pro mosaz. Na tmavém nábytku se samotný zvon stává nejvýraznějším prvkem. Propojení jednoho odstínu s úchytkou dveří nebo rámem stolu může kous, a to bez opakování všech barev.",
@@ -10953,12 +24323,12 @@ export default {
         "Můžeme porovnat tento výraz, konce a roh pod stejným světlem?"
       ],
       "anodized_aluminum": [
-        "Anodizovaný hliník",
+        "Eloxovaný hliník",
         "Kov zůstává viditelné pod povrchovou úpravou. Porovnej směr štěbi a přijatelnou variabilitu mezi sousedními dílky.",
         "Mohou sousední části být posuzovány společně na základě jedné podepsané reference?"
       ],
       "powder_coated_aluminum": [
-        "Aluminium s práškovým lakem",
+        "Práškově lakovaný hliník",
         "Povrchová úprava může zajistit jednotnější barvu. Uveďte zvlášť lesk a strukturu povrchu, zejména v místech spojů a prohlubní.",
         "Ukazuje vzorek skutečnou texturu na okraji a na rovnou plochu?"
       ],
@@ -11187,6 +24557,46 @@ export default {
         "summary": "Použijte nácvik-host a praktický seznam požadavků výrobce nábytku naplánovat diskrétní vlastní lavice, která funguje, když někdo dorazí dříve nebo zůstane déle.",
         "path": "/blog/discreet-custom-bench-guest-room",
         "cover": "/static/journal/discreet-custom-bench-guest-room.webp"
+      },
+      {
+        "slug": "aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "title": "Extrudovaný hliník vs. svařovaná ocel vs. masivní dřevo pro zakázkový BDSM nábytek",
+        "group": "materials",
+        "summary": "Porovnejte extrudované hliníkové profily, svařovanou konstrukční ocel a masivní tvrdé dřevo z hlediska hmotnosti, odolnosti proti korozi, modularity, plochého balení při přepravě a opravitelnosti dříve, než objednáte zakázkový BDSM nábytek.",
+        "path": "/blog/aluminum-vs-steel-vs-wood-bdsm-furniture",
+        "cover": "/static/journal/aluminum-vs-steel-vs-wood-bdsm-furniture.webp"
+      },
+      {
+        "slug": "discreet-hidden-bdsm-furniture-apartments",
+        "title": "Diskrétní zakázkový BDSM nábytek do bytů skrytý přímo na očích",
+        "group": "personal",
+        "summary": "Jak navrhnout diskrétní dvouúčelové BDSM lavice, křesla, stoličky pro queening, zrcadla a postele s nebesy, které v moderních bytech a sdílených domácnostech obstojí při pohledu ze dveří.",
+        "path": "/blog/discreet-hidden-bdsm-furniture-apartments",
+        "cover": "/static/journal/discreet-hidden-bdsm-furniture-apartments.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-shipping-cbm-access-guide",
+        "title": "Průvodce přepravou, bedněním, objemem CBM a přístupností doručení zakázkového BDSM nábytku",
+        "group": "professional",
+        "summary": "Zjistěte, jak vypočítat přepravní objem (CBM), porovnat leteckou a námořní přepravu, zkontrolovat průchodnost dveří a výtahů a připravit diskrétní mezinárodní doručení zakázkového hliníkového nábytku.",
+        "path": "/blog/custom-bdsm-furniture-shipping-cbm-access-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-shipping-cbm-access-guide.webp"
+      },
+      {
+        "slug": "commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "title": "Specifikační příručka BDSM nábytku pro komerční herny, studia a butikové hotely",
+        "group": "professional",
+        "summary": "Technická nákupní a specifikační příručka pro interiérové designéry, butikové hotely, fotografická studia a komerční prostory objednávající odolný a snadno čistitelný zakázkový hliníkový BDSM nábytek.",
+        "path": "/blog/commercial-dungeon-studio-hotel-furniture-spec-guide",
+        "cover": "/static/journal/commercial-dungeon-studio-hotel-furniture-spec-guide.webp"
+      },
+      {
+        "slug": "custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "title": "Rozpis nákladů zakázkového BDSM nábytku: materiály, konstrukce, exportní bednění a průvodce porovnáním nabídek",
+        "group": "professional",
+        "summary": "Zjistěte, co skutečně určuje cenu zakázkového BDSM nábytku z extrudovaného hliníku — od profilů 4040 vs. 8080, eloxování, čalounění a vzorkování až po exportní bednění ISPM-15, přepravní objem CBM a porovnání nabídek za srovnatelných podmínek.",
+        "path": "/blog/custom-bdsm-furniture-cost-breakdown-quote-guide",
+        "cover": "/static/journal/custom-bdsm-furniture-cost-breakdown-quote-guide.webp"
       }
     ],
     "groups": {
@@ -11236,7 +24646,7 @@ export default {
         "title": "Mezinárodní přeprava",
         "details": [
           "K mezinárodním zásilkám přikládáme přesné celní doklady podle příslušných požadavků na dovoz a vývoz.",
-          "Uvádíme skutečně přepravované zboží. Celní odbavení, clo a daně zajišťujete vy."
+          "Zboží uvádíme pravdivě. V písemné nabídce je uvedeno, kdo zajišťuje odbavení a platí clo a daně."
         ]
       },
       "support": {
@@ -11291,9 +24701,13 @@ export default {
         "Transport a místní kontrola probíhají po odeslání. V případě jakékoliv potíže nahlaste okamžitě, včetně referenčního čísla objednávky."
       ]
     },
-    "shipping": "Zajišťujeme pouze přepravu. Celní odbavení, úhradu cla a daní, vynesení dovnitř a instalaci zajišťujete vy.",
+    "shipping": "U standardní přepravy zajišťujete dovozní odbavení a platíte clo a daně vy. Na dostupných trasách nabízíme DDP, kdy odbavení, clo a dovozní daně hradíme my. Vykládka, vynesení a montáž se sjednávají zvlášť písemně.",
     "shipping_intro": "Prosím, zašlete nám své město, zemi, poštovní směrovací znak a množství. Zkontrolujeme dostupnost přepravce, rozměry balení, náklady na dopravu a místo předání před finalizací objednávky.",
     "shipping_steps": [
+      [
+        "Můžete dodat nábytek včetně cla a daní?",
+        "Nabídka DDP uvádí místo dodání, dohodu o dovozci a zahrnuté poplatky. Clo ani dovozní daně znovu nepřičítejte."
+      ],
       [
         "Vytvořte si seznam věcí, které budete s sebou brát.",
         "Ujistěte se, že zahrnete ochranné rohy, výplň a bedna. Požádejte o číslo každého balíku, vnější rozměry, celkovou váhu a počet. Použijte odhady pro plánování a potvrzené údaje o balení pro rezervaci."
@@ -11373,6 +24787,1022 @@ export default {
     },
     "blank": "Prázdný formulář PDF",
     "schedule": "Stáhnout tabulku",
-    "fit_advice": "Při navrhování radí našim designérům lékař z týmu."
+    "fit_advice": "Při navrhování radí našim designérům lékař z týmu.",
+    "open_plans": [
+      {
+        "id": "foldable-4040-stealth-bench",
+        "title": "Skládací skrytá lavice 4040",
+        "summary": "Otevřený plán #01: konstrukční specifikace, 26položkový kusovník (BOM) z hliníku 4040, milimetrové souřadnice otvorů a tisknutelný PDF montážní manuál pro skládací skrytou lavici (1200 x 560 x 480 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/foldable-4040-stealth-bench",
+        "markdown_path": "/open-plans/foldable-4040-stealth-bench.md",
+        "hero_image": "/static/open-plans/foldable-4040-stealth-bench/01-incline.webp",
+        "dimensions": "1200 x 560 x 480 mm (folded 175 mm)",
+        "backrest_angles": "0 / 15 / 30 / 45 deg",
+        "anchor_points": "8 x DIN 580 M8",
+        "bom_count": 26,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Stáhnout PDF konstrukční manuál",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Stáhnout Excel BOM (.xlsx)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Stáhnout CSV nářezový plán (.csv)",
+            "path": "/static/open-plans/foldable-4040-stealth-bench/foldable-4040-stealth-bench-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A1",
+            "name": "Hlavní podélné boční nosníky",
+            "spec": "4040 zesílený 6063-T5/T6 černě eloxovaný, stěna >= 2,2 mm",
+            "size": "1200",
+            "qty": "2",
+            "note": "Před zaslepením vložte do každého nosníku 18 ks T-matic M8"
+          },
+          {
+            "code": "A2",
+            "name": "Příčné nosníky hlavního rámu",
+            "spec": "4040 zesílený černě eloxovaný",
+            "size": "260",
+            "qty": "3",
+            "note": "Montáž na X = 60, 430, 1140 mm"
+          },
+          {
+            "code": "A3",
+            "name": "Zapuštěný středový nosič hřebene",
+            "spec": "2020 černě eloxovaný hliník",
+            "size": "670",
+            "qty": "1",
+            "note": "Zarovnaně se spodní hranou A1 mezi X = 430 a 1140 mm"
+          },
+          {
+            "code": "B1",
+            "name": "Široké protisklopné základové lišty",
+            "spec": "4040 zesílený černě eloxovaný",
+            "size": "560",
+            "qty": "2",
+            "note": "Přední a zadní podlahová základna pro příčnou stabilitu"
+          },
+          {
+            "code": "B2",
+            "name": "Svislé sloupky nohou",
+            "spec": "4040 zesílený černě eloxovaný",
+            "size": "300",
+            "qty": "4",
+            "note": "Osová rozteč 300 mm; horní konec se opírá pod A1"
+          },
+          {
+            "code": "B3",
+            "name": "Horní spojovací příčky portálu nohou",
+            "spec": "4040 zesílený černě eloxovaný",
+            "size": "260",
+            "qty": "2",
+            "note": "Montáž 40 mm pod horním koncem sloupků B2"
+          },
+          {
+            "code": "C1-BAR",
+            "name": "Přední tyč opěrky kotníků",
+            "spec": "Nerezová nebo černěná ocelová trubka Dia 25 x 2,0 mm",
+            "size": "420",
+            "qty": "1",
+            "note": "Odnímatelný přední válec montovaný ve výšce H = 180 mm"
+          },
+          {
+            "code": "C1-FOAM",
+            "name": "Pěnové válce opěrky kotníků NBR",
+            "spec": "Černá uzavřenobuněčná pěna NBR, ID 24 x OD 80 mm",
+            "size": "160",
+            "qty": "2",
+            "note": "Nasunout na vnější konce C1-BAR"
+          },
+          {
+            "code": "C2-RACK",
+            "name": "Zapuštěný ocelový hřeben se 3 zářezy",
+            "spec": "6 mm práškově lakovaná ocel, 3 sedla a 4 zuby",
+            "size": "340 x 36 x 6",
+            "qty": "1",
+            "note": "Vrcholy zubů zůstávají alespoň 20 mm pod horní hranou A1"
+          },
+          {
+            "code": "C2-ARM",
+            "name": "Dvoupásová vzpěra opěradla",
+            "spec": "Dva ploché ocelové pásy 20 x 4 mm s nerezovým čepem Dia 12 mm",
+            "size": "260",
+            "qty": "1",
+            "note": "Složená výška 16 mm s pojistným čepem s kroužkem"
+          },
+          {
+            "code": "C2-BRKT",
+            "name": "Vidlicový čepový držák opěradla",
+            "spec": "4 mm práškově lakovaný ocelový U-profil",
+            "size": "90 x 50 x 32",
+            "qty": "1",
+            "note": "Přišroubuje se k P1 na u = 360 mm, v = +/-18 mm"
+          },
+          {
+            "code": "D1",
+            "name": "Skládací diagonální zajišťovací vzpěry nohou",
+            "spec": "5 mm práškově lakovaná plochá ocel, rozteč děr 240,0 mm",
+            "size": "270 x 25 x 5",
+            "qty": "4",
+            "note": "Spodní čep na B2; horní hvězdicový knoflík na A1"
+          },
+          {
+            "code": "T1",
+            "name": "Skrytá úložná vana pod sedákem",
+            "spec": "1,5 mm práškově lakovaná ocelová nebo hliníková vana",
+            "size": "310 x 250 x 35",
+            "qty": "1",
+            "note": "Zavěšuje se v zadním poli pod magnetický sedák P2"
+          },
+          {
+            "code": "P1",
+            "name": "Sklopné polstrování opěradla",
+            "spec": "18 mm březová překližka, 50 mm pěna 45D, černá kůže",
+            "size": "720 x 340 x 68",
+            "qty": "1",
+            "note": "Před čalouněním namontujte zarážecí matice M6"
+          },
+          {
+            "code": "P2",
+            "name": "Odnímatelný magnetický sedák",
+            "spec": "18 mm březová překližka, 50 mm pěna 45D, černá kůže",
+            "size": "400 x 340 x 68",
+            "qty": "1",
+            "note": "Upevňuje se v rozsahu X = 20 až 420 mm čtyřmi magnety"
+          },
+          {
+            "code": "HW-CORN40",
+            "name": "4040 zesílené rohové úhelníky",
+            "spec": "Černě eloxovaný litý hliník se šrouby M8",
+            "size": "40 x 40",
+            "qty": "24",
+            "note": "12 pro hlavní rám a 12 pro portály nohou"
+          },
+          {
+            "code": "HW-CORN20",
+            "name": "2020 rohové úhelníky pro A3",
+            "spec": "Černě eloxované úhelníky 2020 se šrouby",
+            "size": "20 x 20",
+            "qty": "4",
+            "note": "Upevňuje nosič A3 k příčníkům A2"
+          },
+          {
+            "code": "HW-HINGE",
+            "name": "4040 zesílené skládací panty",
+            "spec": "Černé panty 4040 ze zinkové slitiny nebo oceli",
+            "size": "40 x 40",
+            "qty": "4",
+            "note": "Vnitřní hrany na X = 120 a X = 1080 mm"
+          },
+          {
+            "code": "HW-BACKH",
+            "name": "3palcové nerezové panty opěradla",
+            "spec": "Nerezová ocel 304, křídlo 3,0 mm, matně černá",
+            "size": "75 x 50 x 3",
+            "qty": "2",
+            "note": "Spojuje zadní hranu P1 s A2 na X = 440 mm"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "Prodloužené T-matice M8 do drážky",
+            "spec": "20 mm posuvné matice z uhlíkové oceli pro drážku 8",
+            "size": "M8 x 20",
+            "qty": "52",
+            "note": "36 předem vloženo do nosníků A1 plus 16 pro nohy"
+          },
+          {
+            "code": "HW-KNOB",
+            "name": "Aretační hvězdicové knoflíky M8",
+            "spec": "Černý nylonový knoflík s nerezovým závitovým čepem M8 x 25",
+            "size": "M8 x 25",
+            "qty": "4",
+            "note": "Povolte o dvě otáčky pro sklopení nohou bez nářadí"
+          },
+          {
+            "code": "HW-BOLT",
+            "name": "Sada šroubů s vnitřním šestihranem pevnosti 8.8",
+            "spec": "Černěné šrouby ISO 4762 M8 a M6 s podložkami",
+            "size": "M8 / M6",
+            "qty": "1",
+            "note": "Obsahuje čtyři pojistné matice M8 a čepová pouzdra"
+          },
+          {
+            "code": "HW-EYE",
+            "name": "Kované závěsné šrouby s okem M8",
+            "spec": "Nerezová ocel 304 DIN 580 s nylonovými podložkami",
+            "size": "M8",
+            "qty": "8",
+            "note": "Čtyři na nosnících A1 a čtyři na koncích patek B1"
+          },
+          {
+            "code": "HW-MAG",
+            "name": "Zápustné neodymové magnety",
+            "spec": "Magnety N52 Dia 20 x 4 mm s protikusovými podložkami",
+            "size": "20 x 4",
+            "qty": "4",
+            "note": "Drží sedák P2 bez viditelných západek"
+          },
+          {
+            "code": "HW-FOOT",
+            "name": "Kloubové gumové vyrovnávací patky",
+            "spec": "Závitový dřík M8 s gumovou podložkou Dia 40 mm",
+            "size": "M8 x 40",
+            "qty": "4",
+            "note": "Namontovat pod konce B1 na L = 40 a 520 mm"
+          },
+          {
+            "code": "HW-TRIM",
+            "name": "Krytky drážek a koncové záslepky 4040",
+            "spec": "6 m černé 8 mm PVC krycí lišty drážek a 10 koncových krytek",
+            "size": "40 x 40",
+            "qty": "1",
+            "note": "Zakryjte všechny drážky v dosahu pokožky a otevřené konce"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 60, 430, 1140 mm",
+            "detail": "Vnitřní drážka: příčníky A2 a rohové úhelníky"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 150, 350 mm",
+            "detail": "Vnitřní drážka: lemy skryté úložné vany T1"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 120, 1080 mm",
+            "detail": "Spodní drážka: skládací panty nohou 4040 dovnitř"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 269.5, 930.5 mm",
+            "detail": "Vnější drážka: hvězdicové knoflíky D1 pro vzpěry 240,0 mm"
+          },
+          {
+            "component": "A1 (x2)",
+            "coords": "X = 300, 860 mm",
+            "detail": "Vnější drážka: horní šrouby s okem DIN 580 M8"
+          },
+          {
+            "component": "A3 + C2",
+            "coords": "X = 640, 740, 840 mm",
+            "detail": "Sedla zářezů pro 45, 30 a 15 stupňů; zapuštěno o 20 mm"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 130, 430 mm",
+            "detail": "Horní drážka: sloupky nohou B2 s roztečí středů 300 mm"
+          },
+          {
+            "component": "B1 (x2)",
+            "coords": "L = 35, 525 / 40, 520 mm",
+            "detail": "Horní drážka: spodní šrouby s okem M8; spodní drážka: gumové vyrovnávací patky"
+          },
+          {
+            "component": "B2 (x4)",
+            "coords": "H = 150 / 260 mm",
+            "detail": "Vnější drážka: spodní čep D1; vnitřní drážka: spojovací příčka B3"
+          },
+          {
+            "component": "Deska P1",
+            "coords": "u = 360, v = +/-18 mm",
+            "detail": "Čtyři zarážecí matice M6 pro vidlicový držák C2"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Předem vložte 18 T-matic M8 do každého nosníku A1",
+            "details": "Před montáží příčníků nebo koncových krytek zasuňte všech 18 prodloužených 20 mm T-matic M8 do každého nosníku A1 (8 do vnitřní, 4 do vnější, 4 do spodní, 2 do horní drážky) a přibližnou polohu zajistěte malířskou páskou."
+          },
+          {
+            "step": 2,
+            "title": "Sestavte hlavní obvodový rám a zapuštěný hřeben A3",
+            "details": "Přišroubujte nosníky A1 ke třem příčníkům A2 na X = 60, 430 a 1140 mm a zkontrolujte úhlopříčky v toleranci 1,5 mm. Usaďte nosič 2020 A3 zarovnaně se spodní hranou A1 a namontujte 6 mm ocelový hřeben."
+          },
+          {
+            "step": 3,
+            "title": "Sestavte oba 560 mm portály nohou",
+            "details": "Na každou 560 mm základovou lištu B1 namontujte dva 300 mm sloupky B2 s osovou roztečí 300 mm, přidejte spojovací příčky B3 40 mm pod horní hranou a namontujte vyrovnávací patky a spodní šrouby s okem."
+          },
+          {
+            "step": 4,
+            "title": "Namontujte skládací panty a 45stupňové zajišťovací vzpěry D1",
+            "details": "Připevněte čtyři skládací panty 4040 na X = 120 a X = 1080 mm, nalepte 1 mm silikonové podložky na horní konce B2, opřete sloupky celou plochou pod A1 a zajistěte čtyři 240,0 mm vzpěry D1 hvězdicovými knoflíky."
+          },
+          {
+            "step": 5,
+            "title": "Namontujte T-matice opěradla, panty a dvoupásovou vzpěru",
+            "details": "Před čalouněním zalisujte zarážecí matice M6 do překližky P1. Namontujte dva 3palcové panty na A2 v poloze X = 440 mm, přišroubujte vidlici C2 a dvoupásové rameno, vložte vanu T1 a usaďte magnetický sedák P2."
+          },
+          {
+            "step": 6,
+            "title": "Dokončete opěrkou kotníků, kotvicími šrouby a bezpečnostními lištami",
+            "details": "Připevněte odnímatelný pěnový válec C1 ve výšce H = 180 mm, dotáhněte všech osm šroubů s okem M8 alespoň 10 mm hluboko s nylonovými podložkami, zatlačte 8 mm PVC krytky do odkrytých drážek a nacvakněte všech 10 koncových krytek."
+          }
+        ]
+      },
+      {
+        "id": "8080-9-ring-portal-gantry",
+        "title": "Portálový rám 8080 s 9 oky",
+        "summary": "Otevřený plán #02: specifikace stavby, 16položkový kusovník hliníku EU 8080, nářezový plán pro 2 x 6000 mm tyče, milimetrové souřadnice pokosů a drážek a tisknutelný montážní návod v PDF pro portálový rám s 9 oky (2080 x 833.1 x 2140 mm).",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/8080-9-ring-portal-gantry",
+        "markdown_path": "/open-plans/8080-9-ring-portal-gantry.md",
+        "hero_image": "/static/open-plans/8080-9-ring-portal-gantry/01-living-room.webp",
+        "dimensions": "2080 x 833.1 x 2140 mm (2144 mm w/ 4 mm caps)",
+        "clear_opening": "1920 x 2060 mm",
+        "anchor_points": "9 x DIN 580 M8 (Slot 10 may use M10)",
+        "bom_count": 16,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Stáhnout PDF konstrukční manuál",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Stáhnout Excel BOM (.xlsx)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Stáhnout CSV nářezový plán (.csv)",
+            "path": "/static/open-plans/8080-9-ring-portal-gantry/8080-9-ring-portal-gantry-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "A",
+            "name": "Horní nosník",
+            "spec": "EU 8080 zesílený 6063-T5/T6 černě eloxovaný, stěna >= 3.0 mm, Slot 8",
+            "size": "1920.0",
+            "qty": "1",
+            "note": "Kolmé řezy 90 stupňů (+/-0.5 mm); předem vložit 17 T-matic"
+          },
+          {
+            "code": "B",
+            "name": "Svislé stojky",
+            "spec": "EU 8080 zesílený 6063-T5/T6 černě eloxovaný, Slot 8",
+            "size": "2060.0",
+            "qty": "2",
+            "note": "Kolmé řezy 90 stupňů (+/-0.5 mm); předem vložit 20 T-matic na stojku"
+          },
+          {
+            "code": "C",
+            "name": "Základnové patky",
+            "spec": "EU 8080 zesílený 6063-T5/T6 černě eloxovaný, Slot 8",
+            "size": "833.1",
+            "qty": "2",
+            "note": "Kolmé řezy 90 stupňů; lícují se špičkami E; 12 T-matic na patku"
+          },
+          {
+            "code": "D",
+            "name": "Horní šikmé vzpěry",
+            "spec": "EU 8080 zesílený 6063-T5/T6 černě eloxovaný, Slot 8",
+            "size": "652.1 L / 492.1 S",
+            "qty": "2",
+            "note": "Zrcadlově 45 stupňů (+/-0.2 deg); odvěsna 348.0 mm; 4 T-matice na kus"
+          },
+          {
+            "code": "E",
+            "name": "Spodní šikmé vzpěry",
+            "spec": "EU 8080 zesílený 6063-T5/T6 černě eloxovaný, Slot 8",
+            "size": "532.5 L / 372.5 S",
+            "qty": "4",
+            "note": "Zrcadlově 45 stupňů (+/-0.2 deg); odvěsna 263.4 mm; 4 T-matice na kus"
+          },
+          {
+            "code": "F",
+            "name": "90stupňové dvoudrážkové úhelníky",
+            "spec": "Černý litý hliníkový úhelník s 8 otvory, rozteč 40 mm, výstupky Slot 8",
+            "size": "80 x 80 x 78",
+            "qty": "6",
+            "note": "2 nahoře + 4 dole; 8 šroubů na kus (celkem 48); příruba 9 až 11 mm"
+          },
+          {
+            "code": "G",
+            "name": "45stupňové ostroúhlé úhelníky",
+            "spec": "8080 45stupňový úhelník se 4 otvory (nebo 24 x 4040 45stupňový se 2 otvory v páru)",
+            "size": "85 x 85 x 78",
+            "qty": "12",
+            "note": "12 ostrých rohů; 4 šrouby na roh (celkem 48); šroub >= 55 mm od špičky"
+          },
+          {
+            "code": "H1",
+            "name": "Šrouby pro 90stupňové úhelníky",
+            "spec": "Černý šroub s válcovou hlavou a vnitřním šestihranem ISO 4762 třídy 10.9/8.8",
+            "size": "M8 x 20",
+            "qty": "48",
+            "note": "Pro lité příruby F 9 až 11 mm; přesah <= 11.0 mm"
+          },
+          {
+            "code": "H2",
+            "name": "Šrouby pro 45stupňové úhelníky",
+            "spec": "Černý šroub s válcovou hlavou a vnitřním šestihranem ISO 4762 třídy 10.9/8.8",
+            "size": "M8 x 16",
+            "qty": "48",
+            "note": "Pro extrudované příruby G 6 až 8 mm; zabraňuje dosednutí na dno drážky"
+          },
+          {
+            "code": "H3",
+            "name": "Sady podložek pro úhelníky",
+            "spec": "Černěná uhlíková ocel: plochá podložka DIN 125 + pružná podložka DIN 127",
+            "size": "M8 (OD16 x 1.6)",
+            "qty": "96",
+            "note": "Jedna plochá podložka a jedna pružná podložka na každý šroub úhelníku"
+          },
+          {
+            "code": "N1",
+            "name": "Zesílené zasouvací T-matice",
+            "spec": "Prodloužená zasouvací T-matice z uhlíkové oceli, 20 až 22 mm, Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "105",
+            "note": "96 pro úhelníky + 9 pro oka = přesně 105 (objednejte 115 do rezervy)"
+          },
+          {
+            "code": "J1",
+            "name": "Kované šrouby s okem",
+            "spec": "Kovaný uzavřený šroub s okem DIN 580 z nerezové oceli 304 (pro Slot 10 lze použít M10)",
+            "size": "M8 x 16-18",
+            "qty": "9",
+            "note": "5 nahoře + 4 na stojkách; zašroubování >= 10 mm; žádné ohýbané drátěné kroužky"
+          },
+          {
+            "code": "J2",
+            "name": "Velkoplošné podložky",
+            "spec": "Zesílená velkoplošná podložka DIN 9021 z nerezové oceli 304",
+            "size": "M8 (OD24 x 2.0)",
+            "qty": "9",
+            "note": "Překlenuje okraje 8.2 mm drážky pro rozložení zatížení a ochranu povrchové úpravy"
+          },
+          {
+            "code": "J3",
+            "name": "Sada vymezovacích podložek",
+            "spec": "Přesné vymezovací podložky z nerezové oceli 304 (18 x 0.5 mm + 18 x 1.0 mm)",
+            "size": "M8 (OD18)",
+            "qty": "1 set",
+            "note": "Orientuje všech 9 šroubů s okem přesně svisle při plném utahovacím momentu"
+          },
+          {
+            "code": "K",
+            "name": "Čtvercové koncovky 8080",
+            "spec": "Černá narážecí nylonová koncovka PA66 s přírubou 4.0 mm, Slot 8",
+            "size": "80 x 80 x 4",
+            "qty": "6",
+            "note": "2 vrcholy stojek + 4 konce patek; nasadit jako poslední po všech T-maticích"
+          },
+          {
+            "code": "P",
+            "name": "Protiskluzové základnové podložky",
+            "spec": "Pryžový pás 70A EPDM/NBR se samolepicí vrstvou 3M",
+            "size": "825 x 76 x 3",
+            "qty": "2",
+            "note": "Spodní strana obou patek C; chrání podlahu a zvyšuje přilnavost"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "D · Horní vzpěra (x2)",
+            "coords": "Krátká 492.1 / Dlouhá 652.1 mm",
+            "detail": "Zrcadlové 45stupňové řezy; značka vnitřní odvěsny 348.0 mm; ponechává 997.8 mm volného rozpětí na A"
+          },
+          {
+            "component": "E · Patní vzpěra (x4)",
+            "coords": "Krátká 372.5 / Dlouhá 532.5 mm",
+            "detail": "Zrcadlové 45stupňové řezy; značka vnitřní odvěsny 263.4 mm; vnější špičky lícují s konci C"
+          },
+          {
+            "component": "Horní oka #1-#5",
+            "coords": "X = 192, 576, 960, 1344, 1728 mm",
+            "detail": "Přední horní drážka nosníku A (Z = 2120 mm); rovnoměrná rozteč 384 mm vystředěná na 960.0 mm"
+          },
+          {
+            "component": "Oka na stojkách (x4)",
+            "coords": "Z = 520, 1695 mm od podlahy",
+            "detail": "Přední vnitřní drážka stojek B (440 / 1615 mm nad horní plochou C); 63.5 mm mezera nad špičkou E"
+          },
+          {
+            "component": "A · Předvložení T-matic (17)",
+            "coords": "Spodní 6+6 / Přední horní 5",
+            "detail": "Spodní drážky: L-Fx2, L-Gx1, R-Gx1, R-Fx2; přední horní drážka: 5 matic pro šrouby s okem"
+          },
+          {
+            "component": "B · Předvložení T-matic (40)",
+            "coords": "20 na stojku (6+6+3+5)",
+            "detail": "Přední vnitřní drážka zdola nahoru MUSÍ mít pořadí Fx2 -> Gx1 -> Dolní oko -> Horní oko"
+          },
+          {
+            "component": "C · Předvložení T-matic (24)",
+            "coords": "12 na patku (6 na horní drážku)",
+            "detail": "Horní drážky zepředu dozadu: Přední Gx1, Přední Fx2, Zadní Fx2, Zadní Gx1"
+          },
+          {
+            "component": "D & E · Předvložení T-matic (24)",
+            "coords": "4 na vzpěru (2 na drážku krátké strany)",
+            "detail": "Jedna T-matice na každém 45stupňovém konci pro ostroúhlý úhelník G; šroub >= 55 mm od vrcholu"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "Zkušební řez odřezku a kontrola hloubky šroubů",
+            "details": "Odřízněte jeden 90stupňový blok a jeden 45stupňový vzorek ze zbytkového konce ~938 mm tyče #2. Zkušebně utáhněte F šrouby M8 x 20 a G šrouby M8 x 16, abyste ověřili nulové kývání, žádné otlaky na dně drážky a volný přístup pro 6 mm imbusový klíč před sériovým řezáním D a E."
+          },
+          {
+            "step": 2,
+            "title": "Předem vložit všech 105 zasouvacích T-matic",
+            "details": "Zasuňte všech 105 zesílených T-matic 20 až 22 mm do příslušných drážek a zajistěte malířskou páskou. Dvakrát zkontrolujte, zda přední vnitřní drážka obou stojek B jde zdola nahoru v pořadí Fx2 -> Gx1 -> Dolní oko -> Horní oko."
+          },
+          {
+            "step": 3,
+            "title": "Sestavit vleže horní portál a horní vzpěry D",
+            "details": "Podepřete obě stojky B lícem nahoru na čtyřech vyrovnaných podložkách při vnitřní šířce 1920 mm (vnější 2080 mm), vložte nosník A lícovaně a nasaďte 2 x F. Srovnejte úhlopříčky v toleranci 1.5 mm, vyznačte vnitřní odvěsny 348.0 mm, usaďte 2 x D pomocí 4 x G, utáhněte střídavě všech 32 horních šroubů (18 až 22 N.m) a udělejte kontrolní rysky."
+          },
+          {
+            "step": 4,
+            "title": "Ustavení patek C a řízené vztyčení ve dvou osobách",
+            "details": "Nalepte 3 mm EPDM podložky pod obě patky C, orýsujte 80 mm značky dosednutí stojek ve středu (416.55 +/- 40 mm) a vyrovnejte C rovnoběžně s osovou roztečí 2000.0 mm. Ve dvou osobách zvedněte horní portál (~39 kg) na patky C, přidejte dočasné vzpěry proti převrácení a lehce dotáhněte 4 x F."
+          },
+          {
+            "step": 5,
+            "title": "Nainstalovat 4 x patní vzpěry E a dotáhnout základnu na konečný moment",
+            "details": "Vyznačte 263.4 mm směrem nahoru na přední a zadní straně stojek a podél horních ploch C. Usaďte všechny 4 x vzpěry E (spodní špičky dlouhé hrany lícují s konci C) pomocí 8 x G. Ověřte svislost v toleranci 1.5 mm/m a nulové kývání patek, střídavě utáhněte všech 64 šroubů základny na moment, udělejte kontrolní rysky a odstraňte podpěry."
+          },
+          {
+            "step": 6,
+            "title": "Orientovat 9 šroubů s okem a narazit 6 koncovek",
+            "details": "Vystřeďte Horní oko #3 na X = 960.0 mm, rozmístěte #1/#2/#4/#5 s roztečí 384 mm a nastavte oka na stojkách na Z = 520 a 1695 mm. Použijte velkoplošné podložky OD24 x 2.0 mm a vymezovací podložky 0.5 a 1.0 mm tak, aby se každé oko zajistilo svisle při plném utažení (>= 10 mm závitu v záběru). Nakonec naražte všech 6 koncovek."
+          }
+        ]
+      },
+      {
+        "id": "five-piece-aluminum-suite",
+        "title": "Sestava pěti kusů hliníkového nábytku",
+        "summary": "Klekací lavice a nízký rám stojí před nástěnným rámem X, vitrínou a koženým křeslem. Společný kusovník pěti kusů nábytku z černého hliníku má 47 položek. Obrázky jsou ilustrační. Před výrobou nechte odborně ověřit kotvení do stěny, stabilitu a zatížení. Nosnost není stanovena.",
+        "license": "CC BY-NC-SA 4.0",
+        "path": "/open-plans/five-piece-aluminum-suite",
+        "markdown_path": "/open-plans/five-piece-aluminum-suite.md",
+        "hero_image": "/static/open-plans/five-piece-aluminum-suite/01-main-hall.webp",
+        "dimensions": "F01 1240 × 560 × 540 mm / F12 1100 × 840 × 920 mm / F07 1440 × 1760 × 85 mm / F06 900 × 420 × 2100 mm / F08 830 × 820 × 1020 mm",
+        "bom_count": 47,
+        "downloads": [
+          {
+            "format": "pdf",
+            "label": "Stáhnout PDF konstrukční manuál",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-manual.pdf"
+          },
+          {
+            "format": "xlsx",
+            "label": "Stáhnout Excel BOM (.xlsx)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.xlsx"
+          },
+          {
+            "format": "csv",
+            "label": "Stáhnout CSV nářezový plán (.csv)",
+            "path": "/static/open-plans/five-piece-aluminum-suite/five-piece-aluminum-suite-bom.csv"
+          }
+        ],
+        "bom": [
+          {
+            "code": "F01-A",
+            "name": "Základní lišty",
+            "spec": "EU 4040 heavy black, wall ≥2.2 mm, Slot 8",
+            "size": "1160.0 mm",
+            "qty": "2",
+            "note": "F01 Continuous from front 40 mm cube to rear (40+1160 = 1200 mm)"
+          },
+          {
+            "code": "F01-B",
+            "name": "Lišty podložek",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "640.0 mm",
+            "qty": "4",
+            "note": "F01 Two outer and two inner rails, 140 mm apart, under the 200 mm pads."
+          },
+          {
+            "code": "F01-C",
+            "name": "Nohy",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "392.0 mm",
+            "qty": "4",
+            "note": "F01 40 + 392 + 40 = 472 mm. Add 68 mm upholstery for an overall height of 540 mm."
+          },
+          {
+            "code": "F01-D",
+            "name": "Přední sloupky",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "140.0 mm",
+            "qty": "2",
+            "note": "F01 Between front bottom & top 3-way cubes (40+140+40 = 220 mm)"
+          },
+          {
+            "code": "F01-E",
+            "name": "Boční lišty",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "440.0 mm",
+            "qty": "4",
+            "note": "F01 2 upper saddle side rails + 2 mid-height side tie rails"
+          },
+          {
+            "code": "F01-F",
+            "name": "Příčníky",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "480.0 mm",
+            "qty": "7",
+            "note": "F01 4 floor + 1 front-top + 2 top saddle (40+480+40 = 560.0 mm wide)"
+          },
+          {
+            "code": "F01-K",
+            "name": "Šikmé podpěry",
+            "spec": "EU 4040 black, 45° mitered lower end",
+            "size": "240.0 mm",
+            "qty": "2",
+            "note": "F01 45° risers from mid cross-frame up to angled knee bolsters"
+          },
+          {
+            "code": "CONN-3WAY",
+            "name": "Rohové kostky",
+            "spec": "Die-cast black aluminum 40×40×40 mm + cover cap",
+            "size": "40×40×40 mm",
+            "qty": "8",
+            "note": "F01 4 front corners + 4 top saddle corners (M8 end-tap core bores)"
+          },
+          {
+            "code": "CONN-XPLT",
+            "name": "Křížové desky",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Outer mid-height 4-way junctions (F01-B × F01-C × F01-E)"
+          },
+          {
+            "code": "CONN-TPLT",
+            "name": "Desky T",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×80×6 mm",
+            "qty": "4",
+            "note": "F01 2× rear-mid T-joints + 2× lower-mid leg-to-base T-joints"
+          },
+          {
+            "code": "CONN-LPLT",
+            "name": "Desky L",
+            "spec": "6 mm black anodized aluminum/steel, 40 mm pitch",
+            "size": "120×120×6 mm",
+            "qty": "2",
+            "note": "F01 Rear-bottom corners locking rear F01-C onto continuous F01-A"
+          },
+          {
+            "code": "CONN-GUS90",
+            "name": "Výztuhy",
+            "spec": "Die-cast black aluminum w/ Slot-8 tabs",
+            "size": "40×40×38 mm",
+            "qty": "28",
+            "note": "F01 20 for crossbars/frame + 8 for the 2 inner shin rails F01-B"
+          },
+          {
+            "code": "CONN-GUS45",
+            "name": "Úhelníky",
+            "spec": "Extruded black 4040 45° bracket",
+            "size": "45° · 4040",
+            "qty": "4",
+            "note": "F01 Base of both F01-K knee-bolster struts (2 per strut)"
+          },
+          {
+            "code": "HW-TNUT",
+            "name": "T-matice",
+            "spec": "20 mm carbon steel slide-in T-nut, EU Slot 8",
+            "size": "M8 · Slot 8",
+            "qty": "104 (115)",
+            "note": "F01 10 X-plt + 20 T-plt + 10 L-plt + 56 gussets + 8 45° = 104 exact Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-16",
+            "name": "Imbusové šrouby",
+            "spec": "ISO 4762 Grade 10.9 black oxide + DIN 125 washers",
+            "size": "M8 × 16",
+            "qty": "104 (115)",
+            "note": "F01 Confirm bolt engagement with the actual plate and slot stack before ordering. Use 104, allow 115 for purchasing."
+          },
+          {
+            "code": "HW-M8-CSK",
+            "name": "Zápustné šrouby",
+            "spec": "ISO 10642 black countersunk M8×25",
+            "size": "M8 × 25 CSK",
+            "qty": "24",
+            "note": "F01 3 bolts per 3-way cube (tap profile center bores M8×25 deep)"
+          },
+          {
+            "code": "F01-P1",
+            "name": "Sedlový polštář",
+            "spec": "18 mm ply + 50 mm 50D foam + black leather + red piping",
+            "size": "560×540×68 mm",
+            "qty": "1",
+            "note": "F01 Bolts to top saddle rails via 6× M6×25 + M6 pronged T-nuts"
+          },
+          {
+            "code": "F01-P2",
+            "name": "Holenní opěrky",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather + red piping",
+            "size": "640×200×68 mm",
+            "qty": "2",
+            "note": "F01 Dual-rail support (160 mm center gap). 8× M6×25 + pronged nuts"
+          },
+          {
+            "code": "F01-P3",
+            "name": "Kolenní opěrky",
+            "spec": "18 mm ply + 45 mm 45D foam + black leather + red piping",
+            "size": "240×180×63 mm",
+            "qty": "2",
+            "note": "F01 Bolts to F01-K top ends via 40×80 L-plates + M6 pronged nuts"
+          },
+          {
+            "code": "F12-A",
+            "name": "Základní lišty",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1100 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-B",
+            "name": "Příčníky",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "760 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-C",
+            "name": "Sloupky",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "880 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-D",
+            "name": "Lišty podložek",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "1020 mm",
+            "qty": "2",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PLT",
+            "name": "Desky L",
+            "spec": "Black steel/alu, bolts centered on T-slot",
+            "size": "120×120×6 mm",
+            "qty": "4",
+            "note": "F12"
+          },
+          {
+            "code": "F12-GUS",
+            "name": "Výztuhy",
+            "spec": "Die-cast black aluminum, Slot 8",
+            "size": "40×40×38 mm",
+            "qty": "16",
+            "note": "F12"
+          },
+          {
+            "code": "F12-PAD",
+            "name": "Podložka lavice",
+            "spec": "18 mm ply + 50 mm 45D foam + black leather",
+            "size": "920×320×68 mm",
+            "qty": "1",
+            "note": "F12"
+          },
+          {
+            "code": "F12-CUFF",
+            "name": "Kožené manžety",
+            "spec": "2× Ø110 mm + 2× Ø65 mm + OD24 washers",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F12"
+          },
+          {
+            "code": "F12-HW",
+            "name": "Sada kování",
+            "spec": "62 exact (order 70) M8 T-nuts, 52 exact (order 60) M8×16, 6× M6×25+pronged nuts, 6× caps, 6× feet",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F12 Confirm the hardware count against the final joint layout before purchase."
+          },
+          {
+            "code": "F07-A",
+            "name": "Úhlopříčný nosník",
+            "spec": "EU 4080 heavy black, Slot 8",
+            "size": "2150.0 mm",
+            "qty": "1",
+            "note": "F07"
+          },
+          {
+            "code": "F07-B",
+            "name": "Dělená ramena",
+            "spec": "EU 4080 heavy black, Slot 8 (tucked under hub plates)",
+            "size": "1020.0 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HUB",
+            "name": "Středové desky",
+            "spec": "6 mm black steel (front + back pair)",
+            "size": "220×220×6 mm",
+            "qty": "2",
+            "note": "F07"
+          },
+          {
+            "code": "F07-PLT",
+            "name": "Nástěnné desky",
+            "spec": "8 mm black steel, 4× Ø11 mm holes",
+            "size": "180×180×8 mm",
+            "qty": "4",
+            "note": "F07"
+          },
+          {
+            "code": "F07-CUFF",
+            "name": "Kožené manžety",
+            "spec": "4× leather cuffs w/ buckles & D-rings",
+            "size": "Set of 4",
+            "qty": "1 set",
+            "note": "F07"
+          },
+          {
+            "code": "F07-HW",
+            "name": "Sada kování",
+            "spec": "16× M10×80 anchors, 8× M8×65 Gr 10.9 + nyloc nuts, 16× M8×20, 16× M8 T-nuts, 4× 4080 caps",
+            "size": "Complete kit",
+            "qty": "1 kit",
+            "note": "F07 Reference only. Have the wall, fixings and hub reviewed for the intended loads."
+          },
+          {
+            "code": "F06-A",
+            "name": "Sloupky",
+            "spec": "EU 3030 black, Slot 8",
+            "size": "2040.0 mm",
+            "qty": "4",
+            "note": "F06"
+          },
+          {
+            "code": "F06-B",
+            "name": "Příčníky",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "840.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-C",
+            "name": "Boční lišty",
+            "spec": "EU 3030 black (6 levels × 2)",
+            "size": "360.0 mm",
+            "qty": "12",
+            "note": "F06"
+          },
+          {
+            "code": "F06-CONN",
+            "name": "Sada spojek",
+            "spec": "8× 3030 3-way cubes + 24× M6×20 CSK + 32× 3030 cast 90° gussets + 72× M6 T-nuts & M6×12",
+            "size": "3030 Slot-8",
+            "qty": "1 kit",
+            "note": "F06 Confirm anti-tip fittings separately. The manual also specifies two upper wall brackets."
+          },
+          {
+            "code": "F06-WOOD",
+            "name": "Police a zásuvky",
+            "spec": "5× 18 mm shelves (838×358), 1× 18 mm divider, 2× drawers (385×340×180) + 350 mm slides, 6 mm back",
+            "size": "Walnut",
+            "qty": "1 set",
+            "note": "F06"
+          },
+          {
+            "code": "F06-LED",
+            "name": "Osvětlení a tyč",
+            "spec": "5× 820 mm black diffuser channels + 24V COB + 60W PSU + Ø16 rod + 8× hooks",
+            "size": "24V 2700K",
+            "qty": "1 kit",
+            "note": "F06"
+          },
+          {
+            "code": "F08-A",
+            "name": "Přední sloupky",
+            "spec": "EU 4040 heavy black, Slot 8 (540+40 cube = 580 arm H)",
+            "size": "540.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-B",
+            "name": "Zadní sloupky",
+            "spec": "EU 4040 heavy black, Slot 8",
+            "size": "940.0 mm",
+            "qty": "2",
+            "note": "F08"
+          },
+          {
+            "code": "F08-C",
+            "name": "Boční lišty",
+            "spec": "EU 4040 heavy black, Slot 8 (40+660+40 = 740 frame D)",
+            "size": "660.0 mm",
+            "qty": "4",
+            "note": "F08"
+          },
+          {
+            "code": "F08-D",
+            "name": "Příčníky",
+            "spec": "EU 4040 heavy black (40+680+40 = 760 frame W. 830 w/ pads)",
+            "size": "680.0 mm",
+            "qty": "5",
+            "note": "F08"
+          },
+          {
+            "code": "F08-X",
+            "name": "Diagonální vzpěry",
+            "spec": "2× 760 mm + 4× 340 mm (37.1°/52.9° miters) + 2× 4 mm X-plates",
+            "size": "EU 4040",
+            "qty": "1 set",
+            "note": "F08 Confirm diagonal lengths and end treatment on a full-size template before cutting."
+          },
+          {
+            "code": "F08-CONN",
+            "name": "Sada spojek",
+            "spec": "4× 3-way cubes + 12× M8×25 CSK, 24× 90° gussets, 8× adjustable angle brackets, 80× M8 T-nuts, 72× M8×16",
+            "size": "4040 Slot-8",
+            "qty": "1 kit",
+            "note": "F08"
+          },
+          {
+            "code": "F08-CUSH",
+            "name": "Čalounění a popruhy",
+            "spec": "Seat, backrest, 2× arm pads (black leather + 45D foam) + 4× D-ring plates + harness",
+            "size": "Complete set",
+            "qty": "1 set",
+            "note": "F08"
+          }
+        ],
+        "coordinates": [
+          {
+            "component": "F01",
+            "coords": "1240 × 560 × 540 mm",
+            "detail": "Klekací lavice s dělenými opěrkami"
+          },
+          {
+            "component": "F12",
+            "coords": "1100 × 840 × 920 mm",
+            "detail": "Nízký rám se dvěma příčníky"
+          },
+          {
+            "component": "F07",
+            "coords": "1440 × 1760 × 85 mm",
+            "detail": "Nástěnný rám ve tvaru X"
+          },
+          {
+            "component": "F06",
+            "coords": "900 × 420 × 2100 mm",
+            "detail": "Osvětlená vitrína"
+          },
+          {
+            "component": "F08",
+            "coords": "830 × 820 × 1020 mm",
+            "detail": "Kožené křeslo"
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "title": "F01 · Rohové kostky",
+            "details": "Zkontrolujte čelní závity M8 pro osm rohových kostek."
+          },
+          {
+            "step": 2,
+            "title": "F01 · Boční rámy",
+            "details": "Před uzavřením bočních rámů zasuňte 104 T-matic."
+          },
+          {
+            "step": 3,
+            "title": "F01 · Příčníky",
+            "details": "Namontujte sedm příčníků a dvě vnitřní lišty. Porovnejte úhlopříčky."
+          },
+          {
+            "step": 4,
+            "title": "F01 · Polstrování",
+            "details": "Namontujte dvě šikmé podpěry a pět podložek. Ověřte středovou mezeru 160 mm."
+          }
+        ]
+      }
+    ],
+    "open_plans_intro": "Bezplatné otevřené konstrukční plány, nářezové plány hliníkových profilů 4040, souřadnice otvorů a tisknutelné montážní návody od Frame & Tether pod licencí CC BY-NC-SA 4.0."
   }
 };

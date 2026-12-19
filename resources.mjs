@@ -26,7 +26,7 @@ for (const language of Object.keys(directory.languages)){
     add(doc.url,language+' · '+doc.title,mime,()=>publicFile(doc.url,mime));
   }
   for(const [section,tool] of Object.entries({catalog:'find_furniture',materials:'compare_materials',studies:'find_design_studies',
-    privacy:'get_privacy_options',shipping:'get_shipping_information',journal:'search_knowledge_base'})){
+    privacy:'get_privacy_options',shipping:'get_shipping_information',journal:'search_knowledge_base','open-plans':'get_open_plans'})){
     add('frameandtether://public/'+language+'/'+section,language+' · '+section,media,()=>({
       text:JSON.stringify({catalog_updated:catalogDate,...execute(tool,{language})})}));
   }
